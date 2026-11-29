@@ -14,4 +14,10 @@ Hello — I am open to collaboration on topics that interest me. Please feel fre
 
 ## Areas of interest
 
-Social Determinants of Health, Workplace Mental Health, Community Health, Public Mental Health, Social Epidemiology, Health Inequalities, Suicide Prevention, Occupational Medicine, Preventive Medicine, Lifestyle Medicine, Health Workforce, Health Systems and Policies, Urban Planning and Health, Healthy Cities, Pandemic Preparedness, Environmental Health, Global Health, Public Policy, Social Policy, Welfare State, Political Sociology, Rational Choice Institutionalism, Macro-Comparative Research, Comparative Social Policy, and Human Rights.
+| Area | Topics |
+|---|---|
+| Work and mental health | Worker Mental Health, Occupational Medicine, Public Mental Health, Suicide Prevention |
+| Inequality | Social Epidemiology, Social Determinants of Health, Health Inequalities |
+| Health workforce and systems | Health Workforce, Health Systems and Policies, Clinical Preventive Medicine, Community Health, Lifestyle Medicine |
+| Health security and environment | Pandemic Preparedness, Global Health, Environmental Health, Urban Planning and Health, Healthy Cities |
+| Policy and politics | Public Policy, Social Policy, Comparative Social Policy, Welfare State, Macro-Comparative Research, Political Sociology, Rational Choice Institutionalism, Human Rights |

@@ -15,4 +15,10 @@ toc-depth: 3
 
 ## Áreas de interés
 
-Determinantes sociales de la salud, salud mental laboral, salud comunitaria, salud mental pública, epidemiología social, desigualdades en salud, prevención del suicidio, medicina del trabajo, medicina preventiva, medicina del estilo de vida, recursos humanos en salud, sistemas y políticas de salud, urbanismo y salud, ciudades saludables, preparación ante pandemias, salud ambiental, salud global, políticas públicas, política social, Estado de bienestar, sociología política, institucionalismo de la elección racional, investigación macrocomparativa, política social comparada y derechos humanos.
+| Área | Temas |
+|---|---|
+| Trabajo y salud mental | Salud mental de los trabajadores, medicina del trabajo, salud mental pública, prevención del suicidio |
+| Desigualdad | Epidemiología social, determinantes sociales de la salud, desigualdades en salud |
+| Recursos humanos y sistemas de salud | Recursos humanos en salud, sistemas y políticas de salud, medicina preventiva clínica, salud comunitaria, medicina del estilo de vida |
+| Seguridad sanitaria y medio ambiente | Preparación ante pandemias, salud global, salud ambiental, urbanismo y salud, ciudades saludables |
+| Políticas públicas y política | Políticas públicas, política social, política social comparada, Estado de bienestar, investigación macrocomparativa, sociología política, institucionalismo de la elección racional, derechos humanos |

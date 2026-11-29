@@ -15,4 +15,10 @@ Bonjour — je suis ouvert à des collaborations sur les sujets qui m'intéresse
 
 ## Domaines d'intérêt
 
-Déterminants sociaux de la santé, santé mentale au travail, santé communautaire, santé mentale publique, épidémiologie sociale, inégalités de santé, prévention du suicide, médecine du travail, médecine préventive, médecine du mode de vie, ressources humaines en santé, systèmes et politiques de santé, urbanisme et santé, villes-santé, préparation aux pandémies, santé environnementale, santé mondiale, politiques publiques, politique sociale, État-providence, sociologie politique, institutionnalisme du choix rationnel, recherche macro-comparative, politique sociale comparée et droits humains.
+| Domaine | Thèmes |
+|---|---|
+| Travail et santé mentale | Santé mentale des travailleurs, médecine du travail, santé mentale publique, prévention du suicide |
+| Inégalités | Épidémiologie sociale, déterminants sociaux de la santé, inégalités de santé |
+| Personnels et systèmes de santé | Ressources humaines en santé, systèmes et politiques de santé, médecine préventive clinique, santé communautaire, médecine du mode de vie |
+| Sécurité sanitaire et environnement | Préparation aux pandémies, santé mondiale, santé environnementale, urbanisme et santé, villes-santé |
+| Politiques publiques et politique | Politiques publiques, politique sociale, politique sociale comparée, État-providence, recherche macro-comparative, sociologie politique, institutionnalisme du choix rationnel, droits humains |
