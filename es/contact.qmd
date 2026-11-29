@@ -17,8 +17,9 @@ toc-depth: 3
 
 | Área | Temas |
 |---|---|
-| Trabajo y salud mental | Salud mental de los trabajadores, medicina del trabajo, salud mental pública, prevención del suicidio |
+| Trabajo y salud mental | Salud mental de los trabajadores, salud mental pública, prevención del suicidio |
 | Desigualdad | Epidemiología social, determinantes sociales de la salud, desigualdades en salud |
-| Recursos humanos y sistemas de salud | Recursos humanos en salud, sistemas y políticas de salud, medicina preventiva clínica, salud comunitaria, medicina del estilo de vida |
+| Práctica clínica | Medicina preventiva clínica, medicina del estilo de vida, medicina del trabajo |
+| Recursos humanos y sistemas de salud | Recursos humanos en salud, sistemas y políticas de salud, salud comunitaria |
 | Seguridad sanitaria y medio ambiente | Preparación ante pandemias, salud global, salud ambiental, urbanismo y salud, ciudades saludables |
 | Políticas públicas y política | Políticas públicas, política social, política social comparada, Estado de bienestar, investigación macrocomparativa, sociología política, institucionalismo de la elección racional, derechos humanos |
