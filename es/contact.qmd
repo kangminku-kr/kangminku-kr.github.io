@@ -19,7 +19,7 @@ toc-depth: 3
 |---|---|
 | Trabajo y salud mental | Salud mental de los trabajadores, salud mental pública, prevención del suicidio |
 | Desigualdad | Epidemiología social, determinantes sociales de la salud, desigualdades en salud |
-| Práctica clínica y gestión de centros | Medicina preventiva clínica, medicina del estilo de vida, medicina del trabajo |
+| Práctica clínica y gestión sanitaria | Medicina preventiva clínica, medicina del trabajo, medicina del estilo de vida, gestión organizacional |
 | Recursos humanos y sistemas de salud | Recursos humanos en salud, sistemas y políticas de salud, salud comunitaria |
 | Seguridad sanitaria y medio ambiente | Preparación ante pandemias, salud global, salud ambiental, urbanismo y salud, ciudades saludables |
 | Políticas públicas y política | Políticas públicas, política social, política social comparada, Estado de bienestar, investigación macrocomparativa, sociología política, institucionalismo de la elección racional, derechos humanos |
