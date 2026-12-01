@@ -29,9 +29,9 @@ toc-depth: 2
 ::: {.mk-courses}
 ### Gewünschte Lehrveranstaltungen: Graduiertenstudium
 
-- [Öffentliche psychische Gesundheit, soziale Determinanten, Gesundheitspolitik]{.c-t}
-- [Berufsbedingter Stress und psychische Gesundheit am Arbeitsplatz]{.c-t}
-- [Vergleichende Gesundheitssysteme und Einführung in die Gesundheitspolitik (Health Politics)]{.c-t}
+- [Öffentliche psychische Gesundheit, soziale Determinanten, Gesundheitspolitik]{.c-t} [Seminar, 16 Wochen]{.c-m}
+- [Berufsbedingter Stress und psychische Gesundheit am Arbeitsplatz]{.c-t} [Seminar, 16 Wochen]{.c-m}
+- [Vergleichende Gesundheitssysteme und Einführung in die Gesundheitspolitik (Health Politics)]{.c-t} [Seminar, 16 Wochen]{.c-m}
 - [Seminar Korean Healthcare Policy 101]{.c-t} [Seminar, 16 Wochen]{.c-m}
 
   <details class="c-more">

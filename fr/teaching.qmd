@@ -29,9 +29,9 @@ toc-depth: 2
 ::: {.mk-courses}
 ### Enseignements souhaités: cycle supérieur
 
-- [Santé mentale publique, déterminants sociaux, politiques de santé]{.c-t}
-- [Stress professionnel et santé mentale au travail]{.c-t}
-- [Systèmes de santé comparés et introduction à la politique de la santé]{.c-t}
+- [Santé mentale publique, déterminants sociaux, politiques de santé]{.c-t} [Séminaire, 16 semaines]{.c-m}
+- [Stress professionnel et santé mentale au travail]{.c-t} [Séminaire, 16 semaines]{.c-m}
+- [Systèmes de santé comparés et introduction à la politique de la santé]{.c-t} [Séminaire, 16 semaines]{.c-m}
 - [Séminaire Korean Healthcare Policy 101]{.c-t} [Séminaire, 16 semaines]{.c-m}
 
   <details class="c-more">

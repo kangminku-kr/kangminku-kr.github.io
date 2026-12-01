@@ -30,9 +30,9 @@ toc-depth: 2
 ::: {.mk-courses}
 ### Courses I would like to teach: Graduate
 
-- [Public Mental Health, Social Determinants, Health Policy]{.c-t}
-- [Occupational Stress and Workplace Mental Health]{.c-t}
-- [Comparative Health Systems and Introduction to Health Politics]{.c-t}
+- [Public Mental Health, Social Determinants, Health Policy]{.c-t} [16-week seminar]{.c-m}
+- [Occupational Stress and Workplace Mental Health]{.c-t} [16-week seminar]{.c-m}
+- [Comparative Health Systems and Introduction to Health Politics]{.c-t} [16-week seminar]{.c-m}
 - [Korean Healthcare Policy 101 Seminar]{.c-t} [16-week seminar]{.c-m}
 
   <details class="c-more">

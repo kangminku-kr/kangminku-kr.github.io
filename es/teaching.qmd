@@ -29,9 +29,9 @@ toc-depth: 2
 ::: {.mk-courses}
 ### Cursos que me gustaría impartir: posgrado
 
-- [Salud mental pública, determinantes sociales, política sanitaria]{.c-t}
-- [Estrés ocupacional y salud mental en el trabajo]{.c-t}
-- [Sistemas de salud comparados e introducción a la política de la salud]{.c-t}
+- [Salud mental pública, determinantes sociales, política sanitaria]{.c-t} [Seminario, 16 semanas]{.c-m}
+- [Estrés ocupacional y salud mental en el trabajo]{.c-t} [Seminario, 16 semanas]{.c-m}
+- [Sistemas de salud comparados e introducción a la política de la salud]{.c-t} [Seminario, 16 semanas]{.c-m}
 - [Seminario Korean Healthcare Policy 101]{.c-t} [Seminario, 16 semanas]{.c-m}
 
   <details class="c-more">
