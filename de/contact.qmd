@@ -23,3 +23,6 @@ Hallo — ich bin offen für eine Zusammenarbeit bei Themen, die mich interessie
 | Gesundheitspersonal und -systeme | Gesundheitspersonal, Gesundheitssysteme und -politik, Gemeindegesundheit |
 | Gesundheitssicherheit und Umwelt | Pandemievorsorge, globale Gesundheit, Umweltgesundheit, Stadtplanung und Gesundheit, gesunde Städte |
 | Politikfelder und Politik | Öffentliche Politik, Sozialpolitik, vergleichende Sozialpolitik, Wohlfahrtsstaat, makro-vergleichende Forschung, politische Soziologie, Rational-Choice-Institutionalismus, Menschenrechte |
+
+<div class="mk-kw" data-lang="de" data-src="../data/interest_keywords.json"></div>
+<script src="../assets/kw-chips.js"></script>

@@ -23,3 +23,6 @@ Bonjour — je suis ouvert à des collaborations sur les sujets qui m'intéresse
 | Personnels et systèmes de santé | Ressources humaines en santé, systèmes et politiques de santé, santé communautaire |
 | Sécurité sanitaire et environnement | Préparation aux pandémies, santé mondiale, santé environnementale, urbanisme et santé, villes-santé |
 | Politiques publiques et politique | Politiques publiques, politique sociale, politique sociale comparée, État-providence, recherche macro-comparative, sociologie politique, institutionnalisme du choix rationnel, droits humains |
+
+<div class="mk-kw" data-lang="fr" data-src="../data/interest_keywords.json"></div>
+<script src="../assets/kw-chips.js"></script>

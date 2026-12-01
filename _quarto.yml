@@ -1,6 +1,9 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - data/interest_keywords.json
+    - assets/kw-chips.js
 
 website:
   title: "Minku Kang"

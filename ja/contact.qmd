@@ -23,3 +23,6 @@ lang: ja
 | 保健医療人材と制度 | 保健医療人材、保健医療制度と政策、地域保健 |
 | 健康安全保障と環境 | パンデミックへの備え、国際保健、環境保健、都市計画と健康、健康都市 |
 | 政策と政治 | 公共政策、社会政策、比較社会政策、福祉国家、マクロ比較研究、政治社会学、合理的選択制度論、人権 |
+
+<div class="mk-kw" data-lang="ja" data-src="../data/interest_keywords.json"></div>
+<script src="../assets/kw-chips.js"></script>

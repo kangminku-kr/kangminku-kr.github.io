@@ -22,3 +22,6 @@ Hello — I am open to collaboration on topics that interest me. Please feel fre
 | Health Workforce and Systems | Health Workforce, Health Systems and Policies, Community Health |
 | Health Security and Environment | Pandemic Preparedness, Global Health, Environmental Health, Urban Planning and Health, Healthy Cities |
 | Policy and Politics | Public Policy, Social Policy, Comparative Social Policy, Welfare State, Macro-Comparative Research, Political Sociology, Rational Choice Institutionalism, Human Rights |
+
+<div class="mk-kw" data-lang="en" data-src="data/interest_keywords.json"></div>
+<script src="assets/kw-chips.js"></script>

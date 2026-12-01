@@ -611,3 +611,9 @@ main.content a.mk-btn, a.mk-btn{
 }
 main.content a.mk-btn-solid, a.mk-btn-solid{ background:$navy; color:#fff; }
 main.content a.mk-btn:hover, a.mk-btn:hover{ background:#162b47; color:#fff; border-color:#162b47 !important; }
+
+// Research interest keywords with counts (contact page, data/interest_keywords.json)
+.mk-kw{ display:flex; flex-wrap:wrap; gap:8px; margin:1.1rem 0 .4rem; }
+.mk-kw-i{ display:inline-block; padding:5px 11px; border:1px solid $hair; border-radius:4px; background:#f6f6f4;
+  font-size:calc(14px + var(--mk-step)); color:$ink; line-height:1.4; }
+.mk-kw-i .n{ color:$muted; font-variant-numeric:tabular-nums; margin-left:2px; }

@@ -23,3 +23,6 @@ toc-depth: 3
 | Recursos humanos y sistemas de salud | Recursos humanos en salud, sistemas y políticas de salud, salud comunitaria |
 | Seguridad sanitaria y medio ambiente | Preparación ante pandemias, salud global, salud ambiental, urbanismo y salud, ciudades saludables |
 | Políticas públicas y política | Políticas públicas, política social, política social comparada, Estado de bienestar, investigación macrocomparativa, sociología política, institucionalismo de la elección racional, derechos humanos |
+
+<div class="mk-kw" data-lang="es" data-src="../data/interest_keywords.json"></div>
+<script src="../assets/kw-chips.js"></script>
