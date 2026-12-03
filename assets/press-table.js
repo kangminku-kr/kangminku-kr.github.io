@@ -44,7 +44,7 @@
           r.appendChild(el("td", "o", i.o));
           r.appendChild(el("td", "y", T.t[i.t] || i.t));
           var c = el("td", "h"), a = el("a", null, i.h); a.href = i.u; a.target = "_blank"; a.rel = "noopener";
-          c.appendChild(a); r.appendChild(c); tbody.appendChild(r);
+          c.appendChild(a); if (i.s) c.appendChild(el("div", "s", i.s)); r.appendChild(c); tbody.appendChild(r);
         });
         count.textContent = shown.length.toLocaleString("en-US") + (T.n ? T.n : "");
         bar.querySelectorAll("button").forEach(function (b, k) { b.setAttribute("aria-pressed", acts[k] === cur ? "true" : "false"); });
