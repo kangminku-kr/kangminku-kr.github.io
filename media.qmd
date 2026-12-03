@@ -14,6 +14,7 @@ Titles and outlet names are given in the original Korean.
 <div class="mk-press" data-lang="en" data-src="data/press.json"></div>
 
 </details>
+<script src="assets/mk-pager.js"></script>
 <script src="assets/press-table.js"></script>
 
 ## Selected coverage

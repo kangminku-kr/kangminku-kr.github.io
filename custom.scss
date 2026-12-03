@@ -648,3 +648,9 @@ details.mk-press-d > summary:hover{ color:$accent-h; }
 .mk-courses details.mk-cgroup > summary:hover{ color:$accent; }
 .mk-blog-write{ margin:.2rem 0 1.2rem; }
 .mk-blog-write .mk-btn{ font-size:calc(13.5px + var(--mk-step)); padding:4px 12px; }
+.mk-pager{ display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; margin:.8rem 0 0; font-size:calc(13.5px + var(--mk-step)); color:$muted; }
+.mk-pager select{ font:inherit; padding:2px 6px; border:1px solid $hair; border-radius:4px; background:#fff; color:$ink; }
+.mk-pager-nav{ display:flex; align-items:center; gap:10px; }
+.mk-pager-nav button{ font:inherit; min-width:32px; padding:2px 8px; border:1px solid $hair; border-radius:4px; background:#fff; color:$ink; cursor:pointer; }
+.mk-pager-nav button:disabled{ opacity:.35; cursor:default; }
+.mk-pager-info{ font-variant-numeric:tabular-nums; }

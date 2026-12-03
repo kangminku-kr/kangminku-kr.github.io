@@ -28,7 +28,7 @@
   document.querySelectorAll(".mk-press").forEach(function (box) {
     var lang = box.getAttribute("data-lang") || "en", T = L[lang] || L.en;
     fetch(box.getAttribute("data-src"), { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (d) {
-      var items = d.items, cur = null;
+      var items = d.items, cur = null, pager = null;
       var bar = el("div", "mk-press-f"), count = el("span", "mk-press-n");
       var acts = [null].concat(Object.keys(T.a).filter(function (a) { return items.some(function (i) { return i.a === a; }); }));
       var table = el("table", "mk-press-t"), thead = el("thead"), tr = el("tr"), tbody = el("tbody");
@@ -47,6 +47,7 @@
           c.appendChild(a); if (i.s) c.appendChild(el("div", "s", i.s)); r.appendChild(c); tbody.appendChild(r);
         });
         count.textContent = shown.length.toLocaleString("en-US") + (T.n ? T.n : "");
+        if (pager) pager.reset();
         bar.querySelectorAll("button").forEach(function (b, k) { b.setAttribute("aria-pressed", acts[k] === cur ? "true" : "false"); });
       }
       acts.forEach(function (a) {
@@ -59,6 +60,7 @@
       var det = box.closest("details");
       if (det) det.parentNode.insertBefore(bar, det); else box.appendChild(bar);
       var wrap = el("div", "mk-press-w"); wrap.appendChild(table); box.appendChild(wrap);
+      pager = window.mkPager ? window.mkPager(tbody, wrap, lang) : null;  // 10/20/50/100개씩 보기, 기본 10
       draw();
     }).catch(function () { box.style.display = "none"; });
   });

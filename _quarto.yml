@@ -6,6 +6,7 @@ project:
     - assets/kw-chips.js
     - data/press.json
     - assets/press-table.js
+    - assets/mk-pager.js
     - admin/index.html
     - admin/config.yml
 

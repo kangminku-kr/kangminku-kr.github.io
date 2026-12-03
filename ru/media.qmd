@@ -15,6 +15,7 @@ toc-depth: 3
 <div class="mk-press" data-lang="ru" data-src="../data/press.json"></div>
 
 </details>
+<script src="../assets/mk-pager.js"></script>
 <script src="../assets/press-table.js"></script>
 
 ## Избранные публикации

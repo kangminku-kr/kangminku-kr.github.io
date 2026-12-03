@@ -11,7 +11,7 @@ listing:
     title: "제목 Title"
     categories: "분류 Category"
   date-format: "YYYY-MM-DD"
-  page-size: 30
+  page-size: 10000
   sort-ui: false
   filter-ui: true
   feed: true
@@ -37,3 +37,5 @@ description: \"한 줄 요약\"
     encodeURIComponent(day + "-new-post.qmd") + "&value=" + encodeURIComponent(tpl);
 })();
 </script>
+
+<script src="assets/mk-pager.js"></script>
