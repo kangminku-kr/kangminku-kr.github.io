@@ -43,3 +43,8 @@ toc-depth: 3
 - [한국대학신문 (2015). 비싸거나 없거나 ‘그림의 떡’ 대학 기숙사](https://news.unn.net/news/articleView.html?idxno=147160)
 - [미디어오늘 (2015). 학교통학에 4시간 "기숙사 왜 안 들어가냐"고 물으면](https://n.news.naver.com/mnews/article/006/0000075089?sid=102)
 - [뉴스1 (2015). 고대 총학 "등록금 문제, 등심위 구성 민주화부터"](https://n.news.naver.com/mnews/article/421/0001239432)
+
+## 언론 보도 전체 목록
+
+<div class="mk-press" data-lang="ko" data-src="../data/press.json"></div>
+<script src="../assets/press-table.js"></script>

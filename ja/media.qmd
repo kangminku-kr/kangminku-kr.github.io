@@ -42,3 +42,10 @@ lang: ja
 - [University News Network (2015). 高いか、無いか — 大学の寮は「絵に描いた餅」](https://news.unn.net/news/articleView.html?idxno=147160)
 - [Media Today (2015). 通学に4時間、「なぜ寮に入らないのか」と問われるとき](https://n.news.naver.com/mnews/article/006/0000075089?sid=102)
 - [News1 (2015). 高麗大学校総学生会「授業料問題は授業料審議委員会の構成の民主化から」](https://n.news.naver.com/mnews/article/421/0001239432)
+
+## 報道一覧
+
+見出しと媒体名は韓国語の原文のまま掲載しています。
+
+<div class="mk-press" data-lang="ja" data-src="../data/press.json"></div>
+<script src="../assets/press-table.js"></script>

@@ -42,3 +42,10 @@ toc-depth: 3
 - [University News Network (2015). Chers ou inexistants : les dortoirs universitaires, un « rêve inaccessible »](https://news.unn.net/news/articleView.html?idxno=147160)
 - [Media Today (2015). Quand on vous demande « pourquoi ne pas tout simplement loger au dortoir ? » à propos d'un trajet de quatre heures](https://n.news.naver.com/mnews/article/006/0000075089?sid=102)
 - [News1 (2015). Le syndicat étudiant de Korea University : « Le problème des frais de scolarité commence par la démocratisation du comité de délibération »](https://n.news.naver.com/mnews/article/421/0001239432)
+
+## Revue de presse complète
+
+Les titres et les noms des médias sont donnés dans la langue originale (coréen).
+
+<div class="mk-press" data-lang="fr" data-src="../data/press.json"></div>
+<script src="../assets/press-table.js"></script>

@@ -42,3 +42,10 @@ toc-depth: 3
 - [University News Network (2015). Caras o inexistentes: las residencias universitarias son «un sueño inalcanzable»](https://news.unn.net/news/articleView.html?idxno=147160)
 - [Media Today (2015). Cuando te preguntan «¿por qué no te alojas simplemente en la residencia?» a propósito de un trayecto de cuatro horas](https://n.news.naver.com/mnews/article/006/0000075089?sid=102)
 - [News1 (2015). El consejo estudiantil de Korea University: «El problema de la matrícula empieza por democratizar el comité de deliberación»](https://n.news.naver.com/mnews/article/421/0001239432)
+
+## Cobertura de prensa completa
+
+Los títulos y los nombres de los medios figuran en el coreano original.
+
+<div class="mk-press" data-lang="es" data-src="../data/press.json"></div>
+<script src="../assets/press-table.js"></script>

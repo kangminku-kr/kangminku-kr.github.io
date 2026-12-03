@@ -4,6 +4,8 @@ project:
   resources:
     - data/interest_keywords.json
     - assets/kw-chips.js
+    - data/press.json
+    - assets/press-table.js
 
 website:
   title: "Minku Kang"

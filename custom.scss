@@ -617,3 +617,18 @@ main.content a.mk-btn:hover, a.mk-btn:hover{ background:#162b47; color:#fff; bor
 .mk-kw-i{ display:inline-block; padding:5px 11px; border:1px solid $hair; border-radius:4px; background:#f6f6f4;
   font-size:calc(14px + var(--mk-step)); color:$ink; line-height:1.4; }
 .mk-kw-i .n{ color:$muted; font-variant-numeric:tabular-nums; margin-left:2px; }
+
+// Full press coverage table (media page, data/press.json)
+.mk-press-f{ display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:.6rem 0 .8rem; }
+.mk-press-f button{ font:inherit; font-size:calc(13.5px + var(--mk-step)); padding:4px 11px; border:1px solid $hair; border-radius:4px; background:#fff; color:$ink; cursor:pointer; }
+.mk-press-f button[aria-pressed="true"]{ background:$accent; border-color:$accent; color:#fff; }
+.mk-press-n{ margin-left:auto; font-size:calc(13.5px + var(--mk-step)); color:$muted; font-variant-numeric:tabular-nums; }
+.mk-press-w{ overflow-x:auto; }
+main.content table.mk-press-t{ width:100%; border-collapse:collapse; font-size:calc(14px + var(--mk-step)); }
+.mk-press-t th{ text-align:left; font-weight:600; border-bottom:1px solid $ink; padding:6px 8px; white-space:nowrap; }
+.mk-press-t td{ border-bottom:1px solid $hair; padding:6px 8px; vertical-align:top; }
+.mk-press-t td.d, .mk-press-t td.y{ white-space:nowrap; font-size:.9em; font-variant-numeric:tabular-nums; color:$muted; }
+.mk-press-t td.a{ font-size:.9em; color:$muted; }
+.mk-press-t td.o{ white-space:nowrap; }
+.mk-press-t td.h{ min-width:14em; }
+@media(max-width:720px){ .mk-press-t td.a, .mk-press-t th:nth-child(2){ display:none; } .mk-press-t td.o{ white-space:normal; } }

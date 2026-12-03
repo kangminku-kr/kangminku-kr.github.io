@@ -42,3 +42,10 @@ toc-depth: 3
 - [University News Network (2015). Дорого или вовсе нет: университетские общежития — несбыточная мечта](https://news.unn.net/news/articleView.html?idxno=147160)
 - [Media Today (2015). Когда по поводу четырёхчасовой дороги на учёбу спрашивают: «почему бы просто не жить в общежитии?»](https://n.news.naver.com/mnews/article/006/0000075089?sid=102)
 - [News1 (2015). Студсовет Korea University: «Решение проблемы платы за обучение начинается с демократизации комиссии по её обсуждению»](https://n.news.naver.com/mnews/article/421/0001239432)
+
+## Все публикации в СМИ
+
+Заголовки и названия СМИ приведены на языке оригинала (корейском).
+
+<div class="mk-press" data-lang="ru" data-src="../data/press.json"></div>
+<script src="../assets/press-table.js"></script>
