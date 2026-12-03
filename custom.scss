@@ -655,3 +655,6 @@ details.mk-press-d > summary:hover{ color:$accent-h; }
 .mk-pager-nav button:disabled{ opacity:.35; cursor:default; }
 .mk-pager-info{ font-variant-numeric:tabular-nums; }
 .mk-blog-alt{ margin-left:12px; font-size:calc(12.5px + var(--mk-step)); color:$muted !important; }
+.mk-blog-bar{ display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; margin:.2rem 0 .6rem; }
+.mk-blog-bar .mk-blog-write{ margin:0; }
+.mk-blog-bar .quarto-listing-filter{ margin:0 0 0 auto !important; width:auto; max-width:260px; }

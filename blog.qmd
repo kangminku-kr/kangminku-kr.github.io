@@ -39,3 +39,12 @@ description: \"한 줄 요약\"
 </script>
 
 <script src="assets/mk-pager.js"></script>
+<script>
+// 글쓰기 단추를 검색창과 같은 줄 왼쪽으로 옮긴다
+document.addEventListener("DOMContentLoaded", function () {
+  var w = document.querySelector(".mk-blog-write"), f = document.querySelector(".quarto-listing-filter");
+  if (!w || !f) return;
+  var row = document.createElement("div"); row.className = "mk-blog-bar";
+  f.parentNode.insertBefore(row, f); row.appendChild(w); row.appendChild(f);
+});
+</script>
