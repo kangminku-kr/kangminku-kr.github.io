@@ -17,8 +17,6 @@ listing:
   feed: true
 ---
 
-Notes and reflections — on preventive medicine, health policy, and the occasional detour.
-
 <p class="mk-blog-write"><a class="mk-btn" id="mk-write" href="https://github.com/kangminku-kr/kangminku-kr.github.io/new/main/posts">글쓰기 Write</a></p>
 
 <script>
