@@ -6,17 +6,27 @@ toc: true
 toc-depth: 3
 ---
 
+## 언론 보도 전체 목록
+
+<details class="mk-press-d">
+<summary>목록 펼치기</summary>
+
+<div class="mk-press" data-lang="ko" data-src="../data/press.json"></div>
+
+</details>
+<script src="../assets/press-table.js"></script>
+
 ## 대표 보도
 
-### 예방의학과 전문의 | 연구 | 2022-
+### 학술연구
 
 - [의협신문 (2026). 강민구 고대의대 대학원생, 군진의학·예방의학 학술상 수상](https://www.doctorsnews.co.kr/news/articleView.html?idxno=200331) [수상]{.mk-tag}
-- [메디컬월드뉴스 (2026). 전공의 수련시간 단축, 국회서 첫 공론화…노조·의원 공동토론회](https://medicalworldnews.co.kr/news/view.php?idx=1510973136) [토론]{.mk-tag}
-- [데일리메디 (2025). 전공의 연속근무 24시간 제한과 '대체인력' 확보](https://dailymedi.com/news/news_view.php?wr_id=930779) [기사]{.mk-tag}
 - [메디게이트뉴스 (2022). 고대의대 강민구 전공의, '코로나 학생논문 공모전' 우수논문상 수상](https://medigatenews.com/news/2156887299) [수상]{.mk-tag}
 
-### 대한전공의협의회 회장 | 보건의료 | 2022-2023
+### 정책활동
 
+- [메디컬월드뉴스 (2026). 전공의 수련시간 단축, 국회서 첫 공론화…노조·의원 공동토론회](https://medicalworldnews.co.kr/news/view.php?idx=1510973136) [토론]{.mk-tag}
+- [데일리메디 (2025). 전공의 연속근무 24시간 제한과 '대체인력' 확보](https://dailymedi.com/news/news_view.php?wr_id=930779) [기사]{.mk-tag}
 - [청년의사 (2023). 퇴임 앞둔 대전협 강민구 회장 "전공의법 개정 못해 아쉽다"](http://www.docdocdoc.co.kr/news/articleView.html?idxno=3008906) [인터뷰]{.mk-tag}
 - [메디게이트뉴스 (2023). 의대정원 늘려야 하나 100분 토론... 복지부 "의대정원 확대 불가피" 확고](https://www.medigatenews.com/news/4257683383) [토론]{.mk-tag}
 - [데일리메디 (2023). "전공의 빠지면 대학병원 마비, 파업은 최후 수단"](https://www.dailymedi.com/news/news_view.php?wr_id=897375) [인터뷰]{.mk-tag}
@@ -30,14 +40,6 @@ toc-depth: 3
 - [청년의사 (2022). 득표율 '71%'… 무엇이 전공의들의 선택을 이끌었나](http://www.docdocdoc.co.kr/news/articleView.html?idxno=2026132) [인물 기사]{.mk-tag}
 - [메디게이트뉴스 (2022). 대한전공의협의회는 전공의를 위한 단체입니다](https://medigatenews.com/news/17453936) [기고]{.mk-tag}
 - [메디칼타임즈 (2022). 해외 전공의 근로조건 개선 과정에서 배워야 할 교훈](https://www.medicaltimes.com/Main/News/NewsView.html?ID=1148574) [기고]{.mk-tag}
-
-### 고려대학교 총학생회 부총학생회장 | 주거, 교육 | 2014-2015
-
 - [한겨레 (2015). 대학생들 "국정교과서 반대" 서울 시내 곳곳 행진](https://n.news.naver.com/mnews/article/028/0002294800) [기사]{.mk-tag}
 - [서울신문 (2015). 총학들 대학가 ‘민달팽이’ 살리기](https://n.news.naver.com/mnews/article/081/0002589151?sid=102) [기사]{.mk-tag}
 - [한국대학신문 (2015). 황 부총리 만난 대학생들 "의사결정, 학생참여해야"](https://news.unn.net/news/articleView.html?idxno=149347) [기사]{.mk-tag}
-
-## 언론 보도 전체 목록
-
-<div class="mk-press" data-lang="ko" data-src="../data/press.json"></div>
-<script src="../assets/press-table.js"></script>

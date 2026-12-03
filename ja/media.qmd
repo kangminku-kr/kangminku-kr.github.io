@@ -5,17 +5,29 @@ toc-depth: 3
 lang: ja
 ---
 
+## 報道一覧
+
+見出しと媒体名は韓国語の原文のまま掲載しています。
+
+<details class="mk-press-d">
+<summary>一覧を開く</summary>
+
+<div class="mk-press" data-lang="ja" data-src="../data/press.json"></div>
+
+</details>
+<script src="../assets/press-table.js"></script>
+
 ## 主な報道
 
-### 予防医学専門医 — 研究（2022–）
+### 学術研究
 
 - [Doctors News (2026). 高麗大学校医科大学大学院生の Minku Kang、軍陣医学・予防医学の学術賞を受賞](https://www.doctorsnews.co.kr/news/articleView.html?idxno=200331) [受賞]{.mk-tag}
-- [Medical World News (2026). 専攻医の研修時間短縮、国会で初の公論化…労組・議員の共同討論会](https://medicalworldnews.co.kr/news/view.php?idx=1510973136) [討論]{.mk-tag}
-- [Dailymedi (2025). 専攻医の連続勤務24時間制限と「代替人員」の確保](https://dailymedi.com/news/news_view.php?wr_id=930779) [記事]{.mk-tag}
 - [Medigate News (2022). 高麗大学校医科大学の Minku Kang 専攻医、「コロナ学生論文公募展」で優秀論文賞を受賞](https://medigatenews.com/news/2156887299) [受賞]{.mk-tag}
 
-### 大韓インターン・レジデント協議会 会長 — 保健医療政策（2022–2023）
+### 政策活動
 
+- [Medical World News (2026). 専攻医の研修時間短縮、国会で初の公論化…労組・議員の共同討論会](https://medicalworldnews.co.kr/news/view.php?idx=1510973136) [討論]{.mk-tag}
+- [Dailymedi (2025). 専攻医の連続勤務24時間制限と「代替人員」の確保](https://dailymedi.com/news/news_view.php?wr_id=930779) [記事]{.mk-tag}
 - [Korean Doctors' Weekly (2023). 退任を控えた大韓インターン・レジデント協議会の Minku Kang 会長「専攻医法を改正できなかったのが心残り」](http://www.docdocdoc.co.kr/news/articleView.html?idxno=3008906) [インタビュー]{.mk-tag}
 - [Medigate News (2023). 医学部定員を増やすべきか、100分討論…保健福祉部「定員拡大は避けられない」と強硬](https://www.medigatenews.com/news/4257683383) [討論]{.mk-tag}
 - [Dailymedi (2023). 「専攻医が抜ければ大学病院は麻痺する、ストライキは最後の手段」](https://www.dailymedi.com/news/news_view.php?wr_id=897375) [インタビュー]{.mk-tag}
@@ -29,16 +41,6 @@ lang: ja
 - [Korean Doctors' Weekly (2022). 得票率「71%」…何が専攻医たちの選択を導いたのか](http://www.docdocdoc.co.kr/news/articleView.html?idxno=2026132) [人物記事]{.mk-tag}
 - [Medigate News (2022). 大韓インターン・レジデント協議会は専攻医のための団体です](https://medigatenews.com/news/17453936) [寄稿]{.mk-tag}
 - [Medical Times (2022). 海外の専攻医の労働条件改善の過程から学ぶべき教訓](https://www.medicaltimes.com/Main/News/NewsView.html?ID=1148574) [寄稿]{.mk-tag}
-
-### 高麗大学校 総学生会 副会長 — 住居・教育（2014–2015）
-
 - [The Hankyoreh (2015). 大学生たちが「国定教科書反対」を掲げソウル市内各地を行進](https://n.news.naver.com/mnews/article/028/0002294800) [記事]{.mk-tag}
 - [Seoul Shinmun (2015). 学生会、大学街の「カタツムリ」（住まいに困る学生）の支援に乗り出す](https://n.news.naver.com/mnews/article/081/0002589151?sid=102) [記事]{.mk-tag}
 - [University News Network (2015). Hwang 副総理と面会した大学生たち、「意思決定に学生も参加すべき」](https://news.unn.net/news/articleView.html?idxno=149347) [記事]{.mk-tag}
-
-## 報道一覧
-
-見出しと媒体名は韓国語の原文のまま掲載しています。
-
-<div class="mk-press" data-lang="ja" data-src="../data/press.json"></div>
-<script src="../assets/press-table.js"></script>

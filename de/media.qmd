@@ -5,17 +5,29 @@ toc: true
 toc-depth: 3
 ---
 
+## Vollständiger Pressespiegel
+
+Titel und Mediennamen stehen im koreanischen Original.
+
+<details class="mk-press-d">
+<summary>Vollständige Liste anzeigen</summary>
+
+<div class="mk-press" data-lang="de" data-src="../data/press.json"></div>
+
+</details>
+<script src="../assets/press-table.js"></script>
+
 ## Ausgewählte Berichte
 
-### Facharzt für Präventivmedizin — Forschung (2022–)
+### Forschung
 
 - [Doctors News (2026). Minku Kang, Doktorand an der Korea University College of Medicine, erhält Wissenschaftspreise in Wehrmedizin und Präventivmedizin](https://www.doctorsnews.co.kr/news/articleView.html?idxno=200331) [Auszeichnung]{.mk-tag}
-- [Medical World News (2026). Verkürzung der Weiterbildungszeiten erstmals im Parlament diskutiert: gemeinsames Forum von Gewerkschaft und Abgeordneten](https://medicalworldnews.co.kr/news/view.php?idx=1510973136) [Debatte]{.mk-tag}
-- [Dailymedi (2025). Begrenzung durchgehender Dienste von Assistenzärzten auf 24 Stunden und Sicherung von „Ersatzpersonal"](https://dailymedi.com/news/news_view.php?wr_id=930779) [Artikel]{.mk-tag}
 - [Medigate News (2022). Minku Kang, Assistenzarzt an der Korea University, gewinnt den Preis für eine herausragende Arbeit beim COVID-19-Studierendenwettbewerb](https://medigatenews.com/news/2156887299) [Auszeichnung]{.mk-tag}
 
-### Präsident der Korean Intern Resident Association — Gesundheitspolitik (2022–2023)
+### Politik
 
+- [Medical World News (2026). Verkürzung der Weiterbildungszeiten erstmals im Parlament diskutiert: gemeinsames Forum von Gewerkschaft und Abgeordneten](https://medicalworldnews.co.kr/news/view.php?idx=1510973136) [Debatte]{.mk-tag}
+- [Dailymedi (2025). Begrenzung durchgehender Dienste von Assistenzärzten auf 24 Stunden und Sicherung von „Ersatzpersonal"](https://dailymedi.com/news/news_view.php?wr_id=930779) [Artikel]{.mk-tag}
 - [Korean Doctors' Weekly (2023). Der scheidende KIRA-Präsident Minku Kang: „Ich bedaure, dass wir das Assistenzarztgesetz nicht ändern konnten"](http://www.docdocdoc.co.kr/news/articleView.html?idxno=3008906) [Interview]{.mk-tag}
 - [Medigate News (2023). Sollen die Medizinstudienplätze erhöht werden? 100-Minuten-Debatte; das Gesundheitsministerium hält die Erhöhung für „unvermeidlich"](https://www.medigatenews.com/news/4257683383) [Debatte]{.mk-tag}
 - [Dailymedi (2023). „Ohne Assistenzärzte wären die Universitätskliniken gelähmt; ein Streik ist das letzte Mittel"](https://www.dailymedi.com/news/news_view.php?wr_id=897375) [Interview]{.mk-tag}
@@ -29,16 +41,6 @@ toc-depth: 3
 - [Korean Doctors' Weekly (2022). „71 %" der Stimmen… was gab den Ausschlag für die Wahl der Assistenzärzte?](http://www.docdocdoc.co.kr/news/articleView.html?idxno=2026132) [Porträt]{.mk-tag}
 - [Medigate News (2022). Die Korean Intern Resident Association ist eine Organisation für die Assistenzärzte](https://medigatenews.com/news/17453936) [Gastbeitrag]{.mk-tag}
 - [Medical Times (2022). Lehren aus den Bemühungen anderer Länder, die Arbeitsbedingungen von Assistenzärzten zu verbessern](https://www.medicaltimes.com/Main/News/NewsView.html?ID=1148574) [Gastbeitrag]{.mk-tag}
-
-### Vizepräsident der Korea University Undergraduate Student Union — Wohnen und Bildung (2014–2015)
-
 - [The Hankyoreh (2015). Studierende ziehen „gegen staatliche Geschichtsschulbücher" durch Seoul](https://n.news.naver.com/mnews/article/028/0002294800) [Artikel]{.mk-tag}
 - [Seoul Shinmun (2015). Studierendenvertretungen setzen sich für die „Schnecken" auf dem Campus ein (Studierende in Wohnungsnot)](https://n.news.naver.com/mnews/article/081/0002589151?sid=102) [Artikel]{.mk-tag}
 - [University News Network (2015). Studierende, die den stellvertretenden Ministerpräsidenten Hwang trafen: „Studierende sollten an der Entscheidungsfindung mitwirken"](https://news.unn.net/news/articleView.html?idxno=149347) [Artikel]{.mk-tag}
-
-## Vollständiger Pressespiegel
-
-Titel und Mediennamen stehen im koreanischen Original.
-
-<div class="mk-press" data-lang="de" data-src="../data/press.json"></div>
-<script src="../assets/press-table.js"></script>

@@ -5,17 +5,29 @@ toc: true
 toc-depth: 3
 ---
 
+## Все публикации в СМИ
+
+Заголовки и названия СМИ приведены на языке оригинала (корейском).
+
+<details class="mk-press-d">
+<summary>Показать полный список</summary>
+
+<div class="mk-press" data-lang="ru" data-src="../data/press.json"></div>
+
+</details>
+<script src="../assets/press-table.js"></script>
+
 ## Избранные публикации
 
-### Специалист по профилактической медицине — исследования (2022–)
+### Исследования
 
 - [Doctors News (2026). Аспирант медицинского колледжа Korea University Minku Kang получил научные премии в области военной и профилактической медицины](https://www.doctorsnews.co.kr/news/articleView.html?idxno=200331) [Награда]{.mk-tag}
-- [Medical World News (2026). Сокращение часов подготовки ординаторов впервые обсуждено в Национальном собрании: совместный форум профсоюза и депутатов](https://medicalworldnews.co.kr/news/view.php?idx=1510973136) [Дебаты]{.mk-tag}
-- [Dailymedi (2025). Ограничение непрерывной работы ординаторов 24 часами и обеспечение «замещающего персонала»](https://dailymedi.com/news/news_view.php?wr_id=930779) [Статья]{.mk-tag}
 - [Medigate News (2022). Ординатор Korea University Minku Kang получил премию за лучшую статью на студенческом конкурсе работ о COVID-19](https://medigatenews.com/news/2156887299) [Награда]{.mk-tag}
 
-### Президент, Korean Intern Resident Association — политика здравоохранения (2022–2023)
+### Политика
 
+- [Medical World News (2026). Сокращение часов подготовки ординаторов впервые обсуждено в Национальном собрании: совместный форум профсоюза и депутатов](https://medicalworldnews.co.kr/news/view.php?idx=1510973136) [Дебаты]{.mk-tag}
+- [Dailymedi (2025). Ограничение непрерывной работы ординаторов 24 часами и обеспечение «замещающего персонала»](https://dailymedi.com/news/news_view.php?wr_id=930779) [Статья]{.mk-tag}
 - [Korean Doctors' Weekly (2023). Уходящий президент KIRA Minku Kang: «Жаль, что не удалось изменить закон об ординаторах»](http://www.docdocdoc.co.kr/news/articleView.html?idxno=3008906) [Интервью]{.mk-tag}
 - [Medigate News (2023). Нужно ли увеличивать набор в медвузы? 100-минутные дебаты; минздрав настаивает, что увеличение «неизбежно»](https://www.medigatenews.com/news/4257683383) [Дебаты]{.mk-tag}
 - [Dailymedi (2023). «Без ординаторов университетские больницы будут парализованы; забастовка — крайняя мера»](https://www.dailymedi.com/news/news_view.php?wr_id=897375) [Интервью]{.mk-tag}
@@ -29,16 +41,6 @@ toc-depth: 3
 - [Korean Doctors' Weekly (2022). «71%» голосов… что определило выбор ординаторов?](http://www.docdocdoc.co.kr/news/articleView.html?idxno=2026132) [Очерк]{.mk-tag}
 - [Medigate News (2022). Korean Intern Resident Association — организация для ординаторов](https://medigatenews.com/news/17453936) [Авторская колонка]{.mk-tag}
 - [Medical Times (2022). Уроки зарубежного опыта улучшения условий труда ординаторов](https://www.medicaltimes.com/Main/News/NewsView.html?ID=1148574) [Авторская колонка]{.mk-tag}
-
-### Вице-президент, Korea University Undergraduate Student Union — жильё и образование (2014–2015)
-
 - [The Hankyoreh (2015). Студенты прошли маршем по Сеулу «против государственных учебников истории»](https://n.news.naver.com/mnews/article/028/0002294800) [Статья]{.mk-tag}
 - [Seoul Shinmun (2015). Студенческие союзы берутся помогать университетским «улиткам» (студентам, испытывающим жилищные трудности)](https://n.news.naver.com/mnews/article/081/0002589151?sid=102) [Статья]{.mk-tag}
 - [University News Network (2015). Студенты, встретившиеся с вице-премьером Hwang: «студенты должны участвовать в принятии решений»](https://news.unn.net/news/articleView.html?idxno=149347) [Статья]{.mk-tag}
-
-## Все публикации в СМИ
-
-Заголовки и названия СМИ приведены на языке оригинала (корейском).
-
-<div class="mk-press" data-lang="ru" data-src="../data/press.json"></div>
-<script src="../assets/press-table.js"></script>

@@ -5,17 +5,29 @@ toc: true
 toc-depth: 3
 ---
 
+## Revue de presse complète
+
+Les titres et les noms des médias sont donnés dans la langue originale (coréen).
+
+<details class="mk-press-d">
+<summary>Afficher la liste complète</summary>
+
+<div class="mk-press" data-lang="fr" data-src="../data/press.json"></div>
+
+</details>
+<script src="../assets/press-table.js"></script>
+
 ## Sélection
 
-### Médecin spécialiste en médecine préventive — Recherche (2022–)
+### Recherche
 
 - [Doctors News (2026). Minku Kang, doctorant à la faculté de médecine de Korea University, reçoit des prix scientifiques en médecine militaire et en médecine préventive](https://www.doctorsnews.co.kr/news/articleView.html?idxno=200331) [Prix]{.mk-tag}
-- [Medical World News (2026). La réduction du temps de formation des résidents débattue pour la première fois à l'Assemblée nationale : forum conjoint du syndicat et de députés](https://medicalworldnews.co.kr/news/view.php?idx=1510973136) [Débat]{.mk-tag}
-- [Dailymedi (2025). Limiter à 24 heures le travail continu des résidents et trouver du « personnel de remplacement »](https://dailymedi.com/news/news_view.php?wr_id=930779) [Article]{.mk-tag}
 - [Medigate News (2022). Minku Kang, résident à Korea University, remporte le prix du meilleur article au concours d'articles étudiants sur la COVID-19](https://medigatenews.com/news/2156887299) [Prix]{.mk-tag}
 
-### Président de la Korean Intern Resident Association — Politique de santé (2022–2023)
+### Action publique
 
+- [Medical World News (2026). La réduction du temps de formation des résidents débattue pour la première fois à l'Assemblée nationale : forum conjoint du syndicat et de députés](https://medicalworldnews.co.kr/news/view.php?idx=1510973136) [Débat]{.mk-tag}
+- [Dailymedi (2025). Limiter à 24 heures le travail continu des résidents et trouver du « personnel de remplacement »](https://dailymedi.com/news/news_view.php?wr_id=930779) [Article]{.mk-tag}
 - [Korean Doctors' Weekly (2023). Minku Kang, président sortant de la KIRA : « Je regrette de ne pas avoir pu faire réviser la loi sur les résidents »](http://www.docdocdoc.co.kr/news/articleView.html?idxno=3008906) [Entretien]{.mk-tag}
 - [Medigate News (2023). Faut-il augmenter les places en médecine ? Débat de 100 minutes ; le ministère de la Santé juge la hausse « inévitable »](https://www.medigatenews.com/news/4257683383) [Débat]{.mk-tag}
 - [Dailymedi (2023). « Sans les résidents, les hôpitaux universitaires seraient paralysés ; la grève est le dernier recours »](https://www.dailymedi.com/news/news_view.php?wr_id=897375) [Entretien]{.mk-tag}
@@ -29,16 +41,6 @@ toc-depth: 3
 - [Korean Doctors' Weekly (2022). « 71 % » des voix… qu'est-ce qui a guidé le choix des résidents ?](http://www.docdocdoc.co.kr/news/articleView.html?idxno=2026132) [Portrait]{.mk-tag}
 - [Medigate News (2022). La Korean Intern Resident Association est une organisation au service des résidents](https://medigatenews.com/news/17453936) [Tribune]{.mk-tag}
 - [Medical Times (2022). Les leçons à tirer des efforts menés à l'étranger pour améliorer les conditions de travail des résidents](https://www.medicaltimes.com/Main/News/NewsView.html?ID=1148574) [Tribune]{.mk-tag}
-
-### Vice-président du Korea University Undergraduate Student Union — Logement et éducation (2014–2015)
-
 - [The Hankyoreh (2015). Des étudiants défilent dans Séoul « contre les manuels d'histoire d'État »](https://n.news.naver.com/mnews/article/028/0002294800) [Article]{.mk-tag}
 - [Seoul Shinmun (2015). Les conseils étudiants se mobilisent pour aider les « escargots » du campus (les étudiants mal-logés)](https://n.news.naver.com/mnews/article/081/0002589151?sid=102) [Article]{.mk-tag}
 - [University News Network (2015). Les étudiants ayant rencontré le vice-Premier ministre Hwang : « les étudiants doivent participer à la prise de décision »](https://news.unn.net/news/articleView.html?idxno=149347) [Article]{.mk-tag}
-
-## Revue de presse complète
-
-Les titres et les noms des médias sont donnés dans la langue originale (coréen).
-
-<div class="mk-press" data-lang="fr" data-src="../data/press.json"></div>
-<script src="../assets/press-table.js"></script>

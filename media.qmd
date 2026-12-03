@@ -4,17 +4,29 @@ toc: true
 toc-depth: 3
 ---
 
+## Full press coverage
+
+Titles and outlet names are given in the original Korean.
+
+<details class="mk-press-d">
+<summary>Show the full list</summary>
+
+<div class="mk-press" data-lang="en" data-src="data/press.json"></div>
+
+</details>
+<script src="assets/press-table.js"></script>
+
 ## Selected coverage
 
-### Preventive Medicine Specialist — Research (2022–)
+### Research
 
 - [Doctors News (2026). Minku Kang, Korea University College of Medicine graduate student, receives academic awards in military medicine and preventive medicine](https://www.doctorsnews.co.kr/news/articleView.html?idxno=200331) [Award]{.mk-tag}
-- [Medical World News (2026). Shortening residents' training hours debated in the National Assembly for the first time: a joint forum of the union and lawmakers](https://medicalworldnews.co.kr/news/view.php?idx=1510973136) [Debate]{.mk-tag}
-- [Dailymedi (2025). Capping residents' consecutive work at 24 hours and securing "replacement staff"](https://dailymedi.com/news/news_view.php?wr_id=930779) [Article]{.mk-tag}
 - [Medigate News (2022). Korea University resident Minku Kang wins the Outstanding Paper Award at the COVID-19 student paper contest](https://medigatenews.com/news/2156887299) [Award]{.mk-tag}
 
-### President, Korean Intern Resident Association — Health policy (2022–2023)
+### Policy
 
+- [Medical World News (2026). Shortening residents' training hours debated in the National Assembly for the first time: a joint forum of the union and lawmakers](https://medicalworldnews.co.kr/news/view.php?idx=1510973136) [Debate]{.mk-tag}
+- [Dailymedi (2025). Capping residents' consecutive work at 24 hours and securing "replacement staff"](https://dailymedi.com/news/news_view.php?wr_id=930779) [Article]{.mk-tag}
 - [Korean Doctors' Weekly (2023). Outgoing KIRA president Minku Kang: "I regret that we could not amend the Resident Act"](http://www.docdocdoc.co.kr/news/articleView.html?idxno=3008906) [Interview]{.mk-tag}
 - [Medigate News (2023). Should medical school admissions rise? A 100-minute debate, with the health ministry firm that expansion is "inevitable"](https://www.medigatenews.com/news/4257683383) [Debate]{.mk-tag}
 - [Dailymedi (2023). "Without residents, university hospitals would be paralysed; a strike is the last resort"](https://www.dailymedi.com/news/news_view.php?wr_id=897375) [Interview]{.mk-tag}
@@ -28,16 +40,6 @@ toc-depth: 3
 - [Korean Doctors' Weekly (2022). "71%" of the vote: what drove the residents' choice?](http://www.docdocdoc.co.kr/news/articleView.html?idxno=2026132) [Profile]{.mk-tag}
 - [Medigate News (2022). The Korean Intern Resident Association is an organisation for residents](https://medigatenews.com/news/17453936) [Op-ed]{.mk-tag}
 - [Medical Times (2022). Lessons to be learned from international efforts to improve resident working conditions](https://www.medicaltimes.com/Main/News/NewsView.html?ID=1148574) [Op-ed]{.mk-tag}
-
-### Vice President, Korea University Undergraduate Student Union — Housing & education (2014–2015)
-
 - [The Hankyoreh (2015). University students march across Seoul "against state-authored history textbooks"](https://n.news.naver.com/mnews/article/028/0002294800) [Article]{.mk-tag}
 - [Seoul Shinmun (2015). Student unions move to help the campus "snails" (housing-poor students)](https://n.news.naver.com/mnews/article/081/0002589151?sid=102) [Article]{.mk-tag}
 - [University News Network (2015). Students who met Deputy PM Hwang: "students should take part in decision-making"](https://news.unn.net/news/articleView.html?idxno=149347) [Article]{.mk-tag}
-
-## Full press coverage
-
-Titles and outlet names are given in the original Korean.
-
-<div class="mk-press" data-lang="en" data-src="data/press.json"></div>
-<script src="assets/press-table.js"></script>

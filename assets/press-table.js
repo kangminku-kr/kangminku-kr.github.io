@@ -23,7 +23,7 @@
           a: { "정책활동": "Политика", "학술연구": "Исследования", "학회·단체": "Общества", "기고": "Колонки" },
           t: { "기사": "Статья", "기사(인용)": "Статья (цитата)", "기사(언급)": "Статья (упоминание)", "단독인터뷰": "Интервью", "인물기사": "Очерк", "기고": "Авторская колонка", "토론": "Круглый стол", "수상기사": "Награда", "방송": "ТВ" } }
   };
-  function fmt(d) { return d.length === 8 ? d.slice(0, 4) + "-" + d.slice(4, 6) + "-" + d.slice(6) : d; }
+  function fmt(d) { return d.length === 8 ? d.slice(0, 4) + "-" + d.slice(4, 6) + "-" + d.slice(6) : d.length === 6 ? d.slice(0, 4) + "-" + d.slice(4) : d; }
   function el(tag, cls, txt) { var e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
   document.querySelectorAll(".mk-press").forEach(function (box) {
     var lang = box.getAttribute("data-lang") || "en", T = L[lang] || L.en;

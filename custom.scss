@@ -634,3 +634,6 @@ main.content table.mk-press-t{ width:100%; border-collapse:collapse; font-size:c
 @media(max-width:720px){ .mk-press-t td.a, .mk-press-t th:nth-child(2){ display:none; } .mk-press-t td.o{ white-space:normal; } }
 .mk-tag{ display:inline-block; margin-left:6px; padding:0 6px; border:1px solid $hair; border-radius:3px; font-size:.78em; color:$muted; line-height:1.5; vertical-align:1px; white-space:nowrap; }
 .mk-press-t td.h .s{ margin-top:2px; font-size:.88em; color:$muted; }
+details.mk-press-d{ margin:.4rem 0 1.6rem; }
+details.mk-press-d > summary{ cursor:pointer; font-weight:500; color:$accent; font-size:calc(15px + var(--mk-step)); }
+details.mk-press-d > summary:hover{ color:$accent-h; }
