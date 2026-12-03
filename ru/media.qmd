@@ -5,43 +5,36 @@ toc: true
 toc-depth: 3
 ---
 
-## Специалист по профилактической медицине — исследования (2022–)
+## Избранные публикации
 
-- [Doctors News (2026). Аспирант медицинского колледжа Korea University Minku Kang получил научные премии в области военной и профилактической медицины](https://www.doctorsnews.co.kr/news/articleView.html?idxno=200331)
-- [Dailymedi (2025). Ограничение непрерывной работы ординаторов 24 часами и обеспечение «замещающего персонала»](https://dailymedi.com/news/news_view.php?wr_id=930779)
-- [Medigate News (2022). Ординатор Korea University Minku Kang получил премию за лучшую статью на студенческом конкурсе работ о COVID-19](https://medigatenews.com/news/2156887299)
+### Специалист по профилактической медицине — исследования (2022–)
 
-## Президент, Korean Intern Resident Association — политика здравоохранения (2022–2023)
+- [Doctors News (2026). Аспирант медицинского колледжа Korea University Minku Kang получил научные премии в области военной и профилактической медицины](https://www.doctorsnews.co.kr/news/articleView.html?idxno=200331) [Награда]{.mk-tag}
+- [Medical World News (2026). Сокращение часов подготовки ординаторов впервые обсуждено в Национальном собрании: совместный форум профсоюза и депутатов](https://medicalworldnews.co.kr/news/view.php?idx=1510973136) [Дебаты]{.mk-tag}
+- [Dailymedi (2025). Ограничение непрерывной работы ординаторов 24 часами и обеспечение «замещающего персонала»](https://dailymedi.com/news/news_view.php?wr_id=930779) [Статья]{.mk-tag}
+- [Medigate News (2022). Ординатор Korea University Minku Kang получил премию за лучшую статью на студенческом конкурсе работ о COVID-19](https://medigatenews.com/news/2156887299) [Награда]{.mk-tag}
 
-- [Korean Doctors' Weekly (2023). Уходящий президент KIRA Minku Kang: «Жаль, что не удалось изменить закон об ординаторах»](http://www.docdocdoc.co.kr/news/articleView.html?idxno=3008906)
-- [Dailymedi (2023). «Без ординаторов университетские больницы будут парализованы; забастовка — крайняя мера»](https://www.dailymedi.com/news/news_view.php?wr_id=897375)
-- [Hankook Ilbo (2023). «Врачи тоже люди — позаботьтесь о молодых врачах, работающих по 100 часов в неделю»](https://www.hankookilbo.com/News/Read/A2023050602490003613)
-- [Asia Business Daily (2023). Даже 52-часовая рабочая неделя — это много, а «80 часов» среди ординаторов — обычное дело: «необходимы меры»](https://view.asiae.co.kr/article/2023041716303743930)
-- [Medigate News (2023). 52-часовая рабочая неделя должна распространяться и на врачей: «отменить статус особого исключения по Закону о трудовых стандартах»](https://medigatenews.com/news/2466512363)
-- [KBS (2023). MOHW и Ассоциация ординаторов провели первое заседание рабочей группы по политике медицинской подготовки](https://news.kbs.co.kr/news/pc/view/view.do?ncd=7629283)
-- [CBS NoCut News (2023). Ординаторы, работающие «100 часов в неделю»: «примените к нам хотя бы 69-часовой режим»](https://www.nocutnews.co.kr/news/5911069)
-- [Kyunghyang Shinmun (2023). Даже 69 часов — много… ординаторы торакальной хирургии работают изнурительные «102 часа в неделю»](https://www.khan.co.kr/article/202303141148001)
-- [Medigate News (2023). Президент KIRA Minku Kang: «Поправки к закону об ординаторах будут внесены в этом году… непрерывная работа — не более 24 часов»](https://medigatenews.com/news/2439473723)
-- [Hankook Ilbo (2023). Более половины ординаторов по-прежнему работают свыше 80 часов в неделю](https://www.hankookilbo.com/news/article/A2023012614490005349)
-- [MBC (2022). Три из четырёх больниц общего профиля: «в следующем году мы сократим педиатрическую помощь»](https://imnews.imbc.com/replay/2022/nwdesk/article/6436990_35744.html)
-- [Dong-A Ilbo (2022). «Система, в которой врачи падают с ног, спасая пациентов… не каждый может быть героем»](https://www.donga.com/news/article/all/20220830/115224747/1)
-- [Korean Doctors' Weekly (2022). «71%» голосов… что определило выбор ординаторов?](http://www.docdocdoc.co.kr/news/articleView.html?idxno=2026132)
-- [Medigate News (2022). Кто такой избранный президент Minku Kang, набравший внушительные 71% голосов?](https://www.medigatenews.com/news/1651727235)
-- [Medigate News (2022). Korean Intern Resident Association — организация для ординаторов](https://medigatenews.com/news/17453936)
-- [Medical Times (2022). Уроки зарубежного опыта улучшения условий труда ординаторов](https://www.medicaltimes.com/Main/News/NewsView.html?ID=1148574)
+### Президент, Korean Intern Resident Association — политика здравоохранения (2022–2023)
 
-## Вице-президент, Korea University Undergraduate Student Union — жильё и образование (2014–2015)
+- [Korean Doctors' Weekly (2023). Уходящий президент KIRA Minku Kang: «Жаль, что не удалось изменить закон об ординаторах»](http://www.docdocdoc.co.kr/news/articleView.html?idxno=3008906) [Интервью]{.mk-tag}
+- [Medigate News (2023). Нужно ли увеличивать набор в медвузы? 100-минутные дебаты; минздрав настаивает, что увеличение «неизбежно»](https://www.medigatenews.com/news/4257683383) [Дебаты]{.mk-tag}
+- [Dailymedi (2023). «Без ординаторов университетские больницы будут парализованы; забастовка — крайняя мера»](https://www.dailymedi.com/news/news_view.php?wr_id=897375) [Интервью]{.mk-tag}
+- [Hankook Ilbo (2023). «Врачи тоже люди — позаботьтесь о молодых врачах, работающих по 100 часов в неделю»](https://www.hankookilbo.com/News/Read/A2023050602490003613) [Интервью]{.mk-tag}
+- [Medigate News (2023). Президент KIRA Minku Kang: «Поправки к закону об ординаторах будут внесены в этом году… непрерывная работа — не более 24 часов»](https://medigatenews.com/news/2439473723) [Интервью]{.mk-tag}
+- [Hankook Ilbo (2023). Более половины ординаторов по-прежнему работают свыше 80 часов в неделю](https://www.hankookilbo.com/news/article/A2023012614490005349) [Статья]{.mk-tag}
+- [MBC (2022). Три из четырёх больниц общего профиля: «в следующем году мы сократим педиатрическую помощь»](https://imnews.imbc.com/replay/2022/nwdesk/article/6436990_35744.html) [ТВ]{.mk-tag}
+- [Medifonews (2022). «Вместо призывов к долгу — достойная оплата и условия подготовки для ординаторов»](https://www.medifonews.com/news/article.html?no=170125) [Интервью]{.mk-tag}
+- [Dong-A Ilbo (2022). «Система, в которой врачи падают с ног, спасая пациентов… не каждый может быть героем»](https://www.donga.com/news/article/all/20220830/115224747/1) [Дебаты]{.mk-tag}
+- [Medigate News (2022). Кто такой избранный президент Minku Kang, набравший внушительные 71% голосов?](https://www.medigatenews.com/news/1651727235) [Очерк]{.mk-tag}
+- [Korean Doctors' Weekly (2022). «71%» голосов… что определило выбор ординаторов?](http://www.docdocdoc.co.kr/news/articleView.html?idxno=2026132) [Очерк]{.mk-tag}
+- [Medigate News (2022). Korean Intern Resident Association — организация для ординаторов](https://medigatenews.com/news/17453936) [Авторская колонка]{.mk-tag}
+- [Medical Times (2022). Уроки зарубежного опыта улучшения условий труда ординаторов](https://www.medicaltimes.com/Main/News/NewsView.html?ID=1148574) [Авторская колонка]{.mk-tag}
 
-- [Joongang Culture (2021). Студенческие советы, берите на заметку! — обзор деятельности студенческих союзов университетов Korea, Seoul и Cheongju в 2015 году](https://cauculture.net/198)
-- [The Hankyoreh (2015). Студенты прошли маршем по Сеулу «против государственных учебников истории»](https://n.news.naver.com/mnews/article/028/0002294800)
-- [Dong-A Ilbo (2015). Korea University выделяет 20 млрд вон стипендий студентам из малообеспеченных семей](https://n.news.naver.com/mnews/article/020/0002879741)
-- [Seoul Shinmun (2015). Студенческие союзы берутся помогать университетским «улиткам» (студентам, испытывающим жилищные трудности)](https://n.news.naver.com/mnews/article/081/0002589151?sid=102)
-- [University News Network (2015). Студенты, встретившиеся с вице-премьером Hwang: «студенты должны участвовать в принятии решений»](https://news.unn.net/news/articleView.html?idxno=149347)
-- [OhmyNews (2015). Жильё молодёжи: не владеть, а лишь временно жить](https://n.news.naver.com/mnews/article/047/0002093025)
-- [News1 (2015). Seongbuk-gu и Korea University перетягивают канат из-за общежития Gaeunsan](https://n.news.naver.com/mnews/article/421/0001419405?sid=102)
-- [University News Network (2015). Дорого или вовсе нет: университетские общежития — несбыточная мечта](https://news.unn.net/news/articleView.html?idxno=147160)
-- [Media Today (2015). Когда по поводу четырёхчасовой дороги на учёбу спрашивают: «почему бы просто не жить в общежитии?»](https://n.news.naver.com/mnews/article/006/0000075089?sid=102)
-- [News1 (2015). Студсовет Korea University: «Решение проблемы платы за обучение начинается с демократизации комиссии по её обсуждению»](https://n.news.naver.com/mnews/article/421/0001239432)
+### Вице-президент, Korea University Undergraduate Student Union — жильё и образование (2014–2015)
+
+- [The Hankyoreh (2015). Студенты прошли маршем по Сеулу «против государственных учебников истории»](https://n.news.naver.com/mnews/article/028/0002294800) [Статья]{.mk-tag}
+- [Seoul Shinmun (2015). Студенческие союзы берутся помогать университетским «улиткам» (студентам, испытывающим жилищные трудности)](https://n.news.naver.com/mnews/article/081/0002589151?sid=102) [Статья]{.mk-tag}
+- [University News Network (2015). Студенты, встретившиеся с вице-премьером Hwang: «студенты должны участвовать в принятии решений»](https://news.unn.net/news/articleView.html?idxno=149347) [Статья]{.mk-tag}
 
 ## Все публикации в СМИ
 
