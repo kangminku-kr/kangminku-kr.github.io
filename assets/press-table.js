@@ -51,11 +51,13 @@
       }
       acts.forEach(function (a) {
         var b = el("button", null, a ? T.a[a] : T.all); b.type = "button";
-        b.addEventListener("click", function () { cur = a; draw(); });
+        b.addEventListener("click", function () { cur = a; draw(); var dd = box.closest("details"); if (dd) dd.open = true; });
         bar.appendChild(b);
       });
       bar.appendChild(count);
-      box.appendChild(bar);
+      // 버튼은 접기(목록 펼치기) 바깥 위에 둔다. 버튼을 누르면 목록이 펼쳐진다.
+      var det = box.closest("details");
+      if (det) det.parentNode.insertBefore(bar, det); else box.appendChild(bar);
       var wrap = el("div", "mk-press-w"); wrap.appendChild(table); box.appendChild(wrap);
       draw();
     }).catch(function () { box.style.display = "none"; });
