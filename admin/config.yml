@@ -1,0 +1,30 @@
+# 블로그 글쓰기 설정 (Sveltia CMS). 저장소에 쓰기 권한이 있는 계정만 저장할 수 있다.
+backend:
+  name: github
+  repo: kangminku-kr/kangminku-kr.github.io
+  branch: main
+  commit_messages:
+    create: "Blog: new post {{slug}}"
+    update: "Blog: update {{slug}}"
+    delete: "Blog: delete {{slug}}"
+
+media_folder: posts/images
+public_folder: images
+
+collections:
+  - name: posts
+    label: 블로그 글
+    label_singular: 글
+    folder: posts
+    create: true
+    extension: qmd
+    format: frontmatter
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    summary: "{{date}} · {{title}}"
+    sortable_fields: [date, title]
+    fields:
+      - { label: 제목, name: title, widget: string }
+      - { label: 날짜, name: date, widget: datetime, format: "YYYY-MM-DD", time_format: false }
+      - { label: 분류, name: categories, widget: list, required: false, hint: "예: 노동과 건강, 보건의료정책, 연구 노트" }
+      - { label: 요약, name: description, widget: text, required: false }
+      - { label: 본문, name: body, widget: markdown }

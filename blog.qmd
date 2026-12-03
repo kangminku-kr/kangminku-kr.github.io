@@ -3,10 +3,20 @@ title: "Blog"
 listing:
   contents: posts
   sort: "date desc"
-  type: default
+  type: table
   categories: true
-  fields: [date, title, description]
+  fields: [date, title, categories]
+  field-display-names:
+    date: "날짜 Date"
+    title: "제목 Title"
+    categories: "분류 Category"
+  date-format: "YYYY-MM-DD"
+  page-size: 30
+  sort-ui: false
+  filter-ui: true
   feed: true
 ---
 
 Notes and reflections — on preventive medicine, health policy, and the occasional detour.
+
+<p class="mk-blog-write"><a class="mk-btn" href="admin/">글쓰기 Write</a></p>

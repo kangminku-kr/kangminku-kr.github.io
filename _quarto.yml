@@ -6,6 +6,8 @@ project:
     - assets/kw-chips.js
     - data/press.json
     - assets/press-table.js
+    - admin/index.html
+    - admin/config.yml
 
 website:
   title: "Minku Kang"
