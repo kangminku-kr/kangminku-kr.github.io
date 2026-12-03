@@ -28,7 +28,9 @@ toc-depth: 2
 ## Courseworks
 
 ::: {.mk-courses}
-### Courses I would like to teach: Graduate
+<details class="mk-cgroup">
+<summary>Courses I would like to teach (Graduate)</summary>
+
 
 - [Public Mental Health, Social Determinants, Health Policy]{.c-t} [16-week seminar]{.c-m}
 - [Occupational Stress and Workplace Mental Health]{.c-t} [16-week seminar]{.c-m}
@@ -59,8 +61,15 @@ toc-depth: 2
 
   </details>
 
-### Courses I would like to teach: Undergraduate
+</details>
+
+<details class="mk-cgroup">
+<summary>Courses I would like to teach (Undergraduate)</summary>
+
 
 - [Preventive Medicine and Public Health]{.c-t} [Major course · Medicine]{.c-m}
 - [Social Determinants of Health]{.c-t} [Liberal arts]{.c-m}
+
+</details>
+
 :::

@@ -27,7 +27,9 @@ toc-depth: 2
 ## Enseignements
 
 ::: {.mk-courses}
-### Enseignements souhaités: cycle supérieur
+<details class="mk-cgroup">
+<summary>Enseignements souhaités (cycle supérieur)</summary>
+
 
 - [Santé mentale publique, déterminants sociaux, politiques de santé]{.c-t} [Séminaire, 16 semaines]{.c-m}
 - [Stress professionnel et santé mentale au travail]{.c-t} [Séminaire, 16 semaines]{.c-m}
@@ -58,8 +60,15 @@ toc-depth: 2
 
   </details>
 
-### Enseignements souhaités: premier cycle
+</details>
+
+<details class="mk-cgroup">
+<summary>Enseignements souhaités (premier cycle)</summary>
+
 
 - [Médecine préventive et santé publique]{.c-t} [Spécialité · Médecine]{.c-m}
 - [Déterminants sociaux de la santé]{.c-t} [Enseignement général]{.c-m}
+
+</details>
+
 :::

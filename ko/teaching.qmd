@@ -28,7 +28,9 @@ toc-depth: 2
 ## 개설 교과목
 
 ::: {.mk-courses}
-### 담당 희망 강의: 대학원
+<details class="mk-cgroup">
+<summary>담당 희망 강의 (대학원)</summary>
+
 
 - [공공정신건강, 사회적 결정요인, 보건정책]{.c-t} [16주 세미나]{.c-m}
 - [직무스트레스와 사업장 정신건강]{.c-t} [16주 세미나]{.c-m}
@@ -59,8 +61,15 @@ toc-depth: 2
 
   </details>
 
-### 담당 희망 강의: 학부
+</details>
+
+<details class="mk-cgroup">
+<summary>담당 희망 강의 (학부)</summary>
+
 
 - [예방의학과 공중보건]{.c-t} [의학과 전공]{.c-m}
 - [건강의 사회적 결정요인]{.c-t} [교양]{.c-m}
+
+</details>
+
 :::

@@ -637,3 +637,12 @@ main.content table.mk-press-t{ width:100%; border-collapse:collapse; font-size:c
 details.mk-press-d{ margin:.4rem 0 1.6rem; }
 details.mk-press-d > summary{ cursor:pointer; font-weight:500; color:$accent; font-size:calc(15px + var(--mk-step)); }
 details.mk-press-d > summary:hover{ color:$accent-h; }
+
+// Teaching: graduate/undergraduate course groups fold under a larger heading
+.mk-courses details.mk-cgroup{ margin:1.2rem 0 0 !important; padding:0 !important; border:0 !important; border-bottom:1px solid $rule !important; }
+.mk-courses details.mk-cgroup > summary{ cursor:pointer; list-style:none; font-family:$font-display; font-weight:600;
+  font-size:calc(21px + var(--mk-step)); color:$ink; padding:10px 0 12px; display:flex; align-items:center; gap:10px; }
+.mk-courses details.mk-cgroup > summary::-webkit-details-marker{ display:none; }
+.mk-courses details.mk-cgroup > summary::after{ content:"+"; margin-left:auto; font-weight:400; color:$muted; font-size:1.1em; }
+.mk-courses details.mk-cgroup[open] > summary::after{ content:"−"; }
+.mk-courses details.mk-cgroup > summary:hover{ color:$accent; }

@@ -27,7 +27,9 @@ toc-depth: 2
 ## Cursos
 
 ::: {.mk-courses}
-### Cursos que me gustaría impartir: posgrado
+<details class="mk-cgroup">
+<summary>Cursos que me gustaría impartir (posgrado)</summary>
+
 
 - [Salud mental pública, determinantes sociales, política sanitaria]{.c-t} [Seminario, 16 semanas]{.c-m}
 - [Estrés ocupacional y salud mental en el trabajo]{.c-t} [Seminario, 16 semanas]{.c-m}
@@ -58,8 +60,15 @@ toc-depth: 2
 
   </details>
 
-### Cursos que me gustaría impartir: grado
+</details>
+
+<details class="mk-cgroup">
+<summary>Cursos que me gustaría impartir (grado)</summary>
+
 
 - [Medicina preventiva y salud pública]{.c-t} [Especialidad · Medicina]{.c-m}
 - [Determinantes sociales de la salud]{.c-t} [Formación general]{.c-m}
+
+</details>
+
 :::

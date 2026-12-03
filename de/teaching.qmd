@@ -27,7 +27,9 @@ toc-depth: 2
 ## Lehrveranstaltungen
 
 ::: {.mk-courses}
-### Gewünschte Lehrveranstaltungen: Graduiertenstudium
+<details class="mk-cgroup">
+<summary>Gewünschte Lehrveranstaltungen (Graduiertenstudium)</summary>
+
 
 - [Öffentliche psychische Gesundheit, soziale Determinanten, Gesundheitspolitik]{.c-t} [Seminar, 16 Wochen]{.c-m}
 - [Berufsbedingter Stress und psychische Gesundheit am Arbeitsplatz]{.c-t} [Seminar, 16 Wochen]{.c-m}
@@ -58,8 +60,15 @@ toc-depth: 2
 
   </details>
 
-### Gewünschte Lehrveranstaltungen: grundständiges Studium
+</details>
+
+<details class="mk-cgroup">
+<summary>Gewünschte Lehrveranstaltungen (grundständiges Studium)</summary>
+
 
 - [Präventivmedizin und Public Health]{.c-t} [Fachkurs · Medizin]{.c-m}
 - [Soziale Determinanten der Gesundheit]{.c-t} [Allgemeinbildend]{.c-m}
+
+</details>
+
 :::

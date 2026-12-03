@@ -28,7 +28,9 @@ toc-depth: 2
 ## 担当科目
 
 ::: {.mk-courses}
-### 担当を希望する科目: 大学院
+<details class="mk-cgroup">
+<summary>担当を希望する科目（大学院）</summary>
+
 
 - [公衆メンタルヘルス、社会的決定要因、保健医療政策]{.c-t} [全16週セミナー]{.c-m}
 - [職業性ストレスと職場のメンタルヘルス]{.c-t} [全16週セミナー]{.c-m}
@@ -59,8 +61,15 @@ toc-depth: 2
 
   </details>
 
-### 担当を希望する科目: 学部
+</details>
+
+<details class="mk-cgroup">
+<summary>担当を希望する科目（学部）</summary>
+
 
 - [予防医学と公衆衛生]{.c-t} [医学科専門科目]{.c-m}
 - [健康の社会的決定要因]{.c-t} [教養科目]{.c-m}
+
+</details>
+
 :::
