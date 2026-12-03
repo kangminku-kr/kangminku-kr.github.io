@@ -654,3 +654,4 @@ details.mk-press-d > summary:hover{ color:$accent-h; }
 .mk-pager-nav button{ font:inherit; min-width:32px; padding:2px 8px; border:1px solid $hair; border-radius:4px; background:#fff; color:$ink; cursor:pointer; }
 .mk-pager-nav button:disabled{ opacity:.35; cursor:default; }
 .mk-pager-info{ font-variant-numeric:tabular-nums; }
+.mk-blog-alt{ margin-left:12px; font-size:calc(12.5px + var(--mk-step)); color:$muted !important; }
