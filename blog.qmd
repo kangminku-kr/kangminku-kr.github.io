@@ -19,4 +19,23 @@ listing:
 
 Notes and reflections — on preventive medicine, health policy, and the occasional detour.
 
-<p class="mk-blog-write"><a class="mk-btn" href="admin/">글쓰기 Write</a></p>
+<p class="mk-blog-write"><a class="mk-btn" id="mk-write" href="https://github.com/kangminku-kr/kangminku-kr.github.io/new/main/posts">글쓰기 Write</a></p>
+
+<script>
+// 글쓰기: GitHub의 새 파일 화면을 오늘 날짜 파일 이름과 글 틀로 연다. 로그인 창이 먼저 뜨고, 저장소 주인만 저장할 수 있다.
+(function () {
+  var d = new Date(), z = function (n) { return (n < 10 ? "0" : "") + n; };
+  var day = d.getFullYear() + "-" + z(d.getMonth() + 1) + "-" + z(d.getDate());
+  var tpl = "---
+title: \"제목\"
+date: " + day + "
+categories: [분류]
+description: \"한 줄 요약\"
+---
+
+본문을 마크다운으로 씁니다.
+";
+  document.getElementById("mk-write").href = "https://github.com/kangminku-kr/kangminku-kr.github.io/new/main/posts?filename=" +
+    encodeURIComponent(day + "-new-post.qmd") + "&value=" + encodeURIComponent(tpl);
+})();
+</script>
