@@ -1,8 +1,11 @@
 ---
-title: "취미생활"
-subtitle: "취향 · 철학 · 건강"
+title: "취미생활: 취향, 철학, 건강"
+date: 2026-06-18
+categories: [일상]
+description: "커피, 음악, 공간, 운동과 좋아하는 음악 목록"
 toc: true
-toc-depth: 3
+aliases:
+  - /ko/life.html
 ---
 
 ## 1) 취향과 철학
@@ -48,3 +51,5 @@ toc-depth: 3
 
 ![](../images/life/life6.jpg)
 :::
+
+*이 글은 예전 Google Sites 홈페이지에 있던 글을 옮긴 것입니다. 처음 쓴 날짜는 남아 있지 않아, 이 사이트에 처음 올린 날짜(2026년 6월 18일)로 적었습니다.*
