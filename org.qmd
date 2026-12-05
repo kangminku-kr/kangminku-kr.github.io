@@ -6,7 +6,7 @@ listing:
   contents: org
   sort: "date desc"
   type: table
-  categories: false
+  categories: true
   fields: [date, title, description]
   field-display-names:
     date: "날짜 Date"
@@ -20,6 +20,6 @@ listing:
 
 {{< include _blog-tabs.html >}}
 
-활동했던 단체의 이름으로 낸 글입니다. 대한전공의협의회 제26기 회장(2022년 9월부터 2023년 8월까지) 때의 성명서, 입장문, 기자회견문, 보도자료와 고려대학교 총학생회 글을 모았습니다. 단체의 공식 입장이며 개인 의견과는 다를 수 있습니다.
+활동했던 단체의 이름으로 낸 글입니다. 대한전공의협의회 제26기 회장(2022년 9월부터 2023년 8월까지) 때의 성명서, 입장문, 기자회견문, 보도자료와 고려대학교 제47대 총학생회 「지음」(2014년 12월부터 2015년 11월까지, 부총학생회장) 때의 결의문, 기자회견문, 대자보, 성명서를 모았습니다. 단체의 공식 입장이며 개인 의견과는 다를 수 있습니다.
 
 <script src="assets/mk-pager.js"></script>

@@ -1,6 +1,7 @@
 ---
 title: "의료법규 종합 문제풀이(2022)"
 date: 2022-01-25
+categories: [의과대학 수업, 의료법규]
 description: "고려대학교 의과대학 의학과 4학년 「의료법규」"
 attachments:
   - title: "강의자료"

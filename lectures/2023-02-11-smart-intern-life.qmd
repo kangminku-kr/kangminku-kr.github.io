@@ -1,6 +1,7 @@
 ---
 title: "슬기로운 인턴생활"
 date: 2023-02-11
+categories: [초청 강연, 전공의 수련]
 description: "대한의사협회 새내기 의사 오리엔테이션"
 attachments:
   - title: "강의자료"

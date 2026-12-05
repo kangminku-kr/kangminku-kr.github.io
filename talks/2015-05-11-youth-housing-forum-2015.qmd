@@ -1,6 +1,7 @@
 ---
 title: "20대 주거문제 개선을 위한 토론회 토론문"
 date: 2015-05-11
+categories: [토론, 사회정책]
 description: "더불어민주당 을지로위원회 국회토론회 토론문"
 attachments:
   - title: "토론문"

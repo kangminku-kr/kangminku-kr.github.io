@@ -95,6 +95,7 @@ collections:
       - { label: 비공개, name: draft, widget: boolean, default: false, required: false, hint: "켜면 사이트에 올라가지 않고 이 편집기에서만 보입니다. 끄면 공개됩니다." }
       - { label: 날짜, name: date, widget: datetime, format: "YYYY-MM-DD", time_format: false, default: "{{now}}" }
       - { label: 과정과 기관, name: description, widget: string, hint: "예: 고려대학교 의과대학 의료법규" }
+      - { label: 분류, name: categories, widget: select, multiple: true, required: false, options: [의과대학 수업, 초청 강연, 의료법규, 노동과 건강, 보건의료정책, 사회역학, 예방의학, 감염병, 전공의 수련, 사회정책, 사회학], hint: "종류 하나와 주제를 고릅니다." }
       - label: 첨부파일
         name: attachments
         widget: list
@@ -125,7 +126,7 @@ collections:
       - { label: 비공개, name: draft, widget: boolean, default: false, required: false, hint: "켜면 사이트에 올라가지 않고 이 편집기에서만 보입니다. 끄면 공개됩니다." }
       - { label: 날짜, name: date, widget: datetime, format: "YYYY-MM-DD", time_format: false, default: "{{now}}" }
       - { label: 읽은 자료, name: description, widget: string, hint: "예: 읽기 노트: 저자. (연도). 제목. 출판사." }
-      - { label: 분류, name: categories, widget: hidden, default: [읽기 노트] }
+      - { label: 주제, name: categories, widget: select, multiple: true, required: false, options: [노동과 건강, 보건의료정책, 사회역학, 예방의학, 감염병, 전공의 수련, 사회정책, 사회학] }
       - { label: 본문, name: body, widget: markdown }
       - label: 첨부파일
         name: attachments
@@ -157,7 +158,7 @@ collections:
       - { label: 비공개, name: draft, widget: boolean, default: false, required: false, hint: "켜면 사이트에 올라가지 않고 이 편집기에서만 보입니다. 끄면 공개됩니다." }
       - { label: 날짜, name: date, widget: datetime, format: "YYYY-MM-DD", time_format: false, default: "{{now}}" }
       - { label: 단체와 종류, name: description, widget: string, hint: "예: 대한전공의협의회 · 성명서" }
-      - { label: 분류, name: categories, widget: select, multiple: true, required: false, options: [대한전공의협의회, 고려대학교 총학생회, 성명서, 입장문, 기자회견문, 보도자료, 퇴임사, 당선 인사, 회장 선거 후보 소개] }
+      - { label: 분류, name: categories, widget: select, multiple: true, required: false, options: [대한전공의협의회, 고려대학교 총학생회, 성명서, 입장문, 기자회견문, 보도자료, 퇴임사, 당선 인사, 회장 선거 후보 소개, 결의문, 대자보, 논평, 선언문, 사과문] }
       - { label: 본문, name: body, widget: markdown }
       - label: 첨부파일
         name: attachments
@@ -188,7 +189,7 @@ collections:
       - { label: 제목, name: title, widget: string }
       - { label: 비공개, name: draft, widget: boolean, default: false, required: false, hint: "켜면 사이트에 올라가지 않고 이 편집기에서만 보입니다. 끄면 공개됩니다." }
       - { label: 날짜, name: date, widget: datetime, format: "YYYY-MM-DD", time_format: false, default: "{{now}}" }
-      - { label: 분류, name: categories, widget: select, multiple: true, required: false, options: [학술발표, 발제, 토론, 세미나와 연구모임, 대학원 수업, 노동과 건강, 보건의료정책, 사회역학, 예방의학, 감염병], hint: "종류 하나와 주제를 고릅니다." }
+      - { label: 분류, name: categories, widget: select, multiple: true, required: false, options: [학술발표, 발제, 토론, 세미나와 연구모임, 대학원 수업, 노동과 건강, 보건의료정책, 사회역학, 예방의학, 감염병, 전공의 수련, 사회정책, 사회학], hint: "종류 하나와 주제를 고릅니다." }
       - { label: 개요, name: description, widget: string, required: false, hint: "행사 이름이나 한 줄 요약" }
       - label: 첨부파일
         name: attachments

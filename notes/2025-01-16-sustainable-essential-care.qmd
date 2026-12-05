@@ -1,7 +1,7 @@
 ---
 title: "지속 가능한 우리나라 필수의료의 미래를 위한 정책 설계"
 date: 2025-01-16
-categories: [읽기 노트]
+categories: [보건의료정책]
 description: "읽기 노트: 정재훈. (2024). 지속 가능한 우리나라 필수의료의 미래를 위한 정책 설계. 대한내과학회지, 99(6), 269-272."
 aliases:
   - /posts/2025-01-16-sustainable-essential-care.html

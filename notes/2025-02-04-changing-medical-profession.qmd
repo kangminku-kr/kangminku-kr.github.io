@@ -1,7 +1,7 @@
 ---
 title: "의료 전문직의 변화하는 특성: 이론적 개괄"
 date: 2025-02-04
-categories: [읽기 노트]
+categories: [보건의료정책, 사회학]
 description: "읽기 노트: Light, D., & Levine, S. (1988). The Changing Character of the Medical Profession: A Theoretical Overview. MILBANK QUARTERLY, 66(2), 10-32."
 aliases:
   - /posts/2025-02-04-changing-medical-profession.html

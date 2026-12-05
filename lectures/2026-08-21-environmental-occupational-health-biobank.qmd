@@ -1,6 +1,7 @@
 ---
 title: "환경노출과 직업건강"
 date: 2026-08-21
+categories: [초청 강연, 노동과 건강]
 description: "국가 바이오빅데이터 자료원 확장 연자 초청 강연(연세대학교)"
 attachments:
   - title: "강의자료"

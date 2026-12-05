@@ -1,0 +1,14 @@
+---
+title: "제47대 총학생회 「지음」 당선 인사"
+date: 2014-12-19
+categories: [고려대학교 총학생회, 당선 인사]
+description: "고려대학교 총학생회 · 당선 인사"
+attachments:
+  - title: "원본 PDF"
+    file: /files/2014-12-19-su-election-greeting.pdf
+toc: false
+---
+
+![](images/su/2014-12-19-su-election-greeting-1.png){fig-align="center"}
+
+*고려대학교 총학생회 명의로 낸 당선 인사입니다. 강민구는 2015년 제47대 총학생회 「지음」의 부총학생회장이었습니다.*

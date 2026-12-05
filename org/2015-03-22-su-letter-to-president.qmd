@@ -1,0 +1,16 @@
+---
+title: "총장님께 드리는 글"
+date: 2015-03-22
+categories: [고려대학교 총학생회, 대자보]
+description: "고려대학교 총학생회 · 대자보"
+attachments:
+  - title: "원본 PDF"
+    file: /files/2015-03-22-su-letter-to-president.pdf
+toc: false
+---
+
+![](images/su/2015-03-22-su-letter-to-president-1.png){fig-align="center"}
+
+![](images/su/2015-03-22-su-letter-to-president-2.png){fig-align="center"}
+
+*고려대학교 총학생회 명의로 낸 대자보입니다. 강민구는 2015년 제47대 총학생회 「지음」의 부총학생회장이었습니다.*

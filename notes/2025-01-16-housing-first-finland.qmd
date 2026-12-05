@@ -1,7 +1,7 @@
 ---
 title: "핀란드의 하우징 퍼스트 (Housing First) 에 기반한 노숙인 지원 정책"
 date: 2025-01-16
-categories: [읽기 노트]
+categories: [사회정책]
 description: "읽기 노트: Park, Y. (2024). 핀란드의 하우징 퍼스트 (Housing First) 에 기반한 노숙인 지원 정책. 국제사회보장리뷰, 31, 130-136."
 aliases:
   - /posts/2025-01-16-housing-first-finland.html

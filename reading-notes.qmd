@@ -6,7 +6,7 @@ listing:
   contents: notes
   sort: "date desc"
   type: table
-  categories: false
+  categories: true
   fields: [date, title, description]
   field-display-names:
     date: "날짜 Date"

@@ -1,7 +1,7 @@
 ---
 title: "한국과 OECD 국가의 보건의료 지속가능성: 국제 비교 가능한 재정 및 사회 지속성 지표를 중심으로"
 date: 2025-01-16
-categories: [읽기 노트]
+categories: [보건의료정책]
 description: "읽기 노트: 우경숙, 신영전, & 김윤희. (2024). 한국과 OECD 국가의 보건의료 지속가능성: 국제 비교 가능한 재정 및 사회 지속성 지표를 중심으로. 보건경제와 정책연구, 30(4), 101-128."
 aliases:
   - /posts/2025-01-16-health-system-sustainability-oecd.html

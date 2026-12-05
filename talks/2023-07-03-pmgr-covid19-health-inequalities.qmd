@@ -1,6 +1,7 @@
 ---
 title: "코로나19와 건강불평등"
 date: 2023-07-03
+categories: [세미나와 연구모임, 사회역학, 감염병]
 description: "고려대학교 의과대학 예방의학교실 Preventive Medicine Grand Rounds"
 attachments:
   - title: "발표자료"
