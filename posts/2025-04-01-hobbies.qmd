@@ -1,11 +1,12 @@
 ---
 title: "취미생활: 취향, 철학, 건강"
-date: 2026-06-18
+date: 2025-04-01
 categories: [일상]
 description: "커피, 음악, 공간, 운동과 좋아하는 음악 목록"
 toc: true
 aliases:
   - /ko/life.html
+  - /posts/2026-06-18-hobbies.html
 ---
 
 ## 1) 취향과 철학
@@ -52,4 +53,4 @@ aliases:
 ![](../images/life/life6.jpg)
 :::
 
-*출처: Google Sites, 작성일 미상*
+*출처: Google Sites, 2025.04.01*
