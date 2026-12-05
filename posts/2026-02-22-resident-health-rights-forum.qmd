@@ -1,0 +1,15 @@
+---
+title: "전공의 건강권 국회토론회 토론문"
+date: 2026-02-22
+categories: [토론문, 노동과 건강]
+description: "전공의노조 주최 국회토론회 토론문"
+attachments:
+  - title: "토론문"
+    file: /files/2026-02-22-resident-health-rights-forum.pdf
+toc: false
+---
+
+- **행사**: 전공의 건강권 국회토론회(전공의노동조합 주최)
+- **역할**: 토론
+
+자료는 위 첨부파일에서 PDF로 볼 수 있습니다.

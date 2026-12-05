@@ -9,3 +9,5 @@ title-block-banner: false
 reference-location: margin
 fig-cap-location: bottom
 lang: ko
+filters:
+  - ../assets/filters/attachments.lua

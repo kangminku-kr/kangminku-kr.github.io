@@ -9,11 +9,13 @@ project:
     - assets/mk-pager.js
     - admin/index.html
     - admin/config.yml
+    - files/**
 
 website:
   title: "Minku Kang"
   description: "Minku Kang (강민구) — preventive medicine physician, social epidemiologist, and public health researcher."
   site-url: "https://kangminku-kr.github.io"
+  draft-mode: gone                   # draft: true(편집기의 「비공개」) 글은 사이트에 만들지 않는다
   favicon: images/profile.jpg
   image: images/profile.jpg          # 소셜 카드 썸네일
   open-graph: true                   # 공유 시 미리보기 카드 (2026-07-16 검토: 부재 → 맨 URL만 노출됐음)

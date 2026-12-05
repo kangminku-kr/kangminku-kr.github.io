@@ -664,3 +664,14 @@ details.mk-press-d > summary:hover{ color:$accent-h; }
 .note-box p:last-child{ margin-bottom:0; }
 #quarto-document-content table{ font-size:.9em; }
 #quarto-document-content h3{ margin-top:1.8rem; }
+
+// 블로그 구역 탭(블로그, 읽기 노트, 강의자료)과 첨부파일 단추(2026-12-05)
+.mk-blog-tabs{ display:flex; gap:1.4rem; border-bottom:1px solid $hair; margin:0 0 1rem; flex-wrap:wrap; }
+.mk-blog-tabs a{ padding:.35rem 0 .5rem; color:$muted; text-decoration:none; border-bottom:2px solid transparent; margin-bottom:-1px; }
+.mk-blog-tabs a:hover{ color:$ink; }
+.mk-blog-tabs a[aria-current="page"]{ color:$ink; border-bottom-color:$ink; font-weight:600; }
+.mk-attachments{ display:flex; flex-wrap:wrap; align-items:center; gap:.5rem .6rem; margin:0 0 1.4rem; padding:.7rem .9rem; border:1px solid $hair; border-radius:4px; background:$wash; }
+.mk-attach-label{ font-size:.85em; color:$faint; margin-right:.2rem; }
+a.mk-attach{ display:inline-flex; align-items:center; gap:.45rem; padding:.3rem .7rem; border:1px solid $rule; border-radius:3px; background:$raised; color:$ink; text-decoration:none; font-size:.92em; }
+a.mk-attach:hover{ border-color:$ink; }
+.mk-attach-ext{ font-size:.72em; letter-spacing:.04em; color:$faint; }

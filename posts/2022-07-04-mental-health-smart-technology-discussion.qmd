@@ -1,0 +1,15 @@
+---
+title: "정신건강과 자살예방에서의 스마트 기술 적용 토론문"
+date: 2022-07-04
+categories: [토론문, 예방의학]
+description: "고려대 예방의학교실 PMGR 토론문"
+attachments:
+  - title: "토론문"
+    file: /files/2022-07-04-mental-health-smart-technology-discussion.pdf
+toc: false
+---
+
+- **행사**: 고려대학교 예방의학교실 Preventive Medicine Grand Rounds(PMGR)
+- **역할**: 토론
+
+자료는 위 첨부파일에서 PDF로 볼 수 있습니다.

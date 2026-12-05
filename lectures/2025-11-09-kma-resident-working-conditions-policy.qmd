@@ -1,0 +1,14 @@
+---
+title: "전공의 근로환경 개선 정책"
+date: 2025-11-09
+description: "제42차 대한의사협회 온라인 종합학술대회"
+attachments:
+  - title: "강의자료"
+    file: /files/2025-11-09-kma-resident-working-conditions-policy.pdf
+toc: false
+---
+
+- **과정**: 2025년 제42차 대한의사협회 온라인 종합학술대회(연수교육)
+- **담당**: 강의
+
+자료는 위 첨부파일에서 PDF로 볼 수 있습니다.

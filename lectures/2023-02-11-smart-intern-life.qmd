@@ -1,0 +1,14 @@
+---
+title: "슬기로운 인턴생활"
+date: 2023-02-11
+description: "대한의사협회 새내기 의사 오리엔테이션"
+attachments:
+  - title: "강의자료"
+    file: /files/2023-02-11-smart-intern-life.pdf
+toc: false
+---
+
+- **과정**: 대한의사협회 새내기 의사 대상 강의
+- **담당**: 강의(대한전공의협의회 회장)
+
+자료는 위 첨부파일에서 PDF로 볼 수 있습니다.

@@ -1,0 +1,16 @@
+---
+title: "현행 인턴제도의 문제점과 개선방안"
+date: 2026-04-11
+description: "대한의료정책학교 정책전문가 과정"
+attachments:
+  - title: "강의자료"
+    file: /files/2026-04-11-kamp-internship-reform-1.pdf
+  - title: "강의록"
+    file: /files/2026-04-11-kamp-internship-reform-2.pdf
+toc: false
+---
+
+- **과정**: 대한의료정책학교(KAMP) 정책전문가 과정 2기
+- **담당**: 강의
+
+자료는 위 첨부파일에서 PDF로 볼 수 있습니다.

@@ -1,0 +1,15 @@
+---
+title: "필수의료 지원정책의 문제점과 한국형 개선방안 모색"
+date: 2023-06-15
+categories: [토론문, 보건의료정책]
+description: "2023 대한의학회 학술대회 메인세션 패널 토론"
+attachments:
+  - title: "토론문"
+    file: /files/2023-06-15-essential-care-support-policy.pdf
+toc: false
+---
+
+- **행사**: 2023 대한의학회 학술대회 메인세션
+- **역할**: 패널 토론(대한전공의협의회 회장)
+
+자료는 위 첨부파일에서 PDF로 볼 수 있습니다.

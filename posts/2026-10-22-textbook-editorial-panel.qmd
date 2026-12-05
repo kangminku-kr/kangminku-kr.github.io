@@ -1,0 +1,17 @@
+---
+title: "예방의학 교과서 편집위원회 패널토의 지정토론"
+date: 2026-10-22
+categories: [토론문, 발표자료, 예방의학]
+description: "대한예방의학회 제78차 가을학술대회 교과서 편집위원회 패널토의"
+attachments:
+  - title: "토론문"
+    file: /files/2026-10-22-textbook-editorial-panel-1.pdf
+  - title: "발표자료"
+    file: /files/2026-10-22-textbook-editorial-panel-2.pdf
+toc: false
+---
+
+- **행사**: 대한예방의학회 제78차 가을학술대회 교과서 편집위원회 패널토의
+- **역할**: 지정토론
+
+자료는 위 첨부파일에서 PDF로 볼 수 있습니다.

@@ -1,0 +1,15 @@
+---
+title: "보건의료인이 환자의 건강을 지키는 동시에"
+date: 2023-07-19
+categories: [토론문, 노동과 건강]
+description: "의료현안 연속토론회 5차 토론문"
+attachments:
+  - title: "토론문"
+    file: /files/2023-07-19-health-workers-and-citizen-health.pdf
+toc: false
+---
+
+- **행사**: 국회 의료현안 연속토론회 5차(직역 간 협력과 시민건강)
+- **역할**: 토론(대한전공의협의회 회장)
+
+자료는 위 첨부파일에서 PDF로 볼 수 있습니다.

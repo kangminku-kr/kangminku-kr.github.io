@@ -1,0 +1,14 @@
+---
+title: "의료적정성"
+date: 2023-02-06
+description: "서울대학교 의과대학 의학과 4학년 「인간·사회·의료 7」"
+attachments:
+  - title: "강의자료"
+    file: /files/2023-02-06-snu-healthcare-appropriateness.pdf
+toc: false
+---
+
+- **과목**: 서울대학교 의과대학 의학과 4학년 「인간·사회·의료 7」
+- **담당**: 초청 강의
+
+자료는 위 첨부파일에서 PDF로 볼 수 있습니다.

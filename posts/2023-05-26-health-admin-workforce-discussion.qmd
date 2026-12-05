@@ -1,0 +1,17 @@
+---
+title: "의사인력정책 토론"
+date: 2023-05-26
+categories: [토론문, 보건의료정책]
+description: "한국보건행정학회 메인세션 토론"
+attachments:
+  - title: "토론 개요"
+    file: /files/2023-05-26-health-admin-workforce-discussion-1.pdf
+  - title: "참고자료"
+    file: /files/2023-05-26-health-admin-workforce-discussion-2.pdf
+toc: false
+---
+
+- **행사**: 한국보건행정학회 학술대회 메인세션(의사인력정책)
+- **역할**: 토론(대한전공의협의회 회장)
+
+자료는 위 첨부파일에서 PDF로 볼 수 있습니다.

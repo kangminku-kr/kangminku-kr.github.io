@@ -25,12 +25,13 @@ collections:
     extension: qmd
     format: frontmatter
     slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
-    summary: "{{date}} · {{title}}"
+    summary: "{{date}} · {{title}}{{draft | ternary(' · 비공개', '')}}"
     sortable_fields: [date, title]
     view_filters:
       - { label: 노동과 건강, field: categories, pattern: 노동과 건강 }
       - { label: 보건의료정책, field: categories, pattern: 보건의료정책 }
       - { label: 연구 노트, field: categories, pattern: 연구 노트 }
+      - { label: 비공개 글만, field: draft, pattern: true }
     # 미리보기 칸은 사이트 모양과 달라 끄고, 편집 칸을 넓게 쓴다
     editor:
       preview: false
@@ -39,6 +40,7 @@ collections:
       - label: 제목
         name: title
         widget: string
+      - { label: 비공개, name: draft, widget: boolean, default: false, required: false, hint: "켜면 사이트에 올라가지 않고 이 편집기에서만 보입니다. 끄면 공개됩니다." }
       - label: 본문
         name: body
         widget: markdown
@@ -48,7 +50,7 @@ collections:
         widget: select
         multiple: true
         required: false
-        options: [근황, 기고, 발제문, 노동과 건강, 보건의료정책, 사회역학, 예방의학, 감염병, 연구 노트, 읽기 노트, 강의와 교육, 일상]
+        options: [근황, 기고, 발제문, 토론문, 발표자료, 대학원 발제문, 노동과 건강, 보건의료정책, 사회역학, 예방의학, 감염병, 연구 노트, 읽기 노트, 강의와 교육, 일상]
         hint: "여러 개 고를 수 있습니다. 분류를 더하려면 말씀해 주세요."
       - label: 날짜
         name: date
@@ -65,3 +67,72 @@ collections:
         name: image
         widget: image
         required: false
+      - label: 첨부파일
+        name: attachments
+        widget: list
+        required: false
+        hint: "발제문, 토론문, 강의자료 PDF를 올리면 글 맨 위에 내려받기 단추가 생깁니다."
+        fields:
+          - { label: 이름, name: title, widget: string, required: false }
+          - { label: 파일, name: file, widget: file, media_folder: /files, public_folder: /files }
+
+  - name: lectures
+    label: 강의자료
+    label_singular: 강의
+    description: "강의 한 건마다 하나. 제목, 날짜, 과정과 기관을 적고 PDF를 첨부하면 강의자료 탭에 올라갑니다."
+    folder: lectures
+    create: true
+    extension: qmd
+    format: frontmatter
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    summary: "{{date}} · {{title}}{{draft | ternary(' · 비공개', '')}}"
+    sortable_fields: [date, title]
+    view_filters:
+      - { label: 비공개 글만, field: draft, pattern: true }
+    editor:
+      preview: false
+    fields:
+      - { label: 강의 제목, name: title, widget: string }
+      - { label: 비공개, name: draft, widget: boolean, default: false, required: false, hint: "켜면 사이트에 올라가지 않고 이 편집기에서만 보입니다. 끄면 공개됩니다." }
+      - { label: 날짜, name: date, widget: datetime, format: "YYYY-MM-DD", time_format: false, default: "{{now}}" }
+      - { label: 과정과 기관, name: description, widget: string, hint: "예: 고려대학교 의과대학 의료법규" }
+      - label: 첨부파일
+        name: attachments
+        widget: list
+        required: false
+        hint: "발제문, 토론문, 강의자료 PDF를 올리면 글 맨 위에 내려받기 단추가 생깁니다."
+        fields:
+          - { label: 이름, name: title, widget: string, required: false }
+          - { label: 파일, name: file, widget: file, media_folder: /files, public_folder: /files }
+      - { label: 설명, name: body, widget: markdown, required: false }
+
+  - name: notes
+    label: 읽기 노트
+    label_singular: 노트
+    description: "책, 보고서를 읽고 정리한 노트. 블로그 목록과 따로 읽기 노트 탭에 올라갑니다."
+    folder: notes
+    create: true
+    extension: qmd
+    format: frontmatter
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    summary: "{{date}} · {{title}}{{draft | ternary(' · 비공개', '')}}"
+    sortable_fields: [date, title]
+    view_filters:
+      - { label: 비공개 글만, field: draft, pattern: true }
+    editor:
+      preview: false
+    fields:
+      - { label: 제목, name: title, widget: string }
+      - { label: 비공개, name: draft, widget: boolean, default: false, required: false, hint: "켜면 사이트에 올라가지 않고 이 편집기에서만 보입니다. 끄면 공개됩니다." }
+      - { label: 날짜, name: date, widget: datetime, format: "YYYY-MM-DD", time_format: false, default: "{{now}}" }
+      - { label: 읽은 자료, name: description, widget: string, hint: "예: 읽기 노트: 저자. (연도). 제목. 출판사." }
+      - { label: 분류, name: categories, widget: hidden, default: [읽기 노트] }
+      - { label: 본문, name: body, widget: markdown }
+      - label: 첨부파일
+        name: attachments
+        widget: list
+        required: false
+        hint: "발제문, 토론문, 강의자료 PDF를 올리면 글 맨 위에 내려받기 단추가 생깁니다."
+        fields:
+          - { label: 이름, name: title, widget: string, required: false }
+          - { label: 파일, name: file, widget: file, media_folder: /files, public_folder: /files }
