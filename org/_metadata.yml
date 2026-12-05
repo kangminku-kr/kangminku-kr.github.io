@@ -1,0 +1,7 @@
+# 단체 활동 공통 설정: 대한전공의협의회, 총학생회처럼 활동한 단체 명의 글. 개인 블로그와 나눈다(2026-12-05)
+author: "Minku Kang"
+toc: false
+title-block-banner: false
+lang: ko
+filters:
+  - ../assets/filters/attachments.lua

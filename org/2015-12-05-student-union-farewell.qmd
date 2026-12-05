@@ -1,8 +1,10 @@
 ---
 title: "총학생회 임기 마지막 인사"
 date: 2015-12-05
-categories: [근황]
-description: "고려대학교 제47대 총학생회 지음 부총학생회장 임기를 마치며 쓴 인사"
+categories: [고려대학교 총학생회, 퇴임사]
+aliases:
+  - /posts/2015-12-05-student-union-farewell.html
+description: "고려대학교 총학생회 · 퇴임 인사"
 toc: false
 ---
 
