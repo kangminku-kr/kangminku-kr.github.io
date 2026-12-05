@@ -1,0 +1,13 @@
+# 발표 및 토론 공통 설정: 발제, 토론, 학술발표, 세미나, 대학원 수업 자료. 자료는 attachments의 PDF(2026-12-05)
+author: "Minku Kang"
+toc: false
+toc-location: right
+toc-title: "목차"
+toc-depth: 3
+number-sections: false
+title-block-banner: false
+reference-location: margin
+fig-cap-location: bottom
+lang: ko
+filters:
+  - ../assets/filters/attachments.lua

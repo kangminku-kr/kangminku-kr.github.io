@@ -1,0 +1,17 @@
+---
+title: "Hankivsky의 교차성 논의 발제"
+date: 2022-12-23
+categories: [세미나와 연구모임, 사회역학]
+aliases:
+  - /posts/2022-12-23-intersectionality-hankivsky-seminar.html
+description: "한국건강형평성학회 Intersectionality 세미나 발제문"
+attachments:
+  - title: "발제문"
+    file: /files/2022-12-23-intersectionality-hankivsky-seminar.pdf
+toc: false
+---
+
+- **행사**: 한국건강형평성학회 Intersectionality 세미나
+- **역할**: 발제
+
+자료는 위 첨부파일에서 PDF로 볼 수 있습니다.

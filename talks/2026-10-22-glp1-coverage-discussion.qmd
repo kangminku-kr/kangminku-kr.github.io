@@ -1,0 +1,17 @@
+---
+title: "GLP-1 급여화 세션 지정토론문"
+date: 2026-10-22
+categories: [토론, 보건의료정책]
+aliases:
+  - /posts/2026-10-22-glp1-coverage-discussion.html
+description: "대한예방의학회 제78차 가을학술대회 지정토론"
+attachments:
+  - title: "토론문"
+    file: /files/2026-10-22-glp1-coverage-discussion.pdf
+toc: false
+---
+
+- **행사**: 대한예방의학회 제78차 가을학술대회 GLP-1 급여화 세션
+- **역할**: 지정토론
+
+자료는 위 첨부파일에서 PDF로 볼 수 있습니다.

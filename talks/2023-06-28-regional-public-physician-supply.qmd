@@ -1,0 +1,17 @@
+---
+title: "지역 공공의료 의사인력 수급대책 토론문"
+date: 2023-06-28
+categories: [토론, 보건의료정책]
+aliases:
+  - /posts/2023-06-28-regional-public-physician-supply.html
+description: "의료현안 연속토론회 3차 토론문"
+attachments:
+  - title: "토론문"
+    file: /files/2023-06-28-regional-public-physician-supply.pdf
+toc: false
+---
+
+- **행사**: 국회 의료현안 연속토론회 3차 「공공의료를 위한 조건부 의사」
+- **역할**: 토론(대한전공의협의회 회장)
+
+자료는 위 첨부파일에서 PDF로 볼 수 있습니다.

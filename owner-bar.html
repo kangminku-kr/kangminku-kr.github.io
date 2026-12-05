@@ -26,9 +26,9 @@
   var path = location.pathname.replace(/^\/+/, "");
   if (path === "" || path.endsWith("/")) path += "index.html";
   var file = path.split("/").pop();
-  var BOARDS = { "blog.html": ["posts", "새 블로그 글"], "reading-notes.html": ["notes", "새 읽기 노트"],
+  var BOARDS = { "blog.html": ["posts", "새 블로그 글"], "reading-notes.html": ["notes", "새 읽기 노트"], "talks.html": ["talks", "새 발표 및 토론"],
                  "lectures.html": ["lectures", "새 강의자료"], "org.html": ["org", "새 단체 글"] };
-  var m = path.match(/^(posts|notes|lectures|org)\/([^/]+)\.html$/);
+  var m = path.match(/^(posts|notes|lectures|org|talks)\/([^/]+)\.html$/);
   var links = [];
   if (m) {
     links.push(["이 글 편집", ADMIN + m[1] + "/entries/" + decodeURIComponent(m[2]), true]);

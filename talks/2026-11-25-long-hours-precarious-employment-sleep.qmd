@@ -1,0 +1,17 @@
+---
+title: "장시간 노동과 불안정 고용"
+date: 2026-11-25
+categories: [세미나와 연구모임, 노동과 건강]
+aliases:
+  - /posts/2026-11-25-long-hours-precarious-employment-sleep.html
+description: "대한직업환경의학회 직업수면건강연구모임 발표"
+attachments:
+  - title: "발표자료"
+    file: /files/2026-11-25-long-hours-precarious-employment-sleep.pdf
+toc: false
+---
+
+- **행사**: 대한직업환경의학회 직업수면건강연구모임
+- **역할**: 발표
+
+자료는 위 첨부파일에서 PDF로 볼 수 있습니다.

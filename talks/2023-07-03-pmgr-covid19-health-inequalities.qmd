@@ -1,0 +1,14 @@
+---
+title: "코로나19와 건강불평등"
+date: 2023-07-03
+description: "고려대학교 의과대학 예방의학교실 Preventive Medicine Grand Rounds"
+attachments:
+  - title: "발표자료"
+    file: /files/2023-07-03-pmgr-covid19-health-inequalities.pdf
+toc: false
+---
+
+- **행사**: 고려대학교 의과대학 예방의학교실 Preventive Medicine Grand Rounds
+- **역할**: 발표
+
+자료는 위 첨부파일에서 PDF로 볼 수 있습니다.

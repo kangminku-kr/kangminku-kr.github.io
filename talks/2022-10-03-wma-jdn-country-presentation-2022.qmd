@@ -1,0 +1,17 @@
+---
+title: "WMA Junior Doctors Network Country Presentation: Korea"
+date: 2022-10-03
+categories: [발제, 노동과 건강]
+aliases:
+  - /posts/2022-10-03-wma-jdn-country-presentation-2022.html
+description: "2022 세계의사회 베를린 총회 JDN 국가 발표"
+attachments:
+  - title: "발표자료"
+    file: /files/2022-10-03-wma-jdn-country-presentation-2022.pdf
+toc: false
+---
+
+- **행사**: World Medical Association Junior Doctors Network 회의(베를린)
+- **역할**: 한국 국가 발표
+
+자료는 위 첨부파일에서 PDF로 볼 수 있습니다.

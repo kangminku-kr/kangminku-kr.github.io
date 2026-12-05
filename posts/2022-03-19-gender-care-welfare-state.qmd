@@ -1,7 +1,7 @@
 ---
 title: "Gender, Care, Welfare State 발제문"
 date: 2022-03-19
-categories: [연구 노트, 사회역학]
+categories: [사회역학]
 description: "돌봄과 복지국가, 젠더에 관한 세미나 발제문"
 toc: false
 ---

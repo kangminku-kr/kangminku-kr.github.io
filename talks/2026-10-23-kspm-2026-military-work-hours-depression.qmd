@@ -1,0 +1,14 @@
+---
+title: "한국군의 근무시간, 교대근무와 우울의 연관성"
+date: 2026-10-23
+description: "제78차 대한예방의학회 가을학술대회 구연 발표"
+attachments:
+  - title: "발표자료"
+    file: /files/2026-10-23-kspm-2026-military-work-hours-depression.pdf
+toc: false
+---
+
+- **행사**: 제78차 대한예방의학회 가을학술대회
+- **역할**: 구연 발표
+
+자료는 위 첨부파일에서 PDF로 볼 수 있습니다.

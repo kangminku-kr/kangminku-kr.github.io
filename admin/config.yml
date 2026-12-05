@@ -30,7 +30,6 @@ collections:
     view_filters:
       - { label: 노동과 건강, field: categories, pattern: 노동과 건강 }
       - { label: 보건의료정책, field: categories, pattern: 보건의료정책 }
-      - { label: 연구 노트, field: categories, pattern: 연구 노트 }
       - { label: 비공개 글만, field: draft, pattern: true }
     # 미리보기 칸은 사이트 모양과 달라 끄고, 편집 칸을 넓게 쓴다
     editor:
@@ -50,7 +49,7 @@ collections:
         widget: select
         multiple: true
         required: false
-        options: [근황, 기고, 학술발표, 발제문, 토론문, 발표자료, 대학원 발제문, 노동과 건강, 보건의료정책, 사회역학, 예방의학, 감염병, 연구 노트, 읽기 노트, 강의와 교육, 일상]
+        options: [근황, 기고, 일상, 노동과 건강, 보건의료정책, 사회역학, 예방의학, 감염병, 강의와 교육]
         hint: "여러 개 고를 수 있습니다. 분류를 더하려면 말씀해 주세요."
       - label: 날짜
         name: date
@@ -167,3 +166,35 @@ collections:
         fields:
           - { label: 이름, name: title, widget: string, required: false }
           - { label: 파일, name: file, widget: file, media_folder: /files, public_folder: /files }
+
+  - name: talks
+    label: 발표 및 토론
+    label_singular: 발표 및 토론 자료
+    description: "학술발표, 토론회 발제와 토론, 세미나 발제, 대학원 수업 발제문. PDF를 첨부하면 글 맨 위에 단추가 생깁니다."
+    folder: talks
+    create: true
+    extension: qmd
+    format: frontmatter
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    summary: "{{date}} · {{title}}{{draft | ternary(' · 비공개', '')}}"
+    sortable_fields: [date, title]
+    view_filters:
+      - { label: 비공개 글만, field: draft, pattern: true }
+      - { label: 학술발표, field: categories, pattern: 학술발표 }
+      - { label: 토론, field: categories, pattern: 토론 }
+    editor:
+      preview: false
+    fields:
+      - { label: 제목, name: title, widget: string }
+      - { label: 비공개, name: draft, widget: boolean, default: false, required: false, hint: "켜면 사이트에 올라가지 않고 이 편집기에서만 보입니다. 끄면 공개됩니다." }
+      - { label: 날짜, name: date, widget: datetime, format: "YYYY-MM-DD", time_format: false, default: "{{now}}" }
+      - { label: 분류, name: categories, widget: select, multiple: true, required: false, options: [학술발표, 발제, 토론, 세미나와 연구모임, 대학원 수업, 노동과 건강, 보건의료정책, 사회역학, 예방의학, 감염병], hint: "종류 하나와 주제를 고릅니다." }
+      - { label: 개요, name: description, widget: string, required: false, hint: "행사 이름이나 한 줄 요약" }
+      - label: 첨부파일
+        name: attachments
+        widget: list
+        required: false
+        fields:
+          - { label: 이름, name: title, widget: string, required: false }
+          - { label: 파일, name: file, widget: file, media_folder: /files, public_folder: /files }
+      - { label: 본문, name: body, widget: markdown, required: false }

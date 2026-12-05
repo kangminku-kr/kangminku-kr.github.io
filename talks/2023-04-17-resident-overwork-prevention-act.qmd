@@ -1,0 +1,19 @@
+---
+title: "「전공의 과로방지법」(연속근무 24시간 제한)의 필요성"
+date: 2023-04-17
+categories: [발제, 노동과 건강]
+aliases:
+  - /posts/2023-04-17-resident-overwork-prevention-act.html
+description: "국회 2030 전공의 간담회 토론회 발제"
+attachments:
+  - title: "발제문"
+    file: /files/2023-04-17-resident-overwork-prevention-act-1.pdf
+  - title: "발표자료"
+    file: /files/2023-04-17-resident-overwork-prevention-act-2.pdf
+toc: false
+---
+
+- **행사**: 국회 토론회 「전공의 간담회: MZ세대 보건의료인력 근무환경 개선」
+- **역할**: 발제(대한전공의협의회 회장)
+
+자료는 위 첨부파일에서 PDF로 볼 수 있습니다.

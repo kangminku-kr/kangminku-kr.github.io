@@ -1,0 +1,17 @@
+---
+title: "병상자원의 적정한 관리방안과 수도권 대학병원 분원 설립 문제"
+date: 2023-08-03
+categories: [발제, 보건의료정책]
+aliases:
+  - /posts/2023-08-03-hospital-bed-resources-forum.html
+description: "적정 병상 관리 방안 마련을 위한 국회 토론회"
+attachments:
+  - title: "발표자료"
+    file: /files/2023-08-03-hospital-bed-resources-forum.pdf
+toc: false
+---
+
+- **행사**: 적정 병상 관리 방안 마련을 위한 국회 토론회(대한의사협회)
+- **역할**: 토론(대한전공의협의회 회장)
+
+자료는 위 첨부파일에서 PDF로 볼 수 있습니다.

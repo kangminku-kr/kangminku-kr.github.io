@@ -1,0 +1,17 @@
+---
+title: "PA(진료지원인력) 제도화 논쟁"
+date: 2023-05-24
+categories: [발제, 보건의료정책]
+aliases:
+  - /posts/2023-05-24-pa-institutionalization-debate.html
+description: "진료지원인력 제도화 논쟁의 배경과 쟁점"
+attachments:
+  - title: "발표자료"
+    file: /files/2023-05-24-pa-institutionalization-debate.pdf
+toc: false
+---
+
+- **발표**: 고려대학교 의과대학, 2023년 5월 24일
+- **이해상충**: 발표 당시 대한전공의협의회 회장
+
+자료는 위 첨부파일에서 PDF로 볼 수 있습니다.

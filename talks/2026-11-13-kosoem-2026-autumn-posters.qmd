@@ -1,0 +1,19 @@
+---
+title: "대한직업환경의학회 2026 가을학술대회 포스터 두 편"
+date: 2026-11-13
+categories: [학술발표, 노동과 건강]
+aliases:
+  - /posts/2026-11-13-kosoem-2026-autumn-posters.html
+description: "한국 전공의의 극단적 근무형태와 정신건강, 한국군의 노동시간, 교대근무와 우울"
+attachments:
+  - title: "전공의 근무형태와 정신건강"
+    file: /files/2026-11-13-kosoem-2026-autumn-posters-1.pdf
+  - title: "군 노동시간, 교대근무와 우울"
+    file: /files/2026-11-13-kosoem-2026-autumn-posters-2.pdf
+toc: false
+---
+
+- **행사**: 제76차 대한직업환경의학회 가을학술대회
+- **역할**: 포스터 발표 두 편
+
+자료는 위 첨부파일에서 PDF로 볼 수 있습니다.
