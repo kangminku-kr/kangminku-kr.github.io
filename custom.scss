@@ -714,3 +714,9 @@ a.mk-attach:hover{ border-color:$ink; }
 .mk-cat-row .category{ flex:none; cursor:pointer; color:$muted; padding:.2rem 0; border-bottom:1px solid transparent; }
 .mk-cat-row .category.active{ color:$ink; font-weight:600; border-bottom-color:$ink; }
 .mk-cat-row .quarto-category-count{ color:$muted; font-size:.78rem; }
+
+/* 휴대폰과 좁은 화면에서는 위 메뉴 막대를 늘 보이게 고정한다. 내리면 숨고 올리면 나타나는 동작(Quarto headroom)이
+   가로로 미는 탭 줄에서 손가락이 조금만 흔들려도 켜졌다 꺼져 화면이 흔들렸다(2026-12-05 본부장 지시). */
+@media (max-width: 991.98px){
+  #quarto-header.headroom, #quarto-header.headroom--unpinned, #quarto-header.headroom--pinned{ transform:none !important; transition:none !important; top:0 !important; }
+}
