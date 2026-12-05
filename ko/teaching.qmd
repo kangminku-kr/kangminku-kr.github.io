@@ -1,6 +1,6 @@
 ---
 title: "교육수련"
-pagetitle: "교육 — 강민구"
+pagetitle: "교육수련 — 강민구"
 lang: ko
 toc: true
 toc-depth: 2
