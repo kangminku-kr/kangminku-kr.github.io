@@ -694,13 +694,13 @@ a.mk-attach:hover{ border-color:$ink; }
   .quarto-listing-table .listing-title{ font-size:1rem; line-height:1.45; }
   .quarto-listing-table .listing-categories,
   .quarto-listing-table .listing-description{ font-size:.8rem; color:$muted; line-height:1.4; }
-  .mk-blog-tabs{ display:flex; flex-wrap:nowrap; gap:1.1rem; overflow-x:auto; -webkit-overflow-scrolling:touch; scrollbar-width:none; white-space:nowrap; }
+  .mk-blog-tabs{ display:flex; flex-wrap:nowrap; gap:1.1rem; width:0; min-width:100%; overflow-x:auto; -webkit-overflow-scrolling:touch; scrollbar-width:none; white-space:nowrap; }
   .mk-blog-tabs::-webkit-scrollbar{ display:none; }
   .mk-blog-tabs a{ flex:none; }
 }
 
 /* 좁은 화면의 분류 줄(_blog-tabs.html이 옮겨 온다): 가로로 밀어 보는 낮은 글자 줄. 고른 분류는 굵게 밑줄. */
-.mk-cat-row{ display:flex; flex-wrap:nowrap; gap:1rem; overflow-x:auto; scrollbar-width:none; white-space:nowrap; margin:-.4rem 0 1rem; padding-bottom:.2rem; font-size:.85rem; }
+.mk-cat-row{ display:flex; flex-wrap:nowrap; gap:1rem; width:0; min-width:100%; overflow-x:auto; scrollbar-width:none; white-space:nowrap; margin:-.4rem 0 1rem; padding-bottom:.2rem; font-size:.85rem; }
 .mk-cat-row::-webkit-scrollbar{ display:none; }
 .mk-cat-row .category{ flex:none; cursor:pointer; color:$muted; padding:.2rem 0; border-bottom:1px solid transparent; }
 .mk-cat-row .category.active{ color:$ink; font-weight:600; border-bottom-color:$ink; }
