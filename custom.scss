@@ -683,3 +683,18 @@ a.mk-attach:hover{ border-color:$ink; }
 #title-block-header > div:has(> .description){ order:3; margin-top:.9rem; }
 #title-block-header .description{ display:flex; gap:.8rem; align-items:baseline; color:$body-color; font-size:.98rem; line-height:1.6; }
 #title-block-header .description::before{ content:"개요"; flex:none; color:$muted; font-size:.82rem; }
+
+/* 휴대폰(2026-12-05): 목록 표를 세 칸 대신 한 줄씩 쌓는다. 날짜는 한 줄로 작게, 제목, 그 아래 분류나 설명을 작게 둔다.
+   블로그 구역 탭은 줄바꿈 대신 가로로 밀어 본다. */
+@media (max-width: 575.98px){
+  .quarto-listing-table thead{ display:none; }
+  .quarto-listing-table tbody tr{ display:flex; flex-direction:column; gap:.15rem; padding:.7rem 0; border-bottom:1px solid $border-color; }
+  .quarto-listing-table tbody td{ display:block; border:0 !important; padding:0 !important; }
+  .quarto-listing-table .listing-date{ font-size:.78rem; color:$muted; white-space:nowrap; }
+  .quarto-listing-table .listing-title{ font-size:1rem; line-height:1.45; }
+  .quarto-listing-table .listing-categories,
+  .quarto-listing-table .listing-description{ font-size:.8rem; color:$muted; line-height:1.4; }
+  .mk-blog-tabs{ display:flex; flex-wrap:nowrap; gap:1.1rem; overflow-x:auto; -webkit-overflow-scrolling:touch; scrollbar-width:none; white-space:nowrap; }
+  .mk-blog-tabs::-webkit-scrollbar{ display:none; }
+  .mk-blog-tabs a{ flex:none; }
+}

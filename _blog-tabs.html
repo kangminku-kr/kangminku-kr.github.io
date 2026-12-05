@@ -8,6 +8,7 @@
 <script>
 (function () {
   var f = location.pathname.split("/").pop() || "blog.html";
-  document.querySelectorAll(".mk-blog-tabs a").forEach(function (a) { if (a.getAttribute("href") === f) a.setAttribute("aria-current", "page"); });
+  document.querySelectorAll(".mk-blog-tabs a").forEach(function (a) { if (a.getAttribute("href") === f) { a.setAttribute("aria-current", "page");
+    var n = a.parentNode; n.scrollLeft = a.offsetLeft - (n.clientWidth - a.offsetWidth) / 2; } });
 })();
 </script>
