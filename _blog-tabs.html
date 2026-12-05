@@ -9,7 +9,9 @@
 (function () {
   var f = location.pathname.split("/").pop() || "blog.html";
   document.querySelectorAll(".mk-blog-tabs a").forEach(function (a) { if (a.getAttribute("href") === f) { a.setAttribute("aria-current", "page");
-    var n = a.parentNode; n.scrollLeft = a.offsetLeft - (n.clientWidth - a.offsetWidth) / 2; } });
+    // 지금 탭이 화면 밖에 걸리면 그 탭이 왼쪽 끝에 오도록 민다(가운데 맞추면 앞 탭 글자가 반쯤 잘려 보였다)
+    var n = a.parentNode, ar = a.getBoundingClientRect(), nr = n.getBoundingClientRect();
+    if (ar.right > nr.right - 22 || ar.left < nr.left) n.scrollLeft += ar.left - nr.left; } });
   // 휴대폰과 좁은 화면에서는 오른쪽 분류 칸이 숨으므로, 분류 목록을 탭 아래 가로 줄로 옮긴다(옮기면 클릭 동작도 그대로 따라온다).
   function moveCats() {
     var c = document.querySelector(".quarto-listing-category"), nav = document.querySelector(".mk-blog-tabs");

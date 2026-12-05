@@ -26,15 +26,8 @@ listing:
 (function () {
   var d = new Date(), z = function (n) { return (n < 10 ? "0" : "") + n; };
   var day = d.getFullYear() + "-" + z(d.getMonth() + 1) + "-" + z(d.getDate());
-  var tpl = "---
-title: \"제목\"
-date: " + day + "
-categories: [분류]
-description: \"한 줄 요약\"
----
-
-본문을 마크다운으로 씁니다.
-";
+  var tpl = ["---", "title: \"제목\"", "date: " + day, "categories: [분류]", "description: \"한 줄 요약\"", "---", "",
+    "본문을 마크다운으로 씁니다.", ""].join("\n");
   document.getElementById("mk-write").href = "https://github.com/kangminku-kr/kangminku-kr.github.io/new/main/posts?filename=" +
     encodeURIComponent(day + "-new-post.qmd") + "&value=" + encodeURIComponent(tpl);
 })();

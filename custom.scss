@@ -78,6 +78,8 @@ body{
            keep-all 로 어절 단위 줄바꿈. (일본어는 띄어쓰기가 없어 keep-all 을 주면
            줄이 끊기지 않고 넘치므로 한국어에만 적용한다.)                        */
 html[lang="ko"] body{ word-break:keep-all; }
+/* 블로그와 단체 활동 글은 사이트 언어가 en이라 위 규칙을 못 받아 한국어 본문이 글자 단위로 끊겼다(2026-12-05). 일본어만 빼고 적용한다. */
+html:not([lang="ja"]) body{ word-break:keep-all; overflow-wrap:break-word; }
 /* 독일어·러시아어의 긴 합성어가 좁은 그리드 칸을 넘치지 않도록 */
 .mk-list .t, .mk-list .m, .mk-theme h3, .mk-theme p,
 main.content p, main.content li, main.content td{ overflow-wrap:break-word; }
@@ -694,13 +696,20 @@ a.mk-attach:hover{ border-color:$ink; }
   .quarto-listing-table .listing-title{ font-size:1rem; line-height:1.45; }
   .quarto-listing-table .listing-categories,
   .quarto-listing-table .listing-description{ font-size:.8rem; color:$muted; line-height:1.4; }
-  .mk-blog-tabs{ display:flex; flex-wrap:nowrap; gap:1.1rem; width:0; min-width:100%; overflow-x:auto; -webkit-overflow-scrolling:touch; scrollbar-width:none; white-space:nowrap; }
+  .mk-blog-tabs{ display:flex; flex-wrap:nowrap; gap:1.1rem; width:0; min-width:100%; overflow-x:auto; -webkit-overflow-scrolling:touch; scrollbar-width:none; white-space:nowrap; overscroll-behavior-x:contain; touch-action:pan-x; }
   .mk-blog-tabs::-webkit-scrollbar{ display:none; }
   .mk-blog-tabs a{ flex:none; }
 }
 
 /* 좁은 화면의 분류 줄(_blog-tabs.html이 옮겨 온다): 가로로 밀어 보는 낮은 글자 줄. 고른 분류는 굵게 밑줄. */
-.mk-cat-row{ display:flex; flex-wrap:nowrap; gap:1rem; width:0; min-width:100%; overflow-x:auto; scrollbar-width:none; white-space:nowrap; margin:-.4rem 0 1rem; padding-bottom:.2rem; font-size:.85rem; }
+.mk-cat-row{ display:flex; flex-wrap:nowrap; gap:1rem; width:0; min-width:100%; overflow-x:auto; scrollbar-width:none; white-space:nowrap; margin:-.4rem 0 1rem; padding-bottom:.2rem; font-size:.85rem; overscroll-behavior-x:contain; touch-action:pan-x; }
+/* 가로로 미는 줄(탭, 분류): 손가락이 조금만 위아래로 흘러도 페이지가 세로로 움직여 위 메뉴 막대가 숨었다 나타나며 화면이 흔들렸다.
+   touch-action:pan-x로 이 줄에서 시작한 손짓은 가로로만 받고, overscroll-behavior로 끝에 닿아도 페이지나 뒤로 가기로 번지지 않게 한다(2026-12-05).
+   오른쪽 끝은 흐리게 해 옆으로 더 있다는 것을 보인다. */
+.mk-cat-row{ -webkit-mask-image:linear-gradient(to right, #000 calc(100% - 22px), transparent 100%); mask-image:linear-gradient(to right, #000 calc(100% - 22px), transparent 100%); }
+@media (max-width: 575.98px){
+  .mk-blog-tabs{ -webkit-mask-image:linear-gradient(to right, #000 calc(100% - 22px), transparent 100%); mask-image:linear-gradient(to right, #000 calc(100% - 22px), transparent 100%); }
+}
 .mk-cat-row::-webkit-scrollbar{ display:none; }
 .mk-cat-row .category{ flex:none; cursor:pointer; color:$muted; padding:.2rem 0; border-bottom:1px solid transparent; }
 .mk-cat-row .category.active{ color:$ink; font-weight:600; border-bottom-color:$ink; }
