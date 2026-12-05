@@ -1,7 +1,7 @@
 ---
 title: "전공의 36시간 연속근무 제도 개선 연구 최종결과보고"
 date: 2024-01-03
-categories: [발제, 노동과 건강]
+categories: [발제와 세미나, 노동과 건강]
 aliases:
   - /posts/2024-01-03-resident-36-hour-shift-study-report.html
 description: "대한의사협회 의료정책연구소 연구 최종결과보고회 발표"

@@ -1,7 +1,7 @@
 ---
 title: "PA(진료지원인력) 제도화 논쟁"
 date: 2023-05-24
-categories: [발제, 보건의료정책]
+categories: [발제와 세미나, 보건의료정책]
 aliases:
   - /posts/2023-05-24-pa-institutionalization-debate.html
 description: "진료지원인력 제도화 논쟁의 배경과 쟁점"

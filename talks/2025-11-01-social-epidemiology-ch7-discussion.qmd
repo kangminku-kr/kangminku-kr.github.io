@@ -1,7 +1,7 @@
 ---
 title: "사회역학-정책협동세미나 7장 토론문"
 date: 2025-11-01
-categories: [세미나와 연구모임, 사회역학]
+categories: [발제와 세미나, 사회역학]
 aliases:
   - /posts/2025-11-01-social-epidemiology-ch7-discussion.html
 description: "한국건강형평성학회 사회역학-정책협동세미나 토론문"

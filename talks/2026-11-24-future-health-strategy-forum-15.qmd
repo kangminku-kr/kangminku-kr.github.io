@@ -1,7 +1,7 @@
 ---
 title: "제15차 미래 건강전략 포럼 토론"
 date: 2026-11-24
-categories: [발제, 토론, 보건의료정책]
+categories: [발제와 세미나, 토론, 보건의료정책]
 aliases:
   - /posts/2026-11-24-future-health-strategy-forum-15.html
 description: "한국건강증진개발원 미래 건강전략 포럼 토론"

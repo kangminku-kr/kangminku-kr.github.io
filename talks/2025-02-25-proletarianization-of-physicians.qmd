@@ -1,7 +1,7 @@
 ---
 title: "의사의 프롤레타리아화 논쟁"
 date: 2025-02-25
-categories: [세미나와 연구모임, 사회역학]
+categories: [발제와 세미나, 사회역학]
 aliases:
   - /posts/2025-02-25-proletarianization-of-physicians.html
 description: "건강정책학회 세미나 발제문"

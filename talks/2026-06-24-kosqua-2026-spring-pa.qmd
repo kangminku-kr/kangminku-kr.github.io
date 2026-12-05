@@ -1,7 +1,7 @@
 ---
 title: "진료지원인력(PA) 발표와 종합토론"
 date: 2026-06-24
-categories: [발제, 토론, 보건의료정책]
+categories: [발제와 세미나, 토론, 보건의료정책]
 aliases:
   - /posts/2026-06-24-kosqua-2026-spring-pa.html
 description: "한국의료질향상학회 2026 봄 학술대회 PA 세션"

@@ -171,7 +171,7 @@ collections:
   - name: talks
     label: 발표 및 토론
     label_singular: 발표 및 토론 자료
-    description: "학술발표, 토론회 발제와 토론, 세미나 발제, 대학원 수업 발제문. PDF를 첨부하면 글 맨 위에 단추가 생깁니다."
+    description: "발표하고 토론한 자료. PDF를 첨부하면 글 맨 위에 단추가 생깁니다."
     folder: talks
     create: true
     extension: qmd
@@ -189,7 +189,7 @@ collections:
       - { label: 제목, name: title, widget: string }
       - { label: 비공개, name: draft, widget: boolean, default: false, required: false, hint: "켜면 사이트에 올라가지 않고 이 편집기에서만 보입니다. 끄면 공개됩니다." }
       - { label: 날짜, name: date, widget: datetime, format: "YYYY-MM-DD", time_format: false, default: "{{now}}" }
-      - { label: 분류, name: categories, widget: select, multiple: true, required: false, options: [학술발표, 발제, 토론, 세미나와 연구모임, 대학원 수업, 노동과 건강, 보건의료정책, 사회역학, 예방의학, 감염병, 전공의 수련, 사회정책, 사회학], hint: "종류 하나와 주제를 고릅니다." }
+      - { label: 분류, name: categories, widget: select, multiple: true, required: false, options: [학술발표, 발제와 세미나, 토론, 대학원 수업, 노동과 건강, 보건의료정책, 사회역학, 예방의학, 감염병, 전공의 수련, 사회정책, 사회학], hint: "종류 하나와 주제를 고릅니다." }
       - { label: 개요, name: description, widget: string, required: false, hint: "행사 이름이나 한 줄 요약" }
       - label: 첨부파일
         name: attachments
