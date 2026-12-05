@@ -658,3 +658,9 @@ details.mk-press-d > summary:hover{ color:$accent-h; }
 .mk-blog-bar{ display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; margin:.2rem 0 .6rem; }
 .mk-blog-bar .mk-blog-write{ margin:0; }
 .mk-blog-bar .quarto-listing-filter{ margin:0 0 0 auto !important; width:auto; max-width:260px; }
+
+// 블로그 글: 네이버에서 옮긴 글의 출처, 정책노트 상자와 표(2026-12-05)
+.note-box{ background:$wash; border:1px solid $hair; border-radius:4px; padding:.85rem 1.1rem; margin:1.2rem 0; font-size:.95em; }
+.note-box p:last-child{ margin-bottom:0; }
+#quarto-document-content table{ font-size:.9em; }
+#quarto-document-content h3{ margin-top:1.8rem; }

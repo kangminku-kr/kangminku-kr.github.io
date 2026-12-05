@@ -1,0 +1,21 @@
+---
+title: "읽기 노트 Reading Notes"
+pagetitle: "읽기 노트 — 강민구"
+lang: ko
+listing:
+  contents: notes
+  sort: "date desc"
+  type: table
+  categories: false
+  fields: [date, title, description]
+  field-display-names:
+    date: "날짜 Date"
+    title: "제목 Title"
+    description: "읽은 자료 Source"
+  date-format: "YYYY-MM-DD"
+  page-size: 10000
+  sort-ui: false
+  filter-ui: true
+---
+
+보고서와 책을 읽고 요점을 정리한 노트입니다. 제 글은 [블로그](blog.html)에 따로 모았습니다.

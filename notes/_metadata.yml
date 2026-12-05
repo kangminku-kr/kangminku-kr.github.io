@@ -1,0 +1,11 @@
+# 블로그 글 공통 설정: 오른쪽 목차(## 제목들), 각주, 그림 번호, 콜아웃 상자를 쓸 수 있다
+author: "Minku Kang"
+toc: true
+toc-location: right
+toc-title: "목차"
+toc-depth: 3
+number-sections: false
+title-block-banner: false
+reference-location: margin
+fig-cap-location: bottom
+lang: ko
