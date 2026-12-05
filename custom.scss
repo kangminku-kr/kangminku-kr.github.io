@@ -682,5 +682,4 @@ a.mk-attach:hover{ border-color:$ink; }
 #title-block-header .quarto-title-meta{ order:2; }
 #title-block-header > div:has(> .description){ order:3; margin-top:.9rem; }
 #title-block-header .description{ display:flex; gap:.8rem; align-items:baseline; color:$body-color; font-size:.98rem; line-height:1.6; }
-#title-block-header .description::before{ content:"Summary"; flex:none; color:$muted; font-size:.82rem; }
-html[lang="ko"] #title-block-header .description::before{ content:"개요"; }
+#title-block-header .description::before{ content:"개요"; flex:none; color:$muted; font-size:.82rem; }
