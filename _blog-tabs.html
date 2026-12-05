@@ -1,0 +1,11 @@
+<nav class="mk-blog-tabs" aria-label="블로그 구역">
+  <a href="blog.html">블로그 Blog</a>
+  <a href="reading-notes.html">읽기 노트 Reading notes</a>
+  <a href="lectures.html">강의자료 Lectures</a>
+</nav>
+<script>
+(function () {
+  var f = location.pathname.split("/").pop() || "blog.html";
+  document.querySelectorAll(".mk-blog-tabs a").forEach(function (a) { if (a.getAttribute("href") === f) a.setAttribute("aria-current", "page"); });
+})();
+</script>
