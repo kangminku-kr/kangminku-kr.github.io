@@ -10,5 +10,12 @@
   var f = location.pathname.split("/").pop() || "blog.html";
   document.querySelectorAll(".mk-blog-tabs a").forEach(function (a) { if (a.getAttribute("href") === f) { a.setAttribute("aria-current", "page");
     var n = a.parentNode; n.scrollLeft = a.offsetLeft - (n.clientWidth - a.offsetWidth) / 2; } });
+  // 휴대폰과 좁은 화면에서는 오른쪽 분류 칸이 숨으므로, 분류 목록을 탭 아래 가로 줄로 옮긴다(옮기면 클릭 동작도 그대로 따라온다).
+  function moveCats() {
+    var c = document.querySelector(".quarto-listing-category"), nav = document.querySelector(".mk-blog-tabs");
+    if (!c || !nav || !window.matchMedia("(max-width: 991.98px)").matches) return;
+    c.classList.add("mk-cat-row"); nav.insertAdjacentElement("afterend", c);
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", moveCats); else moveCats();
 })();
 </script>
