@@ -1,5 +1,5 @@
 ---
-title: "교육"
+title: "교육수련"
 pagetitle: "교육 — 강민구"
 lang: ko
 toc: true
