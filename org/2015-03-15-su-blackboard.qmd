@@ -1,0 +1,14 @@
+---
+title: "블랙보드, 이런 식으로는 못쓰겠습니다"
+date: 2015-03-15
+categories: [고려대학교 총학생회, 대자보]
+description: "고려대학교 총학생회 · 대자보"
+attachments:
+  - title: "원본 PDF"
+    file: /files/2015-03-15-su-blackboard.pdf
+toc: false
+---
+
+![](images/su/2015-03-15-su-blackboard-1.png){fig-align="center"}
+
+*고려대학교 총학생회 명의로 낸 대자보입니다. 강민구는 2015년 제47대 총학생회 「지음」의 부총학생회장이었습니다.*

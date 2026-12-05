@@ -95,7 +95,7 @@ collections:
       - { label: 비공개, name: draft, widget: boolean, default: false, required: false, hint: "켜면 사이트에 올라가지 않고 이 편집기에서만 보입니다. 끄면 공개됩니다." }
       - { label: 날짜, name: date, widget: datetime, format: "YYYY-MM-DD", time_format: false, default: "{{now}}" }
       - { label: 과정과 기관, name: description, widget: string, hint: "예: 고려대학교 의과대학 의료법규" }
-      - { label: 분류, name: categories, widget: select, multiple: true, required: false, options: [의과대학 수업, 초청 강연, 의료법규, 노동과 건강, 보건의료정책, 사회역학, 예방의학, 감염병, 전공의 수련, 사회정책, 사회학], hint: "종류 하나와 주제를 고릅니다." }
+      - { label: 분류, name: categories, widget: select, multiple: true, required: false, options: [의과대학 수업, 초청 강연, 강연, 의료법규, 학생자치, 노동과 건강, 보건의료정책, 사회역학, 예방의학, 감염병, 전공의 수련, 사회정책, 사회학], hint: "종류 하나와 주제를 고릅니다." }
       - label: 첨부파일
         name: attachments
         widget: list

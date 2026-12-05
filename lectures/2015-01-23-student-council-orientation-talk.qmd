@@ -1,0 +1,15 @@
+---
+title: "총학생회에 말한다"
+date: 2015-01-23
+categories: [강연, 학생자치]
+description: "고려대학교 총학생회 학생회 새로배움터"
+attachments:
+  - title: "강연자료"
+    file: /files/2015-01-23-student-council-orientation-talk.pdf
+toc: false
+---
+
+- **과정**: 고려대학교 제47대 총학생회 「지음」 학생회 새로배움터(단과대학, 학과 학생회 대표자 연수)
+- **담당**: 강연(부총학생회장, 총학생회장단과 집행위원장 공동)
+
+자료는 위 첨부파일에서 PDF로 볼 수 있습니다.
