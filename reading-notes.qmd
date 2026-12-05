@@ -19,3 +19,5 @@ listing:
 ---
 
 보고서와 책을 읽고 요점을 정리한 노트입니다. 제 글은 [블로그](blog.html)에 따로 모았습니다.
+
+<script src="assets/mk-pager.js"></script>

@@ -1,11 +1,11 @@
-// Table pager: 10 / 20 / 50 / 100 rows per page (default 10). Used by the media press table and the blog listing.
+// Table pager: 10 / 20 / 50 / 100 rows per page (default 10, blog and reading-note listings 50). Used by the media press table and the blog listing.
 (function () {
   var LBL = { ko: "개씩 보기", en: "per page", ja: "件ずつ表示", fr: "par page", de: "pro Seite", es: "por página", ru: "на странице" };
   function el(tag, cls, txt) { var e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
 
   // tbody: table body whose <tr> children are paged. mount: element after which the controls are placed.
-  window.mkPager = function (tbody, mount, lang) {
-    var size = 10, page = 0;
+  window.mkPager = function (tbody, mount, lang, start) {
+    var size = start || 10, page = 0;
     var ui = el("div", "mk-pager");
     var sel = el("select"); sel.setAttribute("aria-label", LBL[lang] || LBL.en);
     [10, 20, 50, 100].forEach(function (n) { var o = el("option", null, String(n)); o.value = n; sel.appendChild(o); });
@@ -13,6 +13,7 @@
     var prev = el("button", null, "‹"), next = el("button", null, "›"), info = el("span", "mk-pager-info");
     prev.type = next.type = "button"; prev.setAttribute("aria-label", "previous"); next.setAttribute("aria-label", "next");
     var nav = el("span", "mk-pager-nav"); nav.appendChild(prev); nav.appendChild(info); nav.appendChild(next);
+    sel.value = String(size);
     ui.appendChild(lab); ui.appendChild(nav);
     mount.parentNode.insertBefore(ui, mount.nextSibling);
 
@@ -36,7 +37,7 @@
     document.querySelectorAll(".quarto-listing-table").forEach(function (tbl) {
       var tbody = tbl.querySelector("tbody"); if (!tbody) return;
       var lang = (document.documentElement.lang || "en").slice(0, 2);
-      var p = window.mkPager(tbody, tbl, lang);
+      var p = window.mkPager(tbody, tbl, lang, 50);
       p.apply();
       new MutationObserver(function () { p.reset(); }).observe(tbody, { childList: true });
     });
