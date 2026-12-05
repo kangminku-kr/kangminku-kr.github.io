@@ -1,0 +1,15 @@
+---
+title: "번아웃, 낙인, 그리고 도덕적 규율"
+date: 2026-09-01
+categories: [발제문, 노동과 건강]
+description: "한국건강형평성학회 노동정신건강 연구모임 제5회 발제"
+attachments:
+  - title: "발표자료"
+    file: /files/2026-09-01-burnout-stigma-moral-discipline.pdf
+toc: false
+---
+
+- **행사**: 한국건강형평성학회 노동정신건강 연구모임 제5회
+- **역할**: 발제
+
+자료는 위 첨부파일에서 PDF로 볼 수 있습니다.

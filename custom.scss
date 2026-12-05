@@ -675,3 +675,12 @@ details.mk-press-d > summary:hover{ color:$accent-h; }
 a.mk-attach{ display:inline-flex; align-items:center; gap:.45rem; padding:.3rem .7rem; border:1px solid $rule; border-radius:3px; background:$raised; color:$ink; text-decoration:none; font-size:.92em; }
 a.mk-attach:hover{ border-color:$ink; }
 .mk-attach-ext{ font-size:.72em; letter-spacing:.04em; color:$faint; }
+
+/* 글 머리: 한 줄 요약을 저자, 날짜 아래로 내리고 「개요」 라벨을 단다(본부장 2026-12-05) */
+#title-block-header.quarto-title-block{ display:flex; flex-direction:column; }
+#title-block-header .quarto-title{ order:1; }
+#title-block-header .quarto-title-meta{ order:2; }
+#title-block-header > div:has(> .description){ order:3; margin-top:.9rem; }
+#title-block-header .description{ display:flex; gap:.8rem; align-items:baseline; color:$body-color; font-size:.98rem; line-height:1.6; }
+#title-block-header .description::before{ content:"Summary"; flex:none; color:$muted; font-size:.82rem; }
+html[lang="ko"] #title-block-header .description::before{ content:"개요"; }
