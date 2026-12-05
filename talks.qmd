@@ -20,6 +20,6 @@ listing:
 
 {{< include _blog-tabs.html >}}
 
-발표하고 토론한 자료입니다. 오른쪽에서 종류나 주제별로 볼 수 있습니다.
+학술대회, 토론회, 세미나, 대학원 수업 발제 및 토론 자료입니다. 오른쪽에서 종류나 주제별로 볼 수 있습니다.
 
 <script src="assets/mk-pager.js"></script>
