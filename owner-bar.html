@@ -1,0 +1,65 @@
+<!-- 주인 편집 막대(2026-12-05): 편집기(/admin/)에 로그인한 브라우저에서만 보인다. 방문자에게는 아무것도 그리지 않는다.
+     글 페이지에서는 그 글을 편집기에서 바로 열고, 게시판에서는 새 글을 쓰고, 그 밖의 페이지는 GitHub에서 원본 qmd를 고친다. -->
+<style>
+  .mk-owner { position: fixed; right: 16px; bottom: 16px; z-index: 1050; display: flex; gap: 6px; align-items: center;
+    font-size: .82rem; background: #fff; border: 1px solid #d6d6d6; border-radius: 6px; padding: 6px; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+  .mk-owner a, .mk-owner button { font: inherit; color: #222; text-decoration: none; background: none; border: 1px solid transparent;
+    border-radius: 4px; padding: 4px 9px; cursor: pointer; white-space: nowrap; }
+  .mk-owner a:hover, .mk-owner button:hover { border-color: #bbb; background: #f6f6f6; }
+  .mk-owner .mk-primary { border-color: #222; }
+  .mk-owner .mk-label { color: #888; padding: 0 4px; }
+  .mk-owner-min { position: fixed; right: 16px; bottom: 16px; z-index: 1050; font-size: .78rem; color: #666; background: #fff;
+    border: 1px solid #d6d6d6; border-radius: 6px; padding: 4px 9px; cursor: pointer; }
+  @media print { .mk-owner, .mk-owner-min { display: none; } }
+  @media (max-width: 600px) { .mk-owner { left: 8px; right: 8px; bottom: 8px; flex-wrap: wrap; justify-content: center; } }
+</style>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search);
+  if (q.get("owner") === "0") localStorage.setItem("mk-owner-off", "1");
+  if (q.get("owner") === "1") localStorage.removeItem("mk-owner-off");
+  var loggedIn = !!localStorage.getItem("sveltia-cms.user");
+  if (!loggedIn || localStorage.getItem("mk-owner-off")) return;
+
+  var ADMIN = "/admin/#/collections/";
+  var REPO = "https://github.com/kangminku-kr/kangminku-kr.github.io/edit/main/";
+  var path = location.pathname.replace(/^\/+/, "");
+  if (path === "" || path.endsWith("/")) path += "index.html";
+  var file = path.split("/").pop();
+  var BOARDS = { "blog.html": ["posts", "새 블로그 글"], "reading-notes.html": ["notes", "새 읽기 노트"],
+                 "lectures.html": ["lectures", "새 강의자료"], "org.html": ["org", "새 단체 글"] };
+  var m = path.match(/^(posts|notes|lectures|org)\/([^/]+)\.html$/);
+  var links = [];
+  if (m) {
+    links.push(["이 글 편집", ADMIN + m[1] + "/entries/" + decodeURIComponent(m[2]), true]);
+    links.push(["새 글", ADMIN + m[1] + "/new"]);
+  } else if (BOARDS[file]) {
+    links.push([BOARDS[file][1], ADMIN + BOARDS[file][0] + "/new", true]);
+    links.push(["목록 관리", ADMIN + BOARDS[file][0]]);
+  } else {
+    links.push(["이 페이지 고치기(GitHub)", REPO + path.replace(/\.html$/, ".qmd"), true]);
+  }
+  links.push(["편집기", "/admin/"]);
+
+  function bar() {
+    var b = document.createElement("div"); b.className = "mk-owner"; b.setAttribute("role", "toolbar"); b.setAttribute("aria-label", "편집");
+    var l = document.createElement("span"); l.className = "mk-label"; l.textContent = "편집"; b.appendChild(l);
+    links.forEach(function (x) {
+      var a = document.createElement("a"); a.href = x[1]; a.textContent = x[0]; a.target = "_blank"; a.rel = "noopener";
+      if (x[2]) a.className = "mk-primary"; b.appendChild(a);
+    });
+    var v = document.createElement("button"); v.type = "button"; v.textContent = "방문자 화면";
+    v.title = "편집 막대를 숨기고 방문자가 보는 화면으로 봅니다";
+    v.onclick = function () { sessionStorage.setItem("mk-owner-hide", "1"); b.remove(); mini(); };
+    b.appendChild(v);
+    document.body.appendChild(b);
+  }
+  function mini() {
+    var s = document.createElement("button"); s.type = "button"; s.className = "mk-owner-min"; s.textContent = "편집";
+    s.title = "편집 막대 다시 보기";
+    s.onclick = function () { sessionStorage.removeItem("mk-owner-hide"); s.remove(); bar(); };
+    document.body.appendChild(s);
+  }
+  if (sessionStorage.getItem("mk-owner-hide")) mini(); else bar();
+})();
+</script>

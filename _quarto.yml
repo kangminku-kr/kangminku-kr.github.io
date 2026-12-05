@@ -74,6 +74,7 @@ format:
     include-after-body:
       - lang-toggle.html
       - profile-side.html
+      - owner-bar.html
     include-in-header:
       - lang-redirect.html
       - text: |
