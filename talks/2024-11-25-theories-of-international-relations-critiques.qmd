@@ -4,7 +4,7 @@ date: 2024-11-25
 categories: [대학원 수업]
 aliases:
   - /posts/2024-11-25-theories-of-international-relations-critiques.html
-description: "KDI국제정책대학원 2024년 가을학기 수업 주간 비평문"
+description: "한국개발연구원 국제정책대학원 2024년 가을학기 수업 주간 비평문"
 attachments:
   - title: "Critiques"
     file: /files/2024-11-25-theories-of-international-relations-critiques.pdf
