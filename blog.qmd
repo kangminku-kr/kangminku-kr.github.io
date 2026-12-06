@@ -1,5 +1,5 @@
 ---
-title: "단상 Notes"
+title: "블로그 Blogs"
 aliases:
   - /reading-notes.html
 listing:
