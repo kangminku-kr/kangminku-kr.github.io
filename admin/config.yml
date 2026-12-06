@@ -17,7 +17,7 @@ public_folder: images
 
 collections:
   - name: posts
-    label: 블로그 글
+    label: 에세이
     label_singular: 글
     description: "제목과 본문만 쓰면 됩니다. 저장하면 1~2분 뒤 블로그 게시판에 올라갑니다."
     folder: posts

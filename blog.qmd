@@ -1,5 +1,5 @@
 ---
-title: "Blog"
+title: "에세이 Essays"
 listing:
   contents: posts
   sort: "date desc"
