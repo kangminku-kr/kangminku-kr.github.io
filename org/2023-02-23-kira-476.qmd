@@ -72,4 +72,4 @@ toc: false
 
 - 원문 첨부: [\[대전협 입장문 230223\] 소아의료체계 개선대책(안)에 대한 본 회의 긴급 입장.pdf](https://youngmd.org/api/uploads/webpot/files/p20230223a2330eb65d85b_%5B%EB%8C%80%EC%A0%84%ED%98%91_%EC%9E%85%EC%9E%A5%EB%AC%B8_230223%5D_%EC%86%8C%EC%95%84%EC%9D%98%EB%A3%8C%EC%B2%B4%EA%B3%84_%EA%B0%9C%EC%84%A0%EB%8C%80%EC%B1%85%28%EC%95%88%29%EC%97%90_%EB%8C%80%ED%95%9C_%EB%B3%B8_%ED%9A%8C%EC%9D%98_%EA%B8%B4%EA%B8%89_%EC%9E%85%EC%9E%A5.pdf) (80KB)
 
-*대한전공의협의회 제26기 집행부 명의로 낸 입장문입니다. 원문: <https://youngmd.org/press/476>*
+[※ 대한전공의협의회 제26기 집행부 명의로 낸 입장문입니다. 원문: <https://youngmd.org/press/476>]{.mk-src-note}

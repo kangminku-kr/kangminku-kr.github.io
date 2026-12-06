@@ -91,4 +91,4 @@ toc: false
 
 - 원문 첨부: [\[대전협 입장문 230308\] 대통령실과 국회의 관심이 필요하나 정작 외면 받는 노동개혁.png](https://youngmd.org/api/uploads/webpot/files/p20230308136689416cdc7_%5B%EB%8C%80%EC%A0%84%ED%98%91_%EC%9E%85%EC%9E%A5%EB%AC%B8_230308%5D_%EB%8C%80%ED%86%B5%EB%A0%B9%EC%8B%A4%EA%B3%BC_%EA%B5%AD%ED%9A%8C%EC%9D%98_%EA%B4%80%EC%8B%AC%EC%9D%B4_%ED%95%84%EC%9A%94%ED%95%98%EB%82%98_%EC%A0%95%EC%9E%91_%EC%99%B8%EB%A9%B4_%EB%B0%9B%EB%8A%94_%EB%85%B8%EB%8F%99%EA%B0%9C%ED%98%81.png) (609KB)
 
-*대한전공의협의회 제26기 집행부 명의로 낸 입장문입니다. 원문: <https://youngmd.org/press/473>*
+[※ 대한전공의협의회 제26기 집행부 명의로 낸 입장문입니다. 원문: <https://youngmd.org/press/473>]{.mk-src-note}

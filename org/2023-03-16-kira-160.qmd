@@ -112,4 +112,4 @@ toc: false
 
 - 원문 첨부: [\[대전협 성명서 230316\] MZ 전공의 주당 100시간 근무, 윤석열 대통령 노동개혁 관심 필요.pdf](https://youngmd.org/api/uploads/webpot/files/p20230316d671ce6dfe579_%5B%EB%8C%80%EC%A0%84%ED%98%91_%EC%84%B1%EB%AA%85%EC%84%9C_230316%5D_MZ_%EC%A0%84%EA%B3%B5%EC%9D%98_%EC%A3%BC%EB%8B%B9_100%EC%8B%9C%EA%B0%84_%EA%B7%BC%EB%AC%B4%2C_%EC%9C%A4%EC%84%9D%EC%97%B4_%EB%8C%80%ED%86%B5%EB%A0%B9_%EB%85%B8%EB%8F%99%EA%B0%9C%ED%98%81_%EA%B4%80%EC%8B%AC_%ED%95%84%EC%9A%94.pdf) (102KB)
 
-*대한전공의협의회 제26기 집행부 명의로 낸 성명서입니다. 원문: <https://youngmd.org/press/160>*
+[※ 대한전공의협의회 제26기 집행부 명의로 낸 성명서입니다. 원문: <https://youngmd.org/press/160>]{.mk-src-note}

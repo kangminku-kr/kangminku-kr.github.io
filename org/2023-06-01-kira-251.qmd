@@ -32,4 +32,4 @@ toc: false
 
 - 원문 첨부: [붙임\_전공의를 위한 상반기 초음파 핸즈온 강좌.jpg](https://youngmd.org/api/uploads/webpot/files/p20230601cc15b7fb2d707_%EB%B6%99%EC%9E%84_%EC%A0%84%EA%B3%B5%EC%9D%98%EB%A5%BC_%EC%9C%84%ED%95%9C_%EC%83%81%EB%B0%98%EA%B8%B0_%EC%B4%88%EC%9D%8C%ED%8C%8C_%ED%95%B8%EC%A6%88%EC%98%A8_%EA%B0%95%EC%A2%8C.jpg) (268KB)
 
-*대한전공의협의회 제26기 집행부 명의로 낸 보도자료입니다. 원문: <https://youngmd.org/press/251>*
+[※ 대한전공의협의회 제26기 집행부 명의로 낸 보도자료입니다. 원문: <https://youngmd.org/press/251>]{.mk-src-note}

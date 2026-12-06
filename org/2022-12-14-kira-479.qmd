@@ -76,4 +76,4 @@ toc: false
 
 - 원문 첨부: [\[대전협 입장문 221214\] 소아청소년과 전공의 미달 사태에 부쳐.png](https://youngmd.org/api/uploads/webpot/files/p20221214a6757c23dd151_%5B%EB%8C%80%EC%A0%84%ED%98%91_%EC%9E%85%EC%9E%A5%EB%AC%B8_221214%5D_%EC%86%8C%EC%95%84%EC%B2%AD%EC%86%8C%EB%85%84%EA%B3%BC_%EC%A0%84%EA%B3%B5%EC%9D%98_%EB%AF%B8%EB%8B%AC_%EC%82%AC%ED%83%9C%EC%97%90_%EB%B6%80%EC%B3%90.png) (494KB)
 
-*대한전공의협의회 제26기 집행부 명의로 낸 입장문입니다. 원문: <https://youngmd.org/press/479>*
+[※ 대한전공의협의회 제26기 집행부 명의로 낸 입장문입니다. 원문: <https://youngmd.org/press/479>]{.mk-src-note}

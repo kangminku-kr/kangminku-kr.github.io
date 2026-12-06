@@ -108,4 +108,4 @@ G7 선진국은 GDP 대비 10% 수준인 총 보건지출의 80% 이상을 공�
 
 - 원문 첨부: [\[대전협 입장문 230612\] 고장난 국민건강보험(NHI) 개혁 없이는 기피 영역 문제 해결 절대 불가.pdf](https://youngmd.org/api/uploads/webpot/files/p20230612a303e6aa25643_%5B%EB%8C%80%EC%A0%84%ED%98%91_%EC%9E%85%EC%9E%A5%EB%AC%B8_230612%5D_%EA%B3%A0%EC%9E%A5%EB%82%9C_%EA%B5%AD%EB%AF%BC%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%28NHI%29_%EA%B0%9C%ED%98%81_%EC%97%86%EC%9D%B4%EB%8A%94_%EA%B8%B0%ED%94%BC_%EC%98%81%EC%97%AD_%EB%AC%B8%EC%A0%9C_%ED%95%B4%EA%B2%B0_%EC%A0%88%EB%8C%80_%EB%B6%88%EA%B0%80.pdf) (101KB)
 
-*대한전공의협의회 제26기 집행부 명의로 낸 입장문입니다. 원문: <https://youngmd.org/press/464>*
+[※ 대한전공의협의회 제26기 집행부 명의로 낸 입장문입니다. 원문: <https://youngmd.org/press/464>]{.mk-src-note}

@@ -34,4 +34,4 @@ toc: false
 
 - 원문 첨부: [첨부\_박지현외1\_오산시21가소244639\_소장 및 판결문.pdf](https://youngmd.org/api/uploads/webpot/files/p20221208609d773c0eab1_%EC%B2%A8%EB%B6%80_%EB%B0%95%EC%A7%80%ED%98%84%EC%99%B81_%EC%98%A4%EC%82%B0%EC%8B%9C21%EA%B0%80%EC%86%8C244639_%EC%86%8C%EC%9E%A5_%EB%B0%8F_%ED%8C%90%EA%B2%B0%EB%AC%B8.pdf) (4437KB)
 
-*대한전공의협의회 제26기 집행부 명의로 낸 보도자료입니다. 원문: <https://youngmd.org/press/254>*
+[※ 대한전공의협의회 제26기 집행부 명의로 낸 보도자료입니다. 원문: <https://youngmd.org/press/254>]{.mk-src-note}

@@ -36,4 +36,4 @@ toc: false
 
 - 원문 첨부: [\[대전협 보도자료 230309\] 가해 교수와 가해 교수 아버지인 원로 교수의 '보복 괴롭힘', 피해 전공의에 대한 인권 및 교육권 침해 지속돼.pdf](https://youngmd.org/api/uploads/webpot/files/p20230309353150f46109a_%5B%EB%8C%80%EC%A0%84%ED%98%91_%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C_230309%5D_%EA%B0%80%ED%95%B4_%EA%B5%90%EC%88%98%EC%99%80_%EA%B0%80%ED%95%B4_%EA%B5%90%EC%88%98_%EC%95%84%EB%B2%84%EC%A7%80%EC%9D%B8_%EC%9B%90%EB%A1%9C_%EA%B5%90%EC%88%98%EC%9D%98_%27%EB%B3%B4%EB%B3%B5_%EA%B4%B4%EB%A1%AD%ED%9E%98%27%2C_%ED%94%BC%ED%95%B4_%EC%A0%84%EA%B3%B5%EC%9D%98%EC%97%90_%EB%8C%80%ED%95%9C_%EC%9D%B8%EA%B6%8C_%EB%B0%8F_%EA%B5%90%EC%9C%A1%EA%B6%8C_%EC%B9%A8%ED%95%B4_%EC%A7%80%EC%86%8D%EB%8F%BC.pdf) (65KB)
 
-*대한전공의협의회 제26기 집행부 명의로 낸 보도자료입니다. 원문: <https://youngmd.org/press/252>*
+[※ 대한전공의협의회 제26기 집행부 명의로 낸 보도자료입니다. 원문: <https://youngmd.org/press/252>]{.mk-src-note}

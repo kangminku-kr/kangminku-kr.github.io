@@ -64,4 +64,4 @@ toc: false
 
 - 원문 첨부: [\[230703 기자회견문\] 대구 응급의학과 전공의 피의자 조사에 따른 대한민국 응급의료 붕괴 위기 긴급 기자회견.pdf](https://youngmd.org/api/uploads/webpot/files/p2023080436eb41c141ee1_%5B230703_%EA%B8%B0%EC%9E%90%ED%9A%8C%EA%B2%AC%EB%AC%B8%5D_%EB%8C%80%EA%B5%AC_%EC%9D%91%EA%B8%89%EC%9D%98%ED%95%99%EA%B3%BC_%EC%A0%84%EA%B3%B5%EC%9D%98_%ED%94%BC%EC%9D%98%EC%9E%90_%EC%A1%B0%EC%82%AC%EC%97%90_%EB%94%B0%EB%A5%B8_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EC%9D%91%EA%B8%89%EC%9D%98%EB%A3%8C_%EB%B6%95%EA%B4%B4_%EC%9C%84%EA%B8%B0_%EA%B8%B4%EA%B8%89_%EA%B8%B0%EC%9E%90%ED%9A%8C%EA%B2%AC.pdf) (64KB)
 
-*대한전공의협의회 제26기 집행부 명의로 낸 기자회견문입니다. 원문: <https://youngmd.org/press/79>*
+[※ 대한전공의협의회 제26기 집행부 명의로 낸 기자회견문입니다. 원문: <https://youngmd.org/press/79>]{.mk-src-note}

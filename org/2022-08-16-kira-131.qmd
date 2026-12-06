@@ -26,4 +26,4 @@ toc: false
 
 - 원문 첨부: [220812\_당선인사.png](https://youngmd.org/api/uploads/webpot/files/p20220816b9b921b5acb6e_220812_%EB%8B%B9%EC%84%A0%EC%9D%B8%EC%82%AC.png) (455KB)
 
-*제26기 회장 당선 뒤 대한전공의협의회 홈페이지에 올린 당선 인사입니다. 원문: <https://youngmd.org/notices/131>*
+[※ 제26기 회장 당선 뒤 대한전공의협의회 홈페이지에 올린 당선 인사입니다. 원문: <https://youngmd.org/notices/131>]{.mk-src-note}

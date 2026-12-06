@@ -24,4 +24,4 @@ toc: false
 
 - 원문 첨부: [\[대전협 보도자료 221102\] 대한전공의협의회, 의료 금융 플랫폼 모우다와 MOU 체결.png](https://youngmd.org/api/uploads/webpot/files/p202211020ff0ca38f844d_%5B%EB%8C%80%EC%A0%84%ED%98%91_%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C_221102%5D_%EB%8C%80%ED%95%9C%EC%A0%84%EA%B3%B5%EC%9D%98%ED%98%91%EC%9D%98%ED%9A%8C%2C_%EC%9D%98%EB%A3%8C_%EA%B8%88%EC%9C%B5_%ED%94%8C%EB%9E%AB%ED%8F%BC_%EB%AA%A8%EC%9A%B0%EB%8B%A4%EC%99%80_MOU_%EC%B2%B4%EA%B2%B0.png) (929KB)
 
-*대한전공의협의회 제26기 집행부 명의로 낸 보도자료입니다. 원문: <https://youngmd.org/press/255>*
+[※ 대한전공의협의회 제26기 집행부 명의로 낸 보도자료입니다. 원문: <https://youngmd.org/press/255>]{.mk-src-note}

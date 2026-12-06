@@ -32,4 +32,4 @@ toc: false
 
 - 원문 첨부: [\[대전협 입장문 230131\] ‘의료현안협의체’ 개최에 따른 대한전공의협의회 입장 및 향후 계획.png](https://youngmd.org/api/uploads/webpot/files/p20230131079fc11eb206b_%5B%EB%8C%80%EC%A0%84%ED%98%91_%EC%9E%85%EC%9E%A5%EB%AC%B8_230131%5D_%E2%80%98%EC%9D%98%EB%A3%8C%ED%98%84%EC%95%88%ED%98%91%EC%9D%98%EC%B2%B4%E2%80%99_%EA%B0%9C%EC%B5%9C%EC%97%90_%EB%94%B0%EB%A5%B8_%EB%8C%80%ED%95%9C%EC%A0%84%EA%B3%B5%EC%9D%98%ED%98%91%EC%9D%98%ED%9A%8C_%EC%9E%85%EC%9E%A5_%EB%B0%8F_%ED%96%A5%ED%9B%84_%EA%B3%84%ED%9A%8D.png) (252KB)
 
-*대한전공의협의회 제26기 집행부 명의로 낸 입장문입니다. 원문: <https://youngmd.org/press/477>*
+[※ 대한전공의협의회 제26기 집행부 명의로 낸 입장문입니다. 원문: <https://youngmd.org/press/477>]{.mk-src-note}

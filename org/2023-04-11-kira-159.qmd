@@ -74,4 +74,4 @@ toc: false
 
 - 원문 첨부: [\[대전협 성명서 230411\] 젊은 간호사의 실질적 처우 개선 및 이권투쟁 비판.pdf](https://youngmd.org/api/uploads/webpot/files/p202304114dca4d7886eb6_%5B%EB%8C%80%EC%A0%84%ED%98%91_%EC%84%B1%EB%AA%85%EC%84%9C_230411%5D_%EC%A0%8A%EC%9D%80_%EA%B0%84%ED%98%B8%EC%82%AC%EC%9D%98_%EC%8B%A4%EC%A7%88%EC%A0%81_%EC%B2%98%EC%9A%B0_%EA%B0%9C%EC%84%A0_%EB%B0%8F_%EC%9D%B4%EA%B6%8C%ED%88%AC%EC%9F%81_%EB%B9%84%ED%8C%90.pdf) (85KB)
 
-*대한전공의협의회 제26기 집행부 명의로 낸 성명서입니다. 원문: <https://youngmd.org/press/159>*
+[※ 대한전공의협의회 제26기 집행부 명의로 낸 성명서입니다. 원문: <https://youngmd.org/press/159>]{.mk-src-note}

@@ -36,4 +36,4 @@ toc: false
 
 - 원문 첨부: [\[대전협 입장문 221208\] 전공의 및 전문의 당직제도 및 연속근무 시간에 대한 지속성 있는 논의를 희망한다.png](https://youngmd.org/api/uploads/webpot/files/p20221208ba0f8c4f48fa7_%5B%EB%8C%80%EC%A0%84%ED%98%91_%EC%9E%85%EC%9E%A5%EB%AC%B8_221208%5D_%EC%A0%84%EA%B3%B5%EC%9D%98_%EB%B0%8F_%EC%A0%84%EB%AC%B8%EC%9D%98_%EB%8B%B9%EC%A7%81%EC%A0%9C%EB%8F%84_%EB%B0%8F_%EC%97%B0%EC%86%8D%EA%B7%BC%EB%AC%B4_%EC%8B%9C%EA%B0%84%EC%97%90_%EB%8C%80%ED%95%9C_%EC%A7%80%EC%86%8D%EC%84%B1_%EC%9E%88%EB%8A%94_%EB%85%BC%EC%9D%98%EB%A5%BC_%ED%9D%AC%EB%A7%9D%ED%95%9C%EB%8B%A4.png) (224KB)
 
-*대한전공의협의회 제26기 집행부 명의로 낸 입장문입니다. 원문: <https://youngmd.org/press/480>*
+[※ 대한전공의협의회 제26기 집행부 명의로 낸 입장문입니다. 원문: <https://youngmd.org/press/480>]{.mk-src-note}

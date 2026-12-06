@@ -58,4 +58,4 @@ toc: false
 
 - 원문 첨부: [\[대전협 입장문 230113\] \[대전협 자유기고 시리즈 ①\] 소아청소년과 진료 대란, 정부는 재정지출 싫어 헛발질만.png](https://youngmd.org/api/uploads/webpot/files/p20230113ec57d9cae6aa5_%5B%EB%8C%80%EC%A0%84%ED%98%91_%EC%9E%85%EC%9E%A5%EB%AC%B8_230113%5D_%5B%EB%8C%80%EC%A0%84%ED%98%91_%EC%9E%90%EC%9C%A0%EA%B8%B0%EA%B3%A0_%EC%8B%9C%EB%A6%AC%EC%A6%88_%E2%91%A0%5D_%EC%86%8C%EC%95%84%EC%B2%AD%EC%86%8C%EB%85%84%EA%B3%BC_%EC%A7%84%EB%A3%8C_%EB%8C%80%EB%9E%80%2C_%EC%A0%95%EB%B6%80%EB%8A%94_%EC%9E%AC%EC%A0%95%EC%A7%80%EC%B6%9C_%EC%8B%AB%EC%96%B4_%ED%97%9B%EB%B0%9C%EC%A7%88%EB%A7%8C.png) (418KB)
 
-*대한전공의협의회 제26기 집행부 명의로 낸 입장문입니다. 원문: <https://youngmd.org/press/478>*
+[※ 대한전공의협의회 제26기 집행부 명의로 낸 입장문입니다. 원문: <https://youngmd.org/press/478>]{.mk-src-note}

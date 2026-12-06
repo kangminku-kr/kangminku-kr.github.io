@@ -26,4 +26,4 @@ toc: false
 
 - 원문 첨부: [\[대전협 입장문 221031\] 이태원 참사 희생자들에 깊은 애도를 표합니다001.png](https://youngmd.org/api/uploads/webpot/files/p2022103158d3539568f26_%5B%EB%8C%80%EC%A0%84%ED%98%91_%EC%9E%85%EC%9E%A5%EB%AC%B8_221031%5D_%EC%9D%B4%ED%83%9C%EC%9B%90_%EC%B0%B8%EC%82%AC_%ED%9D%AC%EC%83%9D%EC%9E%90%EB%93%A4%EC%97%90_%EA%B9%8A%EC%9D%80_%EC%95%A0%EB%8F%84%EB%A5%BC_%ED%91%9C%ED%95%A9%EB%8B%88%EB%8B%A4001.png) (87KB)
 
-*대한전공의협의회 제26기 집행부 명의로 낸 입장문입니다. 원문: <https://youngmd.org/press/481>*
+[※ 대한전공의협의회 제26기 집행부 명의로 낸 입장문입니다. 원문: <https://youngmd.org/press/481>]{.mk-src-note}

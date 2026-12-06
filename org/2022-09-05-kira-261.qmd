@@ -80,4 +80,4 @@ toc: false
 
 - 원문 첨부: [\[대전협 보도자료 220905\] 대한전공의협의회, 제26기 집행부 공식 출범.png](https://youngmd.org/api/uploads/webpot/files/p2022090555e710f0feef0_%5B%EB%8C%80%EC%A0%84%ED%98%91_%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C_220905%5D_%EB%8C%80%ED%95%9C%EC%A0%84%EA%B3%B5%EC%9D%98%ED%98%91%EC%9D%98%ED%9A%8C%2C_%EC%A0%9C26%EA%B8%B0_%EC%A7%91%ED%96%89%EB%B6%80_%EA%B3%B5%EC%8B%9D_%EC%B6%9C%EB%B2%94.png) (193KB)
 
-*대한전공의협의회 제26기 집행부 명의로 낸 보도자료입니다. 원문: <https://youngmd.org/press/261>*
+[※ 대한전공의협의회 제26기 집행부 명의로 낸 보도자료입니다. 원문: <https://youngmd.org/press/261>]{.mk-src-note}

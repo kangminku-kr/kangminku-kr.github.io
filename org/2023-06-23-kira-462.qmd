@@ -40,4 +40,4 @@ toc: false
 
 - 원문 첨부: [\[대전협 입장문 230623\] 응급의학과 전공의에 대한 과도한 처벌 지양해야.pdf](https://youngmd.org/api/uploads/webpot/files/p20230623287c9b08f1e7a_%5B%EB%8C%80%EC%A0%84%ED%98%91_%EC%9E%85%EC%9E%A5%EB%AC%B8_230623%5D_%EC%9D%91%EA%B8%89%EC%9D%98%ED%95%99%EA%B3%BC_%EC%A0%84%EA%B3%B5%EC%9D%98%EC%97%90_%EB%8C%80%ED%95%9C_%EA%B3%BC%EB%8F%84%ED%95%9C_%EC%B2%98%EB%B2%8C_%EC%A7%80%EC%96%91%ED%95%B4%EC%95%BC.pdf) (77KB)
 
-*대한전공의협의회 제26기 집행부 명의로 낸 입장문입니다. 원문: <https://youngmd.org/press/462>*
+[※ 대한전공의협의회 제26기 집행부 명의로 낸 입장문입니다. 원문: <https://youngmd.org/press/462>]{.mk-src-note}

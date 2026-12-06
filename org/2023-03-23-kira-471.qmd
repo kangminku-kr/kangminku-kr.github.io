@@ -63,4 +63,4 @@ toc: false
 
 - 원문 첨부: [\[대전협 입장문 230323\] ‘전공의 없는 수련환경평가위원회’… 수련환경평가위원회 구조 개선 필요.pdf](https://youngmd.org/api/uploads/webpot/files/p2023032402980d2e99cf0_%5B%EB%8C%80%EC%A0%84%ED%98%91_%EC%9E%85%EC%9E%A5%EB%AC%B8_230323%5D_%E2%80%98%EC%A0%84%EA%B3%B5%EC%9D%98_%EC%97%86%EB%8A%94_%EC%88%98%EB%A0%A8%ED%99%98%EA%B2%BD%ED%8F%89%EA%B0%80%EC%9C%84%EC%9B%90%ED%9A%8C%E2%80%99%E2%80%A6_%EC%88%98%EB%A0%A8%ED%99%98%EA%B2%BD%ED%8F%89%EA%B0%80%EC%9C%84%EC%9B%90%ED%9A%8C_%EA%B5%AC%EC%A1%B0_%EA%B0%9C%EC%84%A0_%ED%95%84%EC%9A%94.pdf) (83KB)
 
-*대한전공의협의회 제26기 집행부 명의로 낸 입장문입니다. 원문: <https://youngmd.org/press/471>*
+[※ 대한전공의협의회 제26기 집행부 명의로 낸 입장문입니다. 원문: <https://youngmd.org/press/471>]{.mk-src-note}

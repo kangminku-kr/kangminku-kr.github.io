@@ -31,4 +31,4 @@ toc: false
 
 - 원문 첨부: [\[대전협 성명서 230413\] 본 회는 동료 수련생 및 의료인에 대한 처우 개선을 지지합니다.pdf](https://youngmd.org/api/uploads/webpot/files/p2023041396e79e352bb88_%5B%EB%8C%80%EC%A0%84%ED%98%91_%EC%84%B1%EB%AA%85%EC%84%9C_230413%5D_%EB%B3%B8_%ED%9A%8C%EB%8A%94_%EB%8F%99%EB%A3%8C_%EC%88%98%EB%A0%A8%EC%83%9D_%EB%B0%8F_%EC%9D%98%EB%A3%8C%EC%9D%B8%EC%97%90_%EB%8C%80%ED%95%9C_%EC%B2%98%EC%9A%B0_%EA%B0%9C%EC%84%A0%EC%9D%84_%EC%A7%80%EC%A7%80%ED%95%A9%EB%8B%88%EB%8B%A4.pdf) (62KB)
 
-*대한전공의협의회 제26기 집행부 명의로 낸 성명서입니다. 원문: <https://youngmd.org/press/158>*
+[※ 대한전공의협의회 제26기 집행부 명의로 낸 성명서입니다. 원문: <https://youngmd.org/press/158>]{.mk-src-note}

@@ -38,4 +38,4 @@ toc: false
 
 - 원문 첨부: [\[대전협 입장문 230510\] 대리처방, 대리수술 지지한 적 단 한 차례도 없어, 직역간 협력하고 오해 해소해야.pdf](https://youngmd.org/api/uploads/webpot/files/p2023051071e7ac23330e4_%5B%EB%8C%80%EC%A0%84%ED%98%91_%EC%9E%85%EC%9E%A5%EB%AC%B8_230510%5D_%EB%8C%80%EB%A6%AC%EC%B2%98%EB%B0%A9%2C_%EB%8C%80%EB%A6%AC%EC%88%98%EC%88%A0_%EC%A7%80%EC%A7%80%ED%95%9C_%EC%A0%81_%EB%8B%A8_%ED%95%9C_%EC%B0%A8%EB%A1%80%EB%8F%84_%EC%97%86%EC%96%B4%2C_%EC%A7%81%EC%97%AD%EA%B0%84_%ED%98%91%EB%A0%A5%ED%95%98%EA%B3%A0_%EC%98%A4%ED%95%B4_%ED%95%B4%EC%86%8C%ED%95%B4%EC%95%BC.pdf) (87KB)
 
-*대한전공의협의회 제26기 집행부 명의로 낸 입장문입니다. 원문: <https://youngmd.org/press/469>*
+[※ 대한전공의협의회 제26기 집행부 명의로 낸 입장문입니다. 원문: <https://youngmd.org/press/469>]{.mk-src-note}

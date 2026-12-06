@@ -70,4 +70,4 @@ toc: false
 
 - 원문 첨부: [\[대전협 입장문 230314\] ‘36시간 연속근무 제도 개선’ 전공의법 개정안 발의, 지속된 요구에 따른 국회 응답에 적극 환영한다.pdf](https://youngmd.org/api/uploads/webpot/files/p202303141858c9c45cb81_%5B%EB%8C%80%EC%A0%84%ED%98%91_%EC%9E%85%EC%9E%A5%EB%AC%B8_230314%5D_%E2%80%9836%EC%8B%9C%EA%B0%84_%EC%97%B0%EC%86%8D%EA%B7%BC%EB%AC%B4_%EC%A0%9C%EB%8F%84_%EA%B0%9C%EC%84%A0%E2%80%99_%EC%A0%84%EA%B3%B5%EC%9D%98%EB%B2%95_%EA%B0%9C%EC%A0%95%EC%95%88_%EB%B0%9C%EC%9D%98%2C_%EC%A7%80%EC%86%8D%EB%90%9C_%EC%9A%94%EA%B5%AC%EC%97%90_%EB%94%B0%EB%A5%B8_%EA%B5%AD%ED%9A%8C_%EC%9D%91%EB%8B%B5%EC%97%90_%EC%A0%81%EA%B7%B9_%ED%99%98%EC%98%81%ED%95%9C%EB%8B%A4.pdf) (80KB)
 
-*대한전공의협의회 제26기 집행부 명의로 낸 입장문입니다. 원문: <https://youngmd.org/press/472>*
+[※ 대한전공의협의회 제26기 집행부 명의로 낸 입장문입니다. 원문: <https://youngmd.org/press/472>]{.mk-src-note}

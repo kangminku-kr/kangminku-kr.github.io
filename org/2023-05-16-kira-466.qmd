@@ -28,4 +28,4 @@ toc: false
 
 - 원문 첨부: [\[대전협 입장문 230516\] 전공의 근무 주68시간 제한 추진 적극 환영한다.pdf](https://youngmd.org/api/uploads/webpot/files/p202305161eb69fc1f1056_%5B%EB%8C%80%EC%A0%84%ED%98%91_%EC%9E%85%EC%9E%A5%EB%AC%B8_230516%5D_%EC%A0%84%EA%B3%B5%EC%9D%98_%EA%B7%BC%EB%AC%B4_%EC%A3%BC68%EC%8B%9C%EA%B0%84_%EC%A0%9C%ED%95%9C_%EC%B6%94%EC%A7%84_%EC%A0%81%EA%B7%B9_%ED%99%98%EC%98%81%ED%95%9C%EB%8B%A4.pdf) (62KB)
 
-*대한전공의협의회 제26기 집행부 명의로 낸 입장문입니다. 원문: <https://youngmd.org/press/466>*
+[※ 대한전공의협의회 제26기 집행부 명의로 낸 입장문입니다. 원문: <https://youngmd.org/press/466>]{.mk-src-note}

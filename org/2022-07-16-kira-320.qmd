@@ -94,4 +94,4 @@ toc: false
 
 - 상시 건의사항을 받습니다, 많은 연락을 부탁드립니다.
 
-*제26기 회장 선거 때 중앙선거관리위원회가 게시한 후보 소개입니다. 원문: <https://youngmd.org/notices/320>*
+[※ 제26기 회장 선거 때 중앙선거관리위원회가 게시한 후보 소개입니다. 원문: <https://youngmd.org/notices/320>]{.mk-src-note}

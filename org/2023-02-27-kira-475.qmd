@@ -62,4 +62,4 @@ toc: false
 
 - 원문 첨부: [\[대전협 입장문 230227\] \[대전협 자유기고 시리즈 ②\] 의대신설, 효과적 교육 위한 의과대학 및 수련병원 통폐합 논의 필요.png](https://youngmd.org/api/uploads/webpot/files/p2023022701e083021291f_%5B%EB%8C%80%EC%A0%84%ED%98%91_%EC%9E%85%EC%9E%A5%EB%AC%B8_230227%5D_%5B%EB%8C%80%EC%A0%84%ED%98%91_%EC%9E%90%EC%9C%A0%EA%B8%B0%EA%B3%A0_%EC%8B%9C%EB%A6%AC%EC%A6%88_%E2%91%A1%5D_%EC%9D%98%EB%8C%80%EC%8B%A0%EC%84%A4%2C_%ED%9A%A8%EA%B3%BC%EC%A0%81_%EA%B5%90%EC%9C%A1_%EC%9C%84%ED%95%9C_%EC%9D%98%EA%B3%BC%EB%8C%80%ED%95%99_%EB%B0%8F_%EC%88%98%EB%A0%A8%EB%B3%91%EC%9B%90_%ED%86%B5%ED%8F%90%ED%95%A9_%EB%85%BC%EC%9D%98_%ED%95%84%EC%9A%94.png) (317KB)
 
-*대한전공의협의회 제26기 집행부 명의로 낸 입장문입니다. 원문: <https://youngmd.org/press/475>*
+[※ 대한전공의협의회 제26기 집행부 명의로 낸 입장문입니다. 원문: <https://youngmd.org/press/475>]{.mk-src-note}

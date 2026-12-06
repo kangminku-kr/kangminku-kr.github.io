@@ -720,3 +720,6 @@ a.mk-attach:hover{ border-color:$ink; }
 @media (max-width: 991.98px){
   #quarto-header.headroom, #quarto-header.headroom--unpinned, #quarto-header.headroom--pinned{ transform:none !important; transition:none !important; top:0 !important; }
 }
+
+/* 단체 활동 글 끝의 출처 표시(※): 본문보다 작고 흐리게(2026-12-06) */
+.mk-src-note{ display:block; margin-top:2rem; font-size:.82rem; line-height:1.6; color:$muted; }

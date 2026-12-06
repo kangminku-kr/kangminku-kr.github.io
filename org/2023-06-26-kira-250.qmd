@@ -32,4 +32,4 @@ toc: false
 
 - 원문 첨부: [\[대전협 보도자료 230626\] 대한전공의협의회, 입원전담전문의 제도 및 전망 소개하는 설명회 열려.pdf](https://youngmd.org/api/uploads/webpot/files/p202306265123c21de1415_%5B%EB%8C%80%EC%A0%84%ED%98%91_%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C_230626%5D_%EB%8C%80%ED%95%9C%EC%A0%84%EA%B3%B5%EC%9D%98%ED%98%91%EC%9D%98%ED%9A%8C%2C_%EC%9E%85%EC%9B%90%EC%A0%84%EB%8B%B4%EC%A0%84%EB%AC%B8%EC%9D%98_%EC%A0%9C%EB%8F%84_%EB%B0%8F_%EC%A0%84%EB%A7%9D_%EC%86%8C%EA%B0%9C%ED%95%98%EB%8A%94_%EC%84%A4%EB%AA%85%ED%9A%8C_%EC%97%B4%EB%A0%A4.pdf) (75KB)
 
-*대한전공의협의회 제26기 집행부 명의로 낸 보도자료입니다. 원문: <https://youngmd.org/press/250>*
+[※ 대한전공의협의회 제26기 집행부 명의로 낸 보도자료입니다. 원문: <https://youngmd.org/press/250>]{.mk-src-note}

@@ -36,4 +36,4 @@ toc: false
 
 - 원문 첨부: [\[대전협 보도자료 221017\] 대전협, 세계의사회에서 ‘36시간 연속근무 제도’ 개선 필요성 목소리 높여.png](https://youngmd.org/api/uploads/webpot/files/p20221017ae910f923f37f_%5B%EB%8C%80%EC%A0%84%ED%98%91_%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C_221017%5D_%EB%8C%80%EC%A0%84%ED%98%91%2C_%EC%84%B8%EA%B3%84%EC%9D%98%EC%82%AC%ED%9A%8C%EC%97%90%EC%84%9C_%E2%80%9836%EC%8B%9C%EA%B0%84_%EC%97%B0%EC%86%8D%EA%B7%BC%EB%AC%B4_%EC%A0%9C%EB%8F%84%E2%80%99_%EA%B0%9C%EC%84%A0_%ED%95%84%EC%9A%94%EC%84%B1_%EB%AA%A9%EC%86%8C%EB%A6%AC_%EB%86%92%EC%97%AC.png) (1511KB)
 
-*대한전공의협의회 제26기 집행부 명의로 낸 보도자료입니다. 원문: <https://youngmd.org/press/257>*
+[※ 대한전공의협의회 제26기 집행부 명의로 낸 보도자료입니다. 원문: <https://youngmd.org/press/257>]{.mk-src-note}

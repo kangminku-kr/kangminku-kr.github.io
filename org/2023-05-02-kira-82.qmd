@@ -135,4 +135,4 @@ toc: false
 
 - 원문 첨부: [20230502\_의료대란 위기 관련 대국민 기자회견\_v2.0\_fin.pdf](https://youngmd.org/api/uploads/webpot/files/p20230502728471a0202e5_20230502_%EC%9D%98%EB%A3%8C%EB%8C%80%EB%9E%80_%EC%9C%84%EA%B8%B0_%EA%B4%80%EB%A0%A8_%EB%8C%80%EA%B5%AD%EB%AF%BC_%EA%B8%B0%EC%9E%90%ED%9A%8C%EA%B2%AC_v2.0_fin.pdf) (947KB)
 
-*대한전공의협의회 제26기 집행부 명의로 낸 기자회견문입니다. 원문: <https://youngmd.org/press/82>*
+[※ 대한전공의협의회 제26기 집행부 명의로 낸 기자회견문입니다. 원문: <https://youngmd.org/press/82>]{.mk-src-note}

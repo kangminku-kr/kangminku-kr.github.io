@@ -36,4 +36,4 @@ toc: false
 
 - 원문 첨부: [\[대전협 입장문 230303\] 당사자와 협의 없는 「전공의 공동수련 시범사업」 시행 규탄.png](https://youngmd.org/api/uploads/webpot/files/p202303033119e760ae40e_%5B%EB%8C%80%EC%A0%84%ED%98%91_%EC%9E%85%EC%9E%A5%EB%AC%B8_230303%5D_%EB%8B%B9%EC%82%AC%EC%9E%90%EC%99%80_%ED%98%91%EC%9D%98_%EC%97%86%EB%8A%94_%E3%80%8C%EC%A0%84%EA%B3%B5%EC%9D%98_%EA%B3%B5%EB%8F%99%EC%88%98%EB%A0%A8_%EC%8B%9C%EB%B2%94%EC%82%AC%EC%97%85%E3%80%8D_%EC%8B%9C%ED%96%89_%EA%B7%9C%ED%83%84.png) (144KB)
 
-*대한전공의협의회 제26기 집행부 명의로 낸 입장문입니다. 원문: <https://youngmd.org/press/474>*
+[※ 대한전공의협의회 제26기 집행부 명의로 낸 입장문입니다. 원문: <https://youngmd.org/press/474>]{.mk-src-note}

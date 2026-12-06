@@ -32,4 +32,4 @@ toc: false
 
 - 원문 첨부: [\[대전협 성명서 230619\] 의료인에 대한 흉기 위협, 필수의료 기피현상에 불을 지펴.pdf](https://youngmd.org/api/uploads/webpot/files/p202306216652817076d0f_%5B%EB%8C%80%EC%A0%84%ED%98%91_%EC%84%B1%EB%AA%85%EC%84%9C_230619%5D_%EC%9D%98%EB%A3%8C%EC%9D%B8%EC%97%90_%EB%8C%80%ED%95%9C_%ED%9D%89%EA%B8%B0_%EC%9C%84%ED%98%91%2C_%ED%95%84%EC%88%98%EC%9D%98%EB%A3%8C_%EA%B8%B0%ED%94%BC%ED%98%84%EC%83%81%EC%97%90_%EB%B6%88%EC%9D%84_%EC%A7%80%ED%8E%B4.pdf) (69KB)
 
-*대한전공의협의회 제26기 집행부 명의로 낸 성명서입니다. 원문: <https://youngmd.org/press/81>*
+[※ 대한전공의협의회 제26기 집행부 명의로 낸 성명서입니다. 원문: <https://youngmd.org/press/81>]{.mk-src-note}

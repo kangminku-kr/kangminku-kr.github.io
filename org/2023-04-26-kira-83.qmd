@@ -34,4 +34,4 @@ toc: false
 
 - 원문 첨부: [\[대전협 성명서 230426\] ‘전공의 술자리 소주병 폭행’ 전북대병원 의사 복귀 논란.pdf](https://youngmd.org/api/uploads/webpot/files/p20230426ddac527a705ee_%5B%EB%8C%80%EC%A0%84%ED%98%91_%EC%84%B1%EB%AA%85%EC%84%9C_230426%5D_%E2%80%98%EC%A0%84%EA%B3%B5%EC%9D%98_%EC%88%A0%EC%9E%90%EB%A6%AC_%EC%86%8C%EC%A3%BC%EB%B3%91_%ED%8F%AD%ED%96%89%E2%80%99_%EC%A0%84%EB%B6%81%EB%8C%80%EB%B3%91%EC%9B%90_%EC%9D%98%EC%82%AC_%EB%B3%B5%EA%B7%80_%EB%85%BC%EB%9E%80.pdf) (64KB)
 
-*대한전공의협의회 제26기 집행부 명의로 낸 성명서입니다. 원문: <https://youngmd.org/press/83>*
+[※ 대한전공의협의회 제26기 집행부 명의로 낸 성명서입니다. 원문: <https://youngmd.org/press/83>]{.mk-src-note}
