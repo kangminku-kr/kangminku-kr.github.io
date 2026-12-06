@@ -1,7 +1,7 @@
 ---
 title: "전공의 수련시간 제한의 쟁점 및 주요국 사례의 시사점"
 date: 2025-01-16
-categories: [전공의 수련, 노동과 건강]
+categories: [읽기 노트, 전공의 수련, 노동과 건강]
 description: "읽기 노트: 고든솔. (2024.12.9.) 전공의 수련시간 제한의 쟁점 및 주요국 사례의 시사점. 보건복지 Issue & Focus"
 aliases:
   - /posts/2025-01-16-resident-duty-hours-limits.html

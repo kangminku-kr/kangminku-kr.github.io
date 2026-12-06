@@ -1,7 +1,9 @@
 ---
-title: "에세이 Essays"
+title: "단상 Notes"
+aliases:
+  - /reading-notes.html
 listing:
-  contents: posts
+  contents: [posts, notes]
   sort: "date desc"
   type: table
   categories: true

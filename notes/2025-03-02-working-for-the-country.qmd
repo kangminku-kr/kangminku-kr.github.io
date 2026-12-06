@@ -1,7 +1,7 @@
 ---
 title: "나라를 위해서 일한다는 거짓말 (노한동, 2024)"
 date: 2025-03-02
-categories: [사회학]
+categories: [읽기 노트, 사회학]
 description: "읽기 노트: 노한동. (2024) 나라를 위해서 일한다는 거짓말. 사이드웨이"
 aliases:
   - /posts/2025-03-02-working-for-the-country.html

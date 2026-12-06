@@ -1,7 +1,7 @@
 ---
 title: "B형 간염 백신 비반응성 극복 전략"
 date: 2025-01-31
-categories: [감염병]
+categories: [읽기 노트, 감염병]
 description: "읽기 노트: Hung, I., & Lok, A. S. (2024). Overcoming hepatitis B vaccine nonresponsiveness. JAMA, 333(4), 291-292."
 aliases:
   - /posts/2025-01-31-hepatitis-b-vaccine-nonresponse.html

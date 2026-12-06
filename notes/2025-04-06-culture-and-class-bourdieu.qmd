@@ -1,7 +1,7 @@
 ---
 title: "문화와 계급, 생활 세계에서 취향의 분석"
 date: 2025-04-06
-categories: [사회학]
+categories: [읽기 노트, 사회학]
 description: "읽기 노트: 홍성민. (2002). 문화와 계급. 동문선"
 aliases:
   - /posts/2025-04-06-culture-and-class-bourdieu.html

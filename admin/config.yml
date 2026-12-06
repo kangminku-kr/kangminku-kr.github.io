@@ -17,7 +17,7 @@ public_folder: images
 
 collections:
   - name: posts
-    label: 에세이
+    label: 글
     label_singular: 글
     description: "제목과 본문만 쓰면 됩니다. 저장하면 1~2분 뒤 블로그 게시판에 올라갑니다."
     folder: posts
@@ -109,7 +109,7 @@ collections:
   - name: notes
     label: 노트
     label_singular: 노트
-    description: "책, 보고서를 읽고 정리한 노트와 기사, 문헌 스크랩. 에세이 목록과 따로 노트 탭에 올라갑니다."
+    description: "책, 보고서를 읽고 정리한 노트와 기사, 문헌 스크랩. 노트 탭에 글과 함께 올라갑니다. 읽기 노트는 분류 「읽기 노트」, 기사 스크랩은 「스크랩」을 고릅니다."
     folder: notes
     create: true
     extension: qmd
@@ -126,7 +126,7 @@ collections:
       - { label: 비공개, name: draft, widget: boolean, default: false, required: false, hint: "켜면 사이트에 올라가지 않고 이 편집기에서만 보입니다. 끄면 공개됩니다." }
       - { label: 날짜, name: date, widget: datetime, format: "YYYY-MM-DD", time_format: false, default: "{{now}}" }
       - { label: 읽은 자료, name: description, widget: string, hint: "예: 읽기 노트: 저자. (연도). 제목. 출판사." }
-      - { label: 주제, name: categories, widget: select, multiple: true, required: false, options: [스크랩, 노동과 건강, 정신건강, 보건의료정책, 사회역학, 예방의학, 감염병, 전공의 수련, 사회정책, 사회학] }
+      - { label: 주제, name: categories, widget: select, multiple: true, required: false, options: [읽기 노트, 스크랩, 노동과 건강, 정신건강, 보건의료정책, 사회역학, 예방의학, 감염병, 전공의 수련, 사회정책, 사회학] }
       - { label: 본문, name: body, widget: markdown }
       - label: 첨부파일
         name: attachments

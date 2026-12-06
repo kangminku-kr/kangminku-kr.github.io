@@ -1,7 +1,7 @@
 ---
 title: "문화주의적 계급이론 (E. P. Thompson)"
 date: 2025-04-06
-categories: [사회학]
+categories: [읽기 노트, 사회학]
 description: "읽기 노트: 신광영, 1990, 「E.P.톰슨과 사회사」, 한국사회사 연구회 논문집 19집."
 aliases:
   - /posts/2025-04-06-thompson-cultural-class-theory.html

@@ -1,7 +1,7 @@
 ---
 title: "예방 중심 국가건강검진"
 date: 2025-02-03
-categories: [예방의학]
+categories: [읽기 노트, 예방의학]
 description: "읽기 노트: 김현승. (2024.5.27.). [창간특집] 예방 중심 국가건강검진의 미래. 청년의사"
 aliases:
   - /posts/2025-02-03-prevention-national-health-screening.html

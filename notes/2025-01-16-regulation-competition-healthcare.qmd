@@ -1,7 +1,7 @@
 ---
 title: "의료분야에서의 규제와 경쟁"
 date: 2025-01-16
-categories: [보건의료정책]
+categories: [읽기 노트, 보건의료정책]
 description: "읽기 노트: 이규식. (1996). 의료분야에서의 규제와 경쟁. 보건경제와 정책연구 (구 보건경제연구), 2, 42-64."
 aliases:
   - /posts/2025-01-16-regulation-competition-healthcare.html
