@@ -1,7 +1,7 @@
 ---
 title: "의사인력 및 보건서비스 불균형 개선 대책"
 date: 2023-06-23
-categories: [대학원 수업, 보건의료정책]
+categories: [발제와 세미나, 보건의료정책]
 aliases:
   - /posts/2023-06-23-physician-workforce-imbalance-measures.html
 description: "고려대학교 대학원 수업 기말 보고서"

@@ -60,7 +60,7 @@
       var det = box.closest("details");
       if (det) det.parentNode.insertBefore(bar, det); else box.appendChild(bar);
       var wrap = el("div", "mk-press-w"); wrap.appendChild(table); box.appendChild(wrap);
-      pager = window.mkPager ? window.mkPager(tbody, wrap, lang) : null;  // 10/20/50/100개씩 보기, 기본 10
+      pager = window.mkPager ? window.mkPager(tbody, wrap, lang) : null;  // 10/20/50/100개씩 보기, 기본은 PC 100, 휴대폰 20
       draw();
     }).catch(function () { box.style.display = "none"; });
   });

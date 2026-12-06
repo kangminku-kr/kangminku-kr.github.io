@@ -1,7 +1,7 @@
 ---
 title: "「의대 정원과 수가 인상」 논의가 놓치고 있는 것들"
 date: 2023-06-14
-categories: [대학원 수업, 보건의료정책]
+categories: [발제와 세미나, 보건의료정책]
 aliases:
   - /posts/2023-06-14-med-quota-and-fees-missing-points.html
 description: "고려대학교 대학원 수업 발제"

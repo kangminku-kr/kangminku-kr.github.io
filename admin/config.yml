@@ -189,7 +189,7 @@ collections:
       - { label: 제목, name: title, widget: string }
       - { label: 비공개, name: draft, widget: boolean, default: false, required: false, hint: "켜면 사이트에 올라가지 않고 이 편집기에서만 보입니다. 끄면 공개됩니다." }
       - { label: 날짜, name: date, widget: datetime, format: "YYYY-MM-DD", time_format: false, default: "{{now}}" }
-      - { label: 분류, name: categories, widget: select, multiple: true, required: false, options: [학술발표, 발제와 세미나, 토론, 대학원 수업, 노동과 건강, 보건의료정책, 사회역학, 예방의학, 감염병, 전공의 수련, 사회정책, 사회학], hint: "종류 하나와 주제를 고릅니다." }
+      - { label: 분류, name: categories, widget: select, multiple: true, required: false, options: [학술발표, 발제와 세미나, 토론, 노동과 건강, 보건의료정책, 사회역학, 예방의학, 감염병, 전공의 수련, 사회정책, 사회학], hint: "종류 하나와 주제를 고릅니다." }
       - { label: 개요, name: description, widget: string, required: false, hint: "행사 이름이나 한 줄 요약" }
       - label: 첨부파일
         name: attachments

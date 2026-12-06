@@ -1,7 +1,7 @@
 ---
 title: "복지국가, 사회정책, 건강 Position Paper 모음"
 date: 2021-12-15
-categories: [대학원 수업, 사회역학]
+categories: [발제와 세미나, 사회역학]
 aliases:
   - /posts/2021-12-15-welfare-state-position-papers.html
 description: "고려대학교 대학원 2021년 2학기 수업 Position Paper 통합본"
