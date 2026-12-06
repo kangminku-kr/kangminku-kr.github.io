@@ -3,6 +3,8 @@ title: "저임금 전공의들로 돌아가는 상급종합병원 구조 개편�
 date: 2020-09-06
 categories: [스크랩, 보건의료정책]
 description: "기사 스크랩"
+aliases:
+  - /posts/2020-09-06-low-wage-residents-tertiary-hospitals.html
 toc: false
 ---
 

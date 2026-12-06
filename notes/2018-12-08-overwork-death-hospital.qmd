@@ -3,6 +3,8 @@ title: "「기업이든 병원에서든 죽도록 일하면 진짜 죽는다」�
 date: 2018-12-08
 categories: [스크랩, 노동과 건강]
 description: "기사 스크랩"
+aliases:
+  - /posts/2018-12-08-overwork-death-hospital.html
 toc: false
 ---
 

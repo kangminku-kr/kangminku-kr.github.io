@@ -3,6 +3,8 @@ title: "「자기 전 30분이 하루 중 밥 먹는 유일한 시간」: 대전
 date: 2019-04-02
 categories: [스크랩, 전공의 수련]
 description: "기사 스크랩"
+aliases:
+  - /posts/2019-04-02-resident-overwork-survey-2019.html
 toc: false
 ---
 

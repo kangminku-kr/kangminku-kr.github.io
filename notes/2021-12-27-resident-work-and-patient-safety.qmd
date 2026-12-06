@@ -3,6 +3,8 @@ title: "전공의 근무환경과 환자안전: 너무 아픈 수련은 수련�
 date: 2021-12-27
 categories: [스크랩, 전공의 수련]
 description: "기사 스크랩"
+aliases:
+  - /posts/2021-12-27-resident-work-and-patient-safety.html
 toc: false
 ---
 

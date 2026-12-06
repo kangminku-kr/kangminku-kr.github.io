@@ -3,6 +3,8 @@ title: "전문의와 간호사를 더 고용해야"
 date: 2020-10-29
 categories: [스크랩, 전공의 수련]
 description: "기사 스크랩"
+aliases:
+  - /posts/2020-10-29-hire-specialists-and-nurses.html
 toc: false
 ---
 

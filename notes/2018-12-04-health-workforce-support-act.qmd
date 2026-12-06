@@ -3,6 +3,8 @@ title: "7년째 국회 문턱 못 넘은 「보건의료인력지원법」"
 date: 2018-12-04
 categories: [스크랩, 노동과 건강]
 description: "기사 스크랩"
+aliases:
+  - /posts/2018-12-04-health-workforce-support-act.html
 toc: false
 ---
 

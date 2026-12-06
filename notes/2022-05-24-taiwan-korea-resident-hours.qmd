@@ -3,6 +3,8 @@ title: "[동아시아 과로사통신] 이렇게 길어도 될까? 대만과 한
 date: 2022-05-24
 categories: [스크랩, 노동과 건강]
 description: "기사 스크랩"
+aliases:
+  - /posts/2022-05-24-taiwan-korea-resident-hours.html
 toc: false
 ---
 

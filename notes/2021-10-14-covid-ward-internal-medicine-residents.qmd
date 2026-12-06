@@ -3,6 +3,8 @@ title: "COVID-19 병상 운영 관련 내과 전공의 실태조사"
 date: 2021-10-14
 categories: [스크랩, 전공의 수련]
 description: "기사 스크랩"
+aliases:
+  - /posts/2021-10-14-covid-ward-internal-medicine-residents.html
 toc: false
 ---
 

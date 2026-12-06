@@ -3,6 +3,8 @@ title: "[노동과 건강 연속기고] 「치료와 돌봄」 공간에서 골�
 date: 2020-09-17
 categories: [스크랩, 노동과 건강]
 description: "기사 스크랩"
+aliases:
+  - /posts/2020-09-17-hospital-workers-health.html
 toc: false
 ---
 

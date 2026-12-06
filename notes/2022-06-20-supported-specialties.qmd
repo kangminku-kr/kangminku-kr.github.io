@@ -3,6 +3,8 @@ title: "[기고] 육성지원과목은 정말 육성되고 있을까"
 date: 2022-06-20
 categories: [스크랩, 전공의 수련]
 description: "기사 스크랩"
+aliases:
+  - /posts/2022-06-20-supported-specialties.html
 toc: false
 ---
 

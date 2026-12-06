@@ -3,6 +3,8 @@ title: "전공의 지원 기피 현상과 정부의 필수의료 살리기 「�
 date: 2021-12-13
 categories: [스크랩, 전공의 수련]
 description: "기사 스크랩"
+aliases:
+  - /posts/2021-12-13-specialty-avoidance-mismatch.html
 toc: false
 ---
 

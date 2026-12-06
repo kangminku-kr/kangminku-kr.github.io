@@ -1,6 +1,6 @@
 ---
-title: "읽기 노트 Reading Notes"
-pagetitle: "읽기 노트 — 강민구"
+title: "노트 Notes"
+pagetitle: "노트 — 강민구"
 lang: ko
 listing:
   contents: notes
@@ -20,6 +20,6 @@ listing:
 
 {{< include _blog-tabs.html >}}
 
-보고서와 책을 읽고 요점을 정리한 노트입니다.
+보고서와 책을 읽고 요점을 정리한 노트와, 모아 둔 기사와 문헌 스크랩입니다.
 
 <script src="assets/mk-pager.js"></script>
