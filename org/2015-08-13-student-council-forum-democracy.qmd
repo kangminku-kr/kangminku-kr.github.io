@@ -8,7 +8,7 @@ aliases:
 attachments:
   - title: "행사 자료집 전체(50쪽)"
     file: /files/2015-08-13-student-council-forum-booklet.pdf
-  - title: "강민구가 쓴 총론과 발제문(자료집 6, 7, 24쪽)"
+  - title: "총론과 발제문(자료집 6, 7, 24쪽)"
     file: /files/2015-08-13-student-council-forum-democracy.pdf
 toc: false
 ---
