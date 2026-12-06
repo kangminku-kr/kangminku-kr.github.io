@@ -1,9 +1,7 @@
 ---
 title: "블로그 Blogs"
-aliases:
-  - /reading-notes.html
 listing:
-  contents: [posts, notes]
+  contents: posts
   sort: "date desc"
   type: table
   categories: true

@@ -1,7 +1,7 @@
 ---
 title: "소소한 여행기: 바르셀로나"
 date: 2016-02-03
-categories: [일상]
+categories: [도시와 공간, 일상]
 description: "바르셀로나의 거리와 건축을 보며 한 생각"
 toc: false
 ---

@@ -49,7 +49,7 @@ collections:
         widget: select
         multiple: true
         required: false
-        options: [근황, 기고, 일상, 정치, 노동과 건강, 정신건강, 보건의료정책, 전공의 수련, 사회역학, 예방의학, 감염병, 강의와 교육]
+        options: [근황, 기고, 일상, 정치, 도시와 공간, 노동과 건강, 정신건강, 보건의료정책, 전공의 수련, 사회역학, 예방의학, 감염병, 강의와 교육]
         hint: "여러 개 고를 수 있습니다. 분류를 더하려면 말씀해 주세요."
       - label: 날짜
         name: date
@@ -107,7 +107,7 @@ collections:
       - { label: 설명, name: body, widget: markdown, required: false }
 
   - name: notes
-    label: 노트
+    label: 읽기
     label_singular: 노트
     description: "책, 보고서를 읽고 정리한 노트와 기사, 문헌 스크랩. 노트 탭에 글과 함께 올라갑니다. 읽기 노트는 분류 「읽기 노트」, 기사 스크랩은 「스크랩」을 고릅니다."
     folder: notes
@@ -126,7 +126,7 @@ collections:
       - { label: 비공개, name: draft, widget: boolean, default: false, required: false, hint: "켜면 사이트에 올라가지 않고 이 편집기에서만 보입니다. 끄면 공개됩니다." }
       - { label: 날짜, name: date, widget: datetime, format: "YYYY-MM-DD", time_format: false, default: "{{now}}" }
       - { label: 읽은 자료, name: description, widget: string, hint: "예: 읽기 노트: 저자. (연도). 제목. 출판사." }
-      - { label: 주제, name: categories, widget: select, multiple: true, required: false, options: [읽기 노트, 스크랩, 노동과 건강, 정신건강, 보건의료정책, 사회역학, 예방의학, 감염병, 전공의 수련, 사회정책, 사회학] }
+      - { label: 주제, name: categories, widget: select, multiple: true, required: false, options: [읽기 노트, 스크랩, 도시와 공간, 노동과 건강, 정신건강, 보건의료정책, 사회역학, 예방의학, 감염병, 전공의 수련, 사회정책, 사회학] }
       - { label: 본문, name: body, widget: markdown }
       - label: 첨부파일
         name: attachments
@@ -138,9 +138,9 @@ collections:
           - { label: 파일, name: file, widget: file, media_folder: /files, public_folder: /files }
 
   - name: org
-    label: 단체 활동
+    label: 정책 활동
     label_singular: 단체 글
-    description: "대한전공의협의회, 총학생회처럼 활동한 단체 명의로 낸 글. 개인 블로그와 따로 단체 활동 탭에 올라갑니다."
+    description: "대한전공의협의회, 총학생회처럼 활동한 단체 명의로 낸 글. 개인 블로그와 따로 정책 활동 탭에 올라갑니다."
     folder: org
     create: true
     extension: qmd

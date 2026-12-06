@@ -1,6 +1,6 @@
 ---
-title: "단체 활동 Organizations"
-pagetitle: "단체 활동 — 강민구"
+title: "정책 활동 Policy Work"
+pagetitle: "정책 활동 — 강민구"
 lang: ko
 listing:
   contents: org

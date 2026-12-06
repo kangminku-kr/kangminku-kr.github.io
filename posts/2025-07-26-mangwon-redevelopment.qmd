@@ -1,7 +1,7 @@
 ---
 title: "[기사를 읽고] 망원동을 걸어봤으면 안다"
 date: 2025-07-26
-categories: [일상]
+categories: [도시와 공간, 일상]
 description: "망원동 재개발과 마포구의 거리 사업에 대한 생각"
 toc: false
 ---

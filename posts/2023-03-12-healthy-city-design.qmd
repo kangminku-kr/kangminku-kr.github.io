@@ -1,7 +1,7 @@
 ---
 title: "건강도시(Healthy City)와 도시 디자인"
 date: 2023-03-12
-categories: [예방의학, 일상]
+categories: [도시와 공간, 예방의학, 일상]
 description: "건강도시를 만드는 도시 디자인 요소 메모"
 toc: false
 ---

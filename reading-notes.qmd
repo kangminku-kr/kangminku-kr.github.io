@@ -1,0 +1,25 @@
+---
+title: "읽기 Reading"
+pagetitle: "읽기 — 강민구"
+lang: ko
+listing:
+  contents: notes
+  sort: "date desc"
+  type: table
+  categories: true
+  fields: [date, title, categories]
+  field-display-names:
+    date: "날짜 Date"
+    title: "제목 Title"
+    categories: "분류 Category"
+  date-format: "YYYY-MM-DD"
+  page-size: 10000
+  sort-ui: false
+  filter-ui: true
+---
+
+{{< include _blog-tabs.html >}}
+
+책과 보고서를 읽고 정리한 노트와, 모아 둔 기사 스크랩입니다.
+
+<script src="assets/mk-pager.js"></script>
