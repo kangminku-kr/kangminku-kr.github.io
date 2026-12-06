@@ -1,7 +1,7 @@
 ---
 title: "정신건강과 자살예방에서의 스마트 기술 적용 토론문"
 date: 2022-07-04
-categories: [토론, 예방의학]
+categories: [토론, 예방의학, 정신건강]
 aliases:
   - /posts/2022-07-04-mental-health-smart-technology-discussion.html
 description: "고려대 예방의학교실 PMGR 토론문"

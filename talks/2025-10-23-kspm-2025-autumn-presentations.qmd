@@ -1,7 +1,7 @@
 ---
 title: "대한예방의학회 2025 가을학술대회 발표"
 date: 2025-10-23
-categories: [학술발표, 예방의학]
+categories: [학술발표, 예방의학, 정신건강]
 aliases:
   - /posts/2025-10-23-kspm-2025-autumn-presentations.html
 description: "Alcohol Drinking on Suicidal Ideation Among General Population, 대한예방의학과의사회 창립준비 설문"

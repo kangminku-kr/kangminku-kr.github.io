@@ -1,7 +1,7 @@
 ---
 title: "한국 전공의의 극단적 노동과 정신건강"
 date: 2026-04-24
-categories: [학술발표, 노동과 건강]
+categories: [학술발표, 노동과 건강, 정신건강]
 aliases:
   - /posts/2026-04-24-residents-extreme-work-mental-health-achp.html
 description: "건강정책학회 2026 춘계학술대회 발표"

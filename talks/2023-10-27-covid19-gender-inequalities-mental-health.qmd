@@ -1,7 +1,7 @@
 ---
 title: "코로나19와 정신건강의 성별 불평등"
 date: 2023-10-27
-categories: [학술발표, 사회역학]
+categories: [학술발표, 사회역학, 정신건강]
 aliases:
   - /posts/2023-10-27-covid19-gender-inequalities-mental-health.html
 description: "지역간 건강격차 제3차 공동학술대회 발표"

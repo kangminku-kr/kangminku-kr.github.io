@@ -1,7 +1,7 @@
 ---
 title: "정신장애인 동료상담가 양성사업은 지속되어야"
 date: 2021-12-02
-categories: [보건의료정책]
+categories: [보건의료정책, 정신건강]
 description: "1년간의 정신건강정책 프로젝트를 마치며 배운 것: 당사자의 목소리"
 toc: false
 ---

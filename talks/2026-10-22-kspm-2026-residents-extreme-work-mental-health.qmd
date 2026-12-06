@@ -1,7 +1,7 @@
 ---
 title: "한국 전공의의 극단적 근무형태와 정신건강"
 date: 2026-10-22
-categories: [학술발표, 노동과 건강, 전공의 수련]
+categories: [학술발표, 노동과 건강, 전공의 수련, 정신건강]
 description: "제78차 대한예방의학회 가을학술대회 구연 발표"
 attachments:
   - title: "발표자료"
