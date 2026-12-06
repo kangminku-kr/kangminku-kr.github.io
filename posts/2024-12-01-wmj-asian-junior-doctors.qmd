@@ -1,0 +1,15 @@
+---
+title: "Multifactorial Challenges Experienced by Asian Junior Doctors in the Workplace"
+date: 2024-12-01
+categories: [기고, 전공의 수련, 노동과 건강]
+description: "아시아 젊은 의사들이 일터에서 함께 겪는 어려움을 나라별로 정리한 세계의사회지 글"
+toc: false
+---
+
+세계의사회지(World Medical Journal) 2024년 4호에 아시아 여러 나라의 젊은 의사들이 함께 쓴 글이 실렸습니다. 대한전공의협의회 국제이사였던 송유진 선생님이 제1저자이고, 저는 일곱 명 가운데 다섯 번째 저자로 참여했습니다. 여러 사람이 쓴 글이라 본문은 옮기지 않고 내용만 소개합니다.
+
+글은 아시아 젊은 의사들이 수련 중에 겪는 문제를 주제별로 묶고, 주제마다 나라별 사례를 붙였습니다. 다룬 주제는 직장 내 괴롭힘, 폭력과 정신건강, 긴 근무시간, 의사 인력의 지역 불균형, 열악한 근무 여건, 인력 부족과 업무 이전(task shifting), 의사의 해외 이주, 국제 활동 참여의 비용 부담입니다. 한국 사례로는 2019년 직장 내 괴롭힘 금지법 시행 뒤에도 이어지는 괴롭힘 신고, 응급실 의료인 폭행, 전공의법의 주 80시간 상한, 공중보건의사 배치, 진료지원인력(PA)의 법적 지위 문제 등이 실렸습니다.
+
+- 원문: Song Y, Tun W, Shazellenne M, Joshi S, Kang M, Swamy A, Patil P. Navigating the Complex Labyrinth: Multifactorial Challenges Experienced by Asian Junior Doctors in the Workplace. *World Medical Journal*. 2024;70(4):60-69. <https://www.wma.net/wp-content/uploads/2024/12/WMJ_2024_04.pdf>
+
+[※ 2024년 12월 세계의사회지 70권 4호에 실린 글입니다(고려대학교 예방의학교실, 전 대한전공의협의회 회장).]{.mk-src-note}

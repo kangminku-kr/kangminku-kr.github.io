@@ -60,4 +60,4 @@ K-시민들의 K-행복과 K-건강을 기원합니다.
 
 // 끝 //
 
-*네이버 블로그에 처음 올린 글입니다. 원문: <https://blog.naver.com/kangminku_/223780565699>*
+[※ 네이버 블로그에 처음 올린 글입니다. 원문: <https://blog.naver.com/kangminku_/223780565699>]{.mk-src-note}

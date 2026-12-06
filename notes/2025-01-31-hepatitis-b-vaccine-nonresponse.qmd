@@ -72,4 +72,4 @@ B형 간염 바이러스(HBV) 기존 백신의 효과가 제한적인 특정 인
 
 // 끝 //
 
-*네이버 블로그에 처음 올린 글입니다. 원문: <https://blog.naver.com/kangminku_/223743503530>*
+[※ 네이버 블로그에 처음 올린 글입니다. 원문: <https://blog.naver.com/kangminku_/223743503530>]{.mk-src-note}

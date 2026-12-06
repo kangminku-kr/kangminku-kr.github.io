@@ -21,4 +21,4 @@ toc: false
     - 문화 관련 사용되는 개념들에 대한 명료화 필요
         - 예: 관습, 이념, 행동 양식, 의식 등
 
-*네이버 블로그에 처음 올린 글입니다. 원문: <https://blog.naver.com/kangminku_/223823764239>*
+[※ 네이버 블로그에 처음 올린 글입니다. 원문: <https://blog.naver.com/kangminku_/223823764239>]{.mk-src-note}

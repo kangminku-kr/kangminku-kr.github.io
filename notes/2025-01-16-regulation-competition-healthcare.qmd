@@ -49,4 +49,4 @@ Enthoven(1987)식의 보험자간 경쟁과 규제에 대하여 다루는 문서
 
 // 끝 //
 
-*네이버 블로그에 처음 올린 글입니다. 원문: <https://blog.naver.com/kangminku_/223727570932>*
+[※ 네이버 블로그에 처음 올린 글입니다. 원문: <https://blog.naver.com/kangminku_/223727570932>]{.mk-src-note}

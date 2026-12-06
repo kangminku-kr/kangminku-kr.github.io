@@ -50,4 +50,4 @@ toc: false
 
 // 끝 //
 
-*네이버 블로그에 처음 올린 글입니다. 원문: <https://blog.naver.com/kangminku_/223727907786>*
+[※ 네이버 블로그에 처음 올린 글입니다. 원문: <https://blog.naver.com/kangminku_/223727907786>]{.mk-src-note}

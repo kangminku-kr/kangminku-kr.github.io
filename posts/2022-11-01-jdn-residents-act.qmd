@@ -1,0 +1,17 @@
+---
+title: "Brief Review of the Context of the Medical Residents Act in Korea"
+date: 2022-11-01
+categories: [기고, 전공의 수련, 노동과 건강]
+description: "세계의사회 JDN 뉴스레터에 소개한 한국 전공의법의 배경과 개정 과제"
+toc: false
+---
+
+세계의사회(WMA) 젊은의사네트워크(Junior Doctors Network, JDN) 뉴스레터 25호(2022년 11월)에 조승원 선생님과 함께 쓴 글입니다. 두 사람이 같은 몫으로 기여한 공동 제1저자 글이라 본문은 옮기지 않고 내용만 소개합니다.
+
+글은 2015년에 제정된 「전공의의 수련환경 개선 및 지위 향상을 위한 법률」(전공의법)이 나온 배경을 정리합니다. 법 제정 전 전공의는 주 90시간 가까이 일했고, 2014년 당직비 소송(대전고등법원 2013나11186)과 근무 실태 연구가 입법으로 이어졌습니다. 법 시행 뒤 근무시간은 줄었지만, 대한전공의협의회 2021년 조사에서 주당 평균 약 77시간이었습니다.
+
+남은 문제로 두 가지를 짚었습니다. 4주 평균 주 80시간 상한이 사실상 80시간 근무를 정해 버린 효과를 냈고, 36시간 연속근무를 주 세 번까지 허용합니다. 또 포괄임금제 때문에 시간외, 야간, 휴일 근무의 가산 임금 기준이 없습니다. 그래서 근로기준법상 노동권을 전제로 전공의법을 고쳐 근무시간 상한과 연속근무 36시간을 줄이고, 노동조합을 통한 단체교섭으로 근무시간과 당직비를 개선할 길을 열어야 한다고 제안했습니다.
+
+- 원문: Kang M, Cho S. Brief Review of the Context of the Act for the Improvement of Training Conditions and Status of Medical Residents in Korea: Focusing on Working Hours and On-duty Allowance. *JDN Newsletter*. 2022;(25):14-17. <https://www.wma.net/wp-content/uploads/2023/01/upJDN-Newsletter-Issue-25.pdf>
+
+[※ 2022년 11월 세계의사회 JDN 뉴스레터 25호에 실린 글입니다(대한전공의협의회 회장).]{.mk-src-note}

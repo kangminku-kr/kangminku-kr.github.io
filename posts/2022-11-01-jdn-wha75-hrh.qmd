@@ -1,0 +1,17 @@
+---
+title: "WHA75 WMA Intervention Writing: Human Resource for Health"
+date: 2022-11-01
+categories: [기고, 보건의료정책]
+description: "제75차 세계보건총회 보건의료인력 의제에 낸 세계의사회 성명을 함께 쓴 과정"
+toc: false
+---
+
+2022년 5월 제75차 세계보건총회(WHA75)에서 세계의사회(WMA)는 보건의료인력(Human Resources for Health) 의제에 성명을 냈습니다. 젊은의사네트워크(JDN) 회원 10여 명이 초안을 함께 썼고, 저도 그중 한 사람으로 참여했습니다. 그 과정을 JDN 뉴스레터 25호(2022년 11월)에 Wunna Tun 선생님 등 여러 회원과 함께 정리했습니다. 여러 사람이 쓴 글이라 본문은 옮기지 않고 내용만 소개합니다.
+
+초안 팀은 두 차례 화상회의와 공유 문서로 문안을 다듬었고, 보건의료인력의 안전을 지키는 법적 구속력 있는 장치를 검토하자는 점을 강조하기로 했습니다. 140단어와 300단어 두 판을 준비했고, 세계의사회 사무국이 다듬은 문안이 국제약학연맹 등과 함께 내는 공동 성명(constituency statement)으로 채택됐습니다. 성명은 보건의료인력을 붙잡아 두기 위한 투자와 보호, 국제 채용 규범의 이행, 「Global health and care worker compact」의 네 영역을 회원국에 요구하고, 수련 중이거나 경력 초기인 의료인이 대체 인력으로 쓰이거나 가장 험한 근무에 내몰리지 않아야 한다고 썼습니다.
+
+성명에 참여한 경험은 [세계의사회 활동과 세계보건총회 성명 기여](2022-05-23-wma-wha-statement.qmd)에도 적었습니다.
+
+- 원문: Tun W, Kang M, Pereira I, et al. WHA75 WMA Intervention Writing: Human Resource for Health. *JDN Newsletter*. 2022;(25):18-21. <https://www.wma.net/wp-content/uploads/2023/01/upJDN-Newsletter-Issue-25.pdf>
+
+[※ 2022년 11월 세계의사회 JDN 뉴스레터 25호에 실린 글입니다(대한전공의협의회 회장).]{.mk-src-note}

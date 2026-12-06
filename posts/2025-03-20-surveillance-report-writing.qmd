@@ -104,4 +104,4 @@ toc: false
 - C형 간염 (경기 수원)
     - 25년부터 국가건강검진에 C형간염 항체검사 도입(7.3.수)
 
-*네이버 블로그에 처음 올린 글입니다. 원문: <https://blog.naver.com/kangminku_/223803278512>*
+[※ 네이버 블로그에 처음 올린 글입니다. 원문: <https://blog.naver.com/kangminku_/223803278512>]{.mk-src-note}

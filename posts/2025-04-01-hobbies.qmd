@@ -53,4 +53,4 @@ aliases:
 ![](../images/life/life6.jpg)
 :::
 
-*출처: Google Sites, 2025.04.01*
+[※ 출처: Google Sites, 2025.04.01]{.mk-src-note}

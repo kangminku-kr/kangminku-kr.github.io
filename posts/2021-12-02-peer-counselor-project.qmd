@@ -18,4 +18,4 @@ toc: false
 
 원문: <https://www.beminor.com/news/articleView.html?idxno=22428>
 
-*2021년 12월 2일 페이스북에 처음 올린 글입니다.*
+[※ 2021년 12월 2일 페이스북에 처음 올린 글입니다.]{.mk-src-note}
