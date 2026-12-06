@@ -1,0 +1,102 @@
+---
+title: "수두 (Varicella)"
+date: 2025-03-11
+categories: [예방의학, 감염병]
+description: "수두의 특성과 예방관리"
+aliases:
+  - /posts/2025-03-11-varicella.html
+toc: true
+---
+
+수두(Varicella)
+
+### 개요
+
+- Varicella-Zoster Virus (VZV) 감염에 의해 발생하는 급성 발진성 질환
+- 첫 감염 시 전신에 가려움증을 동반한 수포성 발진을 일으켜 수두 발생
+- 이후 바이러스가 신경절에 잠복해있다가, 면역력 감소 시 잠복한 바이러스가 재활성화되어 대상포진(herpes zoster) 유발 가능
+
+### 병원체
+
+- 병원체명: Varicella-Zoster Virus
+- 유형: Herpesviridae과, (-)ssDNA 바이러스
+- 생존력: 상온에서 수일 간 생존 가능, 고온 및 일반 소독제에 의해 쉽게 사멸
+
+### 역학적 특성
+
+- 전 세계적으로 흔한 질환; 매년 약 6천만 명 발생
+- 예방접종 도입 후 발생률이 크게 감소
+    - 국내에서는 2005년 국가예방접종사업(NIP) 내 수두 백신접종이 포함되어 생후 12-15개월 영유아에게 접종 권장, 같은 해 7월 수두를 법정감염병 2급으로 지정하여 본격적인 감시를 시작하였음. 이후 전수감시 전환 후 보고 건수가 급격하게 증가하여 2008년 약 22,849건이었던 신고 건수가 2010년대 중반부터 급증하여 2017년에는 80,074건에 이르렀음. 이는 감시체계 전환으로 인한 보고 건수 증가, 1회 접종으로 인한 집단면역 한계에 따른 지역사회 집단 발생 증가에 기인한 것으로 추정됨.
+    - 그러나 접종을 받은 아이들은 미접종 아이들에 비해 발열 기간이 더 짧고 피부 병변 수도 적어지는 등 질병의 중증도가 낮아지는 효과 (Lee et al., 2019)
+- (국내) 연중 발생하나, 주로 4-7월, 11-2월 호발
+    - 15세 미만의 소아청소년에 집중되어 있으며, 만3-5세 유아에서 흔하게 보고
+- 전파 경로: 호흡기 분비물을 통한 비말 또는 공기 전파, 직접 접촉
+- (제2급 법정감염병) 전염력이 매우 높아 감수성인 집단에 노출될 경우 90% 이상이 발병할 정도로 2차 감염률이 높음. 전파가능성을 고려하여 발생 또는 유행 시 24시간 이내에 신고하여야 하고, 격리가 필요
+    - 감시망 데이터를 바탕으로 유행 여부, 지역적 clustering 등 분석
+- 잠복기: 10-21일 (평균 약 14일)
+
+### 임상 양상
+
+- (전구기) 소아 환자의 경우 전신 발진이 첫 증상으로 나타나는 경우가 많음, 성인 또는 청소년에서는 발진 12일 전 미열, 두통, 권태감 등 가벼운 증상
+- (발진기) 심한 소양감(가려움)을 동반하며, 발생 후 24시간 내에 반점(macule) → 구진(papule) → 수포(vesicle) → 농포(pustule) → 가피(crust)로 빠르게 변화
+    - 여러 단계의 병변이 한 환자 내 동시에 혼재하는 것이 수두 발진의 특징
+    - 얼굴과 몸통에 집중되며 팔다리에 상대적으로 적게 분포하는 구심성 발진 분포를 보임
+- (회복기) 5-7일 이내에 모든 수포가 가피로 덮이며 회복기로 돌입, 가피가 떨어지면서 흔적을 남기지 않고 치유됨
+- (위험군) 영아, 임신부, 면역저하자 등 중증 진행 가능성
+    - 출산 직전 산모의 수두 감염은 신생아에게 신생아 수두를 일으켜 치명적일 수 있으므로 각별한 주의 필요
+- (합병증) 피부 2차 세균감염, 뇌염, 폐렴, 라이 증후군(Reye’s syndrome) 등
+
+### 진단
+
+- 전형적인 임상 양상으로 진단 (특징적인 발열을 동반한 가려운 수포성 발진)
+    - (감별진단) 홍역, 풍진, 돌발진, 두창 등
+- (진단검사) PCR, Tzanck test, 혈청학적 검사를 통한 항체 검출
+- (혈청학적) 수두-대상포진 특이 IgG 항체가 4배 이상 상승
+
+### 치료 및 관리
+
+- (신고) 환자 및 의사환자 진단 시 24시간 이내 신고하는 것이 원칙
+- (격리) 발진이 나타난 후 최소 5일간 학교, 직장 등 집단 활동 금지
+- (치료) 일반적으로 항바이러스제 사용하지 않으며, 대증 치료 위주
+    - 아세트아미노펜(acetaminophen), 항히스타민제
+    - 아스피린(aspirin) 금기: 라이 증후군(Reye’s syndrome)
+- 칼라민 로션
+- 피부 보습 및 청결
+- 중증 환자 및 합병증 동반 시 항바이러스제(acyclovir 등) 사용
+    - 13세 이상의 환자, 12개월 이상의 수두 환자 중 만성 피부 질환이나 만성 폐질환을 가지고 있는 경우, 부신 피질 호르몬이나 아스피린을 사용하는 환자, 가족 내 전파로 발생한 경우 등
+
+### 예방의학·공중보건
+
+- (능동면역: 예방접종) 12-15개월 무렵 1차 접종, (선택) 4-6세에 2차 접종
+- (집단 면역 개념) 높은 예방접종률 유지가 질병의 예방관리에 주요
+    - (국가예방접종사업, NIP) 접종률 80% 이상의 집단면역 형성 지속 유지가 핵심, 백신 비용을 국가가 부담할 경우 접근성을 높일 수 있이며 국내 영유아 수두 백신 접종률은 96%를 넘어서는 수준임
+    - (비용효과성: 다국가 체계적 문헌고찰) 보건의료 서비스 측면에서만 보면 수두 예방접종 프로그램이 비용효과적이지 않을 수 있으나, 사회 전체적인 비용을 고려하면 대부분 비용 효과적인 것으로 나타남 (Anderson et al., 2013)
+- (접종 효과) 첫 번째 접종 후 약 70% 이상의 백신 효과성 (VE, vaccine effectiveness), 두 번째 접종으로 약 90%이상으로 백신효과성 증가
+    - 미국, 독일, 이탈리아, 스페인, 그리스 등 2회 접종으로 전환한 국가에서 돌파감염 발생률을 낮추고 더욱 효과적인 유행 통제 / 美 질병관리본부(CDC)는 2회 수두 예방접종 프로그램의 25년 간 효과를 평가, 수두 환자 발생 97% 감소, 입원 84% 감소, 사망 94% 감소라는 성과를 보고
+- (수동면역) 면역글로불린(VZIG)
+    - 면역저하자, 임산부, 감염된 산모에 노출된 신생아; 접촉 96시간 이내 근주
+- (개인위생) 손 씻기, 기침 에티켓 준수 등
+
+- **참고문헌**
+
+질병관리청. (2024). 예방접종의 실시기준과 방법. Ch17: 수두
+
+제주감염병관리지원단. 수두(chickenpox). [http://www.jeci.kr/bbs/board.php?bo\_table=expert&wr\_id=60&sca=%E3%85%85&sst=wr\_subject](<http://www.jeci.kr/bbs/board.php%5C?bo_table=expert&wr_id=60&sca=%E3%85%85&sst=wr_subject>)
+
+Anderson R, Kim S, Roberts N, Petrou S. Systematic review of economic evaluations of varicella vaccination programmes. PLoS One. 2023 Mar 27;18(3):e0282327.
+
+CDC. (2024). Clinical Overview of Chickenpox (Varicella). [https://www.cdc.gov/chickenpox/hcp/clinical-overview/index.html](<https://www.cdc.gov/chickenpox/hcp/clinical-overview/index.html>)
+
+CDC. (2024). Impact of U.S. Chickenpox Vaccination Program. [https://www.cdc.gov/chickenpox/vaccination-impact/index.html](<https://www.cdc.gov/chickenpox/vaccination-impact/index.html>)
+
+CDC. (2024). Varicella Outbreak Identification, Investigation, & Control. [https://www.cdc.gov/chickenpox/php/outbreak-control/index.html](<https://www.cdc.gov/chickenpox/php/outbreak-control/index.html>)
+
+Jean-Jasmin, L. M., et al. "Economic burden of varicella in Singapore–a cost benefit estimate of implementation of a routine varicella vaccination." Southeast Asian J Trop Med Public Health 35.3 (2004): 693-6.
+
+Lee, Y. H., et al. "Effects of one-dose varicella vaccination on disease severity in children during outbreaks in Seoul, Korea." Journal of Korean Medical Science 34.10 (2019).
+
+Lee, Y. H., et al. "Global varicella vaccination programs." Clinical and Experimental Pediatrics 65.12 (2022): 555.
+
+Hong, K., et al. "Waning effectiveness of one-dose universal varicella vaccination in Korea, 2011-2018: a propensity score matched national population cohort." J Korean Med Sci 36.36 (2021): e222.
+
+*네이버 블로그에 처음 올린 글입니다. 원문: <https://blog.naver.com/kangminku_/223792675344>*

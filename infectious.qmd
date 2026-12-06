@@ -1,0 +1,25 @@
+---
+title: "감염병 정보 Infectious Diseases"
+pagetitle: "감염병 정보 — 강민구"
+lang: ko
+listing:
+  contents: infectious
+  sort: "date desc"
+  type: table
+  categories: false
+  fields: [date, title, description]
+  field-display-names:
+    date: "날짜 Date"
+    title: "제목 Title"
+    description: "요약 Summary"
+  date-format: "YYYY-MM-DD"
+  page-size: 10000
+  sort-ui: false
+  filter-ui: true
+---
+
+{{< include _blog-tabs.html >}}
+
+유행하는 감염병의 발생 현황, 주요 증상, 진단과 치료, 예방관리를 정리한 글입니다. 작성 당시의 자료를 바탕으로 하므로 최신 지침은 질병관리청 자료를 함께 확인하시기 바랍니다.
+
+<script src="assets/mk-pager.js"></script>

@@ -109,7 +109,7 @@ collections:
   - name: notes
     label: 읽기
     label_singular: 노트
-    description: "책, 보고서를 읽고 정리한 노트와 기사, 문헌 스크랩. 노트 탭에 글과 함께 올라갑니다. 읽기 노트는 분류 「읽기 노트」, 기사 스크랩은 「스크랩」을 고릅니다."
+    description: "책, 보고서를 읽고 정리한 노트와 기사, 문헌 스크랩. 읽기 탭에 올라갑니다. 읽기 노트는 분류 「읽기 노트」, 기사 스크랩은 「스크랩」을 고릅니다."
     folder: notes
     create: true
     extension: qmd
@@ -127,6 +127,37 @@ collections:
       - { label: 날짜, name: date, widget: datetime, format: "YYYY-MM-DD", time_format: false, default: "{{now}}" }
       - { label: 읽은 자료, name: description, widget: string, hint: "예: 읽기 노트: 저자. (연도). 제목. 출판사." }
       - { label: 주제, name: categories, widget: select, multiple: true, required: false, options: [읽기 노트, 스크랩, 도시와 공간, 노동과 건강, 정신건강, 보건의료정책, 사회역학, 예방의학, 감염병, 전공의 수련, 사회정책, 사회학] }
+      - { label: 본문, name: body, widget: markdown }
+      - label: 첨부파일
+        name: attachments
+        widget: list
+        required: false
+        hint: "발제문, 토론문, 강의자료 PDF를 올리면 글 맨 위에 내려받기 단추가 생깁니다."
+        fields:
+          - { label: 이름, name: title, widget: string, required: false }
+          - { label: 파일, name: file, widget: file, media_folder: /files, public_folder: /files }
+
+  - name: infectious
+    label: 감염병 정보
+    label_singular: 감염병 정보 글
+    description: "감염병의 발생 현황, 증상, 예방관리를 정리한 정보 글. 감염병 정보 탭에 올라갑니다."
+    folder: infectious
+    create: true
+    extension: qmd
+    format: frontmatter
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    summary: "{{date}} · {{title}}{{draft | ternary(' · 비공개', '')}}"
+    sortable_fields: [date, title]
+    view_filters:
+      - { label: 비공개 글만, field: draft, pattern: true }
+    editor:
+      preview: false
+    fields:
+      - { label: 제목, name: title, widget: string }
+      - { label: 비공개, name: draft, widget: boolean, default: false, required: false, hint: "켜면 사이트에 올라가지 않고 이 편집기에서만 보입니다. 끄면 공개됩니다." }
+      - { label: 날짜, name: date, widget: datetime, format: "YYYY-MM-DD", time_format: false, default: "{{now}}" }
+      - { label: 한 줄 요약, name: description, widget: string }
+      - { label: 주제, name: categories, widget: select, multiple: true, required: false, options: [감염병, 예방의학, 호흡기 감염병, 매개체 감염병, 장관 감염병, 예방접종] }
       - { label: 본문, name: body, widget: markdown }
       - label: 첨부파일
         name: attachments

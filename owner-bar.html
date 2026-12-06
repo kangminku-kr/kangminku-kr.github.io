@@ -27,8 +27,9 @@
   if (path === "" || path.endsWith("/")) path += "index.html";
   var file = path.split("/").pop();
   var BOARDS = { "blog.html": ["posts", "새 글"], "reading-notes.html": ["notes", "새 읽기 노트"], "talks.html": ["talks", "새 발표 및 토론"],
-                 "lectures.html": ["lectures", "새 강의자료"], "org.html": ["org", "새 정책 활동 글"] };
-  var m = path.match(/^(posts|notes|lectures|org|talks)\/([^/]+)\.html$/);
+                 "lectures.html": ["lectures", "새 강의자료"], "org.html": ["org", "새 정책 활동 글"],
+                 "infectious.html": ["infectious", "새 감염병 정보 글"] };
+  var m = path.match(/^(posts|notes|lectures|org|talks|infectious)\/([^/]+)\.html$/);
   var links = [];
   if (m) {
     links.push(["이 글 편집", ADMIN + m[1] + "/entries/" + decodeURIComponent(m[2]), true]);
