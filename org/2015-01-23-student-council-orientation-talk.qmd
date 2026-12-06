@@ -1,8 +1,10 @@
 ---
 title: "총학생회에 말한다"
 date: 2015-01-23
-categories: [강연, 학생자치]
-description: "고려대학교 총학생회 학생회 새로배움터(2015년 1월) 강연 슬라이드와 자료집"
+categories: [고려대학교 총학생회, 대표자 연수]
+description: "고려대학교 총학생회 · 학생회 새로배움터 강연"
+aliases:
+  - /lectures/2015-01-23-student-council-orientation-talk.html
 attachments:
   - title: "강연 슬라이드 「총학생회에 말한다」(18쪽)"
     file: /files/2015-01-23-student-council-orientation-talk.pdf

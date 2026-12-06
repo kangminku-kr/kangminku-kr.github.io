@@ -1,0 +1,26 @@
+---
+title: "COVID-19의 영향 측정: 사망자 수와 초과 사망률"
+date: 2021-03-26
+categories: [감염병, 예방의학]
+description: "코로나19의 피해를 재는 지표로서 초과 사망률의 개념"
+toc: false
+---
+
+- COVID-19의 확산으로 초과 사망률 개념이 효과적인 개념으로 주목받고 있음. (...) COVID-19의 사망에 대한 전체적인 영향을 알아볼 때, 초과 사망률은 단순히 COVID-19로 인한 사망률을 측정하는 것보다 더 복합적인 효과를 살펴볼 수 있음.
+- 이는 단순히 COVID-19로 인한 사망만 측정하는 것이 아니라 제대로 진단되지 않거나 보고되지 않은 사망 증례까지 고려함으로써 COVID-19의 사망에 대한 영향을 보다 복합적으로 추정할 수 있는 것.
+- 초과 사망률은 COVID-19의 사망 부담에 대한 보다 복합적인 정보를 줄 수 있음. (…) 한편 초과 사망률 데이터는 시각화 하는 데 용이하며, COVID-19의 영향에 따른 국제 비교를 하는 데도 적합함.
+
+The concept of “excess mortality” — the difference between the total number deaths from all causes during a specified period of time and the expected number of deaths for the same place and time of year, on an historical average — has been gaining attention as a useful metric. (...) Excess mortality is a more comprehensive measure of the total impact of the pandemic on deaths than the confirmed COVID-19 death count alone. It captures not only the confirmed deaths, but also COVID-19 deaths that were not correctly diagnosed and reported as well as deaths from other causes that are attributable to the overall crisis conditions. (…) Estimates of excess deaths can provide information about the burden of mortality potentially related to the COVID-19 pandemic, including deaths that are directly or indirectly attributed to COVID-19. (…) This visualization provides weekly estimates of excess deaths by the jurisdiction in which the death occurred.  (…) Excess deaths is a better measure than COVID-19 deaths of the pandemic’s total mortality. It measures the additional deaths in a given time period compared to the number usually expected, and does not depend on how COVID-19 deaths are recorded.
+
+(ref)
+
+-  Eurostat. Excess mortality - statistics. 2021. <https://ourworldindata.org/excess-mortality-covid>
+- Centers for Disease Control and Prevention. Excess Deaths Associated with COVID-19. 2020. <https://www.cdc.gov/nchs/nvss/vsrr/covid19/excess_deaths.htm>
+-  Philip Setel. Measuring excess mortality gives a clearer picture of the pandemic’s true burden. 2020 <https://www.statnews.com/2020/08/03/measuring-excess-mortality-gives-clearer-picture-pandemics-true-burden/>
+- The Health foundation. Understanding excess mortality: comparing COVID-19’s impact in the UK to other European countries. 2020. <https://www.health.org.uk/news-and-comment/charts-and-infographics/understanding-excess-mortality-the-fairest-way-to-make-international-comparisons>
+
+참고
+
+- <https://www.statnews.com/2020/08/03/measuring-excess-mortality-gives-clearer-picture-pandemics-true-burden/>
+
+[※ 2021년 3월 26일 페이스북에 처음 올린 글입니다.]{.mk-src-note}

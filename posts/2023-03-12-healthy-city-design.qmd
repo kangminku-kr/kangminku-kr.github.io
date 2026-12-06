@@ -1,0 +1,20 @@
+---
+title: "건강도시(Healthy City)와 도시 디자인"
+date: 2023-03-12
+categories: [예방의학, 일상]
+description: "건강도시를 만드는 도시 디자인 요소 메모"
+toc: false
+---
+
+- 자전거 도로 설치, 차선 감축 및 속도 제한, 노상주차 활성화
+- 골목길 내 인도/차도 구분, 인도 주차 금지
+- 빛 공해 방지, 주요 가로에 전구색 조명 사용, 고층 간판 규제
+- 목적에 따른 보도블럭 색상 및 재질 통일
+- 건물 간격 규제 완화, 도로 폭에 따른 건물 높이 제한
+
+참고
+
+- <https://radkompetenz.at/en/1240/nyc-cycle-lane-ppw/>
+- <https://www.nytimes.com/2019/10/29/nyregion/nyc-bike-lanes.html>
+
+[※ 2023년 3월 12일 페이스북에 처음 올린 글입니다.]{.mk-src-note}

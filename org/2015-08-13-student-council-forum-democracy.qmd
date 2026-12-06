@@ -1,8 +1,10 @@
 ---
 title: "학생자치의 위기: 민주주의 정착 실패"
 date: 2015-08-13
-categories: [강연, 학생자치]
-description: "고려대학교 총학생회 하반기 학생회 생각나눔터(2차) 발제"
+categories: [고려대학교 총학생회, 대표자 연수]
+description: "고려대학교 총학생회 · 학생회 생각나눔터 발제"
+aliases:
+  - /lectures/2015-08-13-student-council-forum-democracy.html
 attachments:
   - title: "행사 자료집 전체(50쪽)"
     file: /files/2015-08-13-student-council-forum-booklet.pdf
