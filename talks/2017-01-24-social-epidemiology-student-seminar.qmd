@@ -1,0 +1,17 @@
+---
+title: "사회역학연구실 학생연구회 사회역학 세미나 발제"
+date: 2017-01-24
+categories: [발제와 세미나, 사회역학]
+description: "고려대학교 예방의학교실 사회역학연구실 학생연구회 세미나 발제문(2017년 겨울)"
+attachments:
+  - title: "01-2 Rose, Sick Individuals and Sick Populations"
+    file: /files/2017-01-24-social-epidemiology-seminar-rose.pdf
+  - title: "02-1 Berkman과 Kawachi, A Historical Framework for Social Epidemiology"
+    file: /files/2017-01-24-social-epidemiology-seminar-berkman-kawachi.pdf
+toc: false
+---
+
+- **행사**: 고려대학교 예방의학교실 사회역학연구실 학생연구회 사회역학 세미나(2017년 1월부터)
+- **역할**: 발제. 1주 「사회역학의 역사」에서 Rose(1985), 2주 「사회역학의 개념과 이론」에서 Berkman과 Kawachi의 사회역학의 역사적 틀을 맡았다
+
+자료는 위 첨부파일에서 PDF로 볼 수 있습니다.
