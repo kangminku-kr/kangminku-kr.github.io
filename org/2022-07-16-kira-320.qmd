@@ -3,6 +3,8 @@ title: "기호 2번 강민구"
 date: 2022-07-16
 categories: [대한전공의협의회, 회장 선거 후보 소개]
 description: "대한전공의협의회 · 회장 선거 후보 소개"
+aliases:
+  - /posts/2022-07-16-kira-presidency-candidacy.html
 toc: false
 ---
 

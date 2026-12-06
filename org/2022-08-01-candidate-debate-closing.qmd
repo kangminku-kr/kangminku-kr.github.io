@@ -1,8 +1,10 @@
 ---
 title: "대한전공의협의회 회장 후보자 합동토론회 맺음말"
 date: 2022-08-01
-categories: [전공의 수련, 보건의료정책]
-description: "제26기 대한전공의협의회 회장 후보자 합동토론회에서 한 맺음말"
+categories: [대한전공의협의회, 회장 선거 후보 소개]
+description: "대한전공의협의회 · 회장 선거 후보 소개"
+aliases:
+  - /posts/2022-08-01-candidate-debate-closing.html
 toc: false
 ---
 
@@ -44,4 +46,4 @@ toc: false
 
 - <https://m.medigatenews.com/news/2778678042>
 
-[※ 2022년 8월 1일 페이스북에 처음 올린 글입니다.]{.mk-src-note}
+[※ 제26기 대한전공의협의회 회장 선거 후보자 합동토론회에서 기호 2번 후보로 한 맺음말로, 2022년 8월 1일 페이스북에 올렸습니다.]{.mk-src-note}
