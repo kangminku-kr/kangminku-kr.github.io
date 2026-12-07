@@ -1,7 +1,7 @@
 ---
 title: "이리카페, 다시"
 date: 2021-11-06
-categories: [일상, 전공의 수련]
+categories: [도시와 공간, 일상, 전공의 수련]
 description: "영업시간 제한이 풀린 날, 코로나와 함께 시작한 초년 의사 시절을 돌아본 글"
 toc: false
 ---
