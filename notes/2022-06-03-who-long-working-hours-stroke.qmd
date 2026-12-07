@@ -1,0 +1,19 @@
+---
+title: "WHO·ILO: 장시간 노동과 뇌졸중, 심장병 사망"
+date: 2022-06-03
+categories: [스크랩, 노동과 건강]
+description: "기사 스크랩"
+toc: false
+---
+
+> "연구에 따르면 주당 55시간 이상 일하는 사람은 주당 35~40시간 일하는 사람보다 뇌졸중 위험이 35% 더 높고 허혈성 심장병으로 사망할 위험이 17% 더 높다고 결론"
+>
+> "The study concludes that working 55 or more hours per week is associated with an estimated 35% higher risk of a stroke and a 17% higher risk of dying from ischemic heart disease, compared to working 35-40 hours a week."
+>
+> "COVID-19 판데믹이 근무 시간 관리와 관련한 새로운 스포트라이트를 발생시키며 새로운 분석이 등장함; 판데믹은 노동 시간 증가 추세에 영향을 줄 수 있는 방향을 가속화"
+>
+> "The new analysis comes as the COVID-19 pandemic shines a spotlight on managing working hours; the pandemic is accelerating developments that could feed the trend towards increased working time."
+
+출처: WHO, <https://www.who.int/news/item/17-05-2021-long-working-hours-increasing-deaths-from-heart-disease-and-stroke-who-ilo>
+
+[※ 2022년 6월 3일 페이스북에 올린 발췌입니다. 인용문은 원문의 일부입니다.]{.mk-src-note}

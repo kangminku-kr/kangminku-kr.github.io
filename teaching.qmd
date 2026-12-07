@@ -2,6 +2,21 @@
 title: "Teaching"
 toc: true
 toc-depth: 2
+listing:
+  id: lecture-list
+  contents: lectures
+  sort: "date desc"
+  type: table
+  categories: false
+  fields: [date, title, description]
+  field-display-names:
+    date: "Date"
+    title: "Lecture"
+    description: "Course"
+  date-format: "YYYY-MM"
+  page-size: 10000
+  sort-ui: false
+  filter-ui: false
 ---
 
 > **Primer** — [What is preventive medicine?](teaching-prevmed.qmd): the core content outline of the specialty, adapted from the American Board of Preventive Medicine.
@@ -24,6 +39,13 @@ toc-depth: 2
 
 - Graduate mentoring for international students — Korea University (Feb 2022–May 2022)
 - Student research mentoring — Korea University College of Medicine (Mar 2021–Feb 2022)
+
+## Lecture materials
+
+Slides and handouts from lectures I have given, in PDF. Most are in Korean.
+
+::: {#lecture-list}
+:::
 
 ## Courseworks
 

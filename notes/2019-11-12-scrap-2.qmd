@@ -1,0 +1,13 @@
+---
+title: "신경망이 삼체문제를 푼"
+date: 2019-11-12
+categories: [스크랩, 문화와 취향]
+description: "기사 소감"
+toc: false
+---
+
+신기하다. 이제 풀기는 푸는데, 어떻게 푸는지는 모르는 것일까.
+
+출처: <https://www.technologyreview.com/s/614597/a-neural-net-solves-the-three-body-problem-100-million-times-faster/>
+
+[※ 2019년 11월 12일 페이스북에 올린 발췌입니다. 인용문은 원문의 일부입니다.]{.mk-src-note}

@@ -126,7 +126,7 @@ collections:
       - { label: 비공개, name: draft, widget: boolean, default: false, required: false, hint: "켜면 사이트에 올라가지 않고 이 편집기에서만 보입니다. 끄면 공개됩니다." }
       - { label: 날짜, name: date, widget: datetime, format: "YYYY-MM-DD", time_format: false, default: "{{now}}" }
       - { label: 읽은 자료, name: description, widget: string, hint: "예: 읽기 노트: 저자. (연도). 제목. 출판사." }
-      - { label: 주제, name: categories, widget: select, multiple: true, required: false, options: [읽기 노트, 스크랩, 도시와 공간, 노동과 건강, 정신건강, 보건의료정책, 사회역학, 예방의학, 감염병, 전공의 수련, 사회정책, 사회학] }
+      - { label: 주제, name: categories, widget: select, multiple: true, required: false, options: [읽기 노트, 스크랩, 도시와 공간, 노동과 건강, 정신건강, 보건의료정책, 사회역학, 예방의학, 감염병, 전공의 수련, 사회정책, 사회학, 의학교육, 국제, 문화와 취향] }
       - { label: 본문, name: body, widget: markdown }
       - label: 첨부파일
         name: attachments
