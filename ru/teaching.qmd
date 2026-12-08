@@ -3,7 +3,24 @@ title: "Преподавание"
 lang: ru
 toc: true
 toc-depth: 2
+listing:
+  id: lecture-list
+  contents: "../lectures/*.qmd"
+  sort: "date desc"
+  type: table
+  categories: false
+  fields: [date, title, description]
+  field-display-names:
+    date: "Дата"
+    title: "Лекция"
+    description: "Курс"
+  date-format: "YYYY-MM"
+  page-size: 10000
+  sort-ui: false
+  filter-ui: false
 ---
+
+> **Введение** — [What is preventive medicine?](../teaching-prevmed.qmd): обзор основного содержания специальности по материалам American Board of Preventive Medicine (на английском).
 
 ## Опыт преподавания
 
@@ -23,6 +40,13 @@ toc-depth: 2
 
 - Наставничество иностранных аспирантов — Korea University (Feb 2022–May 2022)
 - Наставничество студентов в научно-исследовательской работе — Korea University College of Medicine (Mar 2021–Feb 2022)
+
+## Материалы лекций
+
+Слайды и раздаточные материалы моих лекций в формате PDF. Большинство на корейском языке.
+
+::: {#lecture-list}
+:::
 
 ## Учебные курсы
 

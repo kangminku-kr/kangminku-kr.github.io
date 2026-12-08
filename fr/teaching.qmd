@@ -3,7 +3,24 @@ title: "Enseignement"
 lang: fr
 toc: true
 toc-depth: 2
+listing:
+  id: lecture-list
+  contents: "../lectures/*.qmd"
+  sort: "date desc"
+  type: table
+  categories: false
+  fields: [date, title, description]
+  field-display-names:
+    date: "Date"
+    title: "Cours"
+    description: "Enseignement"
+  date-format: "YYYY-MM"
+  page-size: 10000
+  sort-ui: false
+  filter-ui: false
 ---
+
+> **Introduction** — [What is preventive medicine?](../teaching-prevmed.qmd) : plan des contenus essentiels de la spécialité, d'après l'American Board of Preventive Medicine (en anglais).
 
 ## Expérience d'enseignement
 
@@ -23,6 +40,13 @@ toc-depth: 2
 
 - Mentorat de cycle supérieur pour les étudiants internationaux — Korea University (Feb 2022–May 2022)
 - Mentorat de recherche pour les étudiants — Korea University College of Medicine (Mar 2021–Feb 2022)
+
+## Supports de cours
+
+Diapositives et documents des cours que j'ai donnés, en PDF. La plupart sont en coréen.
+
+::: {#lecture-list}
+:::
 
 ## Enseignements
 

@@ -4,7 +4,24 @@ pagetitle: "교육수련 — 강민구"
 lang: ko
 toc: true
 toc-depth: 2
+listing:
+  id: lecture-list
+  contents: "../lectures/*.qmd"
+  sort: "date desc"
+  type: table
+  categories: false
+  fields: [date, title, description]
+  field-display-names:
+    date: "날짜"
+    title: "강의"
+    description: "과목"
+  date-format: "YYYY-MM"
+  page-size: 10000
+  sort-ui: false
+  filter-ui: false
 ---
+
+> **입문** — [What is preventive medicine?](../teaching-prevmed.qmd): 미국예방의학전문의위원회(ABPM)의 예방의학 핵심 내용 개요를 정리한 페이지입니다(영문).
 
 ## 교육 경력
 
@@ -24,6 +41,13 @@ toc-depth: 2
 
 - 외국인 대학원생 멘토링 — 고려대학교 (2022.02–2022.05)
 - 의과대학 학생 연구 멘토링 — 고려대학교 의과대학 (2021.03–2022.02)
+
+## 강의자료
+
+제가 한 강의의 슬라이드와 자료를 PDF로 올려 둡니다. 대부분 한국어 자료입니다.
+
+::: {#lecture-list}
+:::
 
 ## 개설 교과목
 

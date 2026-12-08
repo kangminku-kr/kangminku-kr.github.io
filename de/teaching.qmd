@@ -3,7 +3,24 @@ title: "Lehre"
 lang: de
 toc: true
 toc-depth: 2
+listing:
+  id: lecture-list
+  contents: "../lectures/*.qmd"
+  sort: "date desc"
+  type: table
+  categories: false
+  fields: [date, title, description]
+  field-display-names:
+    date: "Datum"
+    title: "Vorlesung"
+    description: "Kurs"
+  date-format: "YYYY-MM"
+  page-size: 10000
+  sort-ui: false
+  filter-ui: false
 ---
+
+> **Einführung** — [What is preventive medicine?](../teaching-prevmed.qmd): Überblick über die Kerninhalte des Fachgebiets nach dem American Board of Preventive Medicine (auf Englisch).
 
 ## Lehrerfahrung
 
@@ -23,6 +40,13 @@ toc-depth: 2
 
 - Graduiertenmentoring für internationale Studierende — Korea University (Feb 2022–May 2022)
 - Mentoring studentischer Forschung — Korea University College of Medicine (Mar 2021–Feb 2022)
+
+## Vorlesungsmaterialien
+
+Folien und Handouts meiner Vorlesungen als PDF. Die meisten sind auf Koreanisch.
+
+::: {#lecture-list}
+:::
 
 ## Lehrveranstaltungen
 
