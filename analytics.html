@@ -1,0 +1,27 @@
+<!-- 방문 집계와 조회수(2026-12-08): GoatCounter(kangminku). 쿠키를 쓰지 않는다.
+     편집기(/admin/)에 로그인한 브라우저는 본부장 본인이므로 세지 않는다. count.js는 localhost도 세지 않는다.
+     글 페이지(posts, notes, lectures, org, talks, infectious)에는 제목 아래 「조회」 칸에 누적 조회수를 붙인다.
+     숫자는 GoatCounter 설정의 "Allow adding visitor counts on your website"가 켜져 있어야 나온다. 기록이 없으면 칸을 만들지 않는다. -->
+<script>
+  if (localStorage.getItem("sveltia-cms.user")) { window.goatcounter = { no_onload: true }; }
+</script>
+<script data-goatcounter="https://kangminku.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>
+(function () {
+  var path = location.pathname;
+  if (!/^\/(posts|notes|lectures|org|talks|infectious)\/[^/]+\.html$/.test(path)) return;
+  var meta = document.querySelector(".quarto-title-meta");
+  if (!meta || !window.fetch) return;
+  fetch("https://kangminku.goatcounter.com/counter/" + encodeURIComponent(path) + ".json")
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (d) {
+      if (!d || !d.count) return;
+      var box = document.createElement("div");
+      box.className = "mk-views";
+      box.innerHTML = '<div class="quarto-title-meta-heading">조회</div><div class="quarto-title-meta-contents"><p></p></div>';
+      box.querySelector("p").textContent = d.count;
+      meta.appendChild(box);
+    })
+    .catch(function () {});
+})();
+</script>
