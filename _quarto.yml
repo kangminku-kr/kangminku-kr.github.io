@@ -36,10 +36,10 @@ website:
         href: teaching.qmd
       - text: "Media"
         href: media.qmd
-      - text: "Blog"
-        href: blog.qmd
       - text: "Contact"           # 2026-07-16: 7개 언어 contact 페이지가 번역 완비된 채 고아였음
         href: contact.qmd
+      - text: "Blog"
+        href: blog.qmd
       - text: "🌐 Language"
         menu:
           - text: "English"
