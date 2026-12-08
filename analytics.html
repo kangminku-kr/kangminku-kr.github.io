@@ -1,7 +1,7 @@
 <!-- 방문 집계와 조회수(2026-12-08): GoatCounter(kangminku). 쿠키를 쓰지 않는다.
      편집기(/admin/)에 로그인한 브라우저는 본부장 본인이므로 세지 않는다. count.js는 localhost도 세지 않는다.
      글 페이지(posts, notes, lectures, org, talks, infectious)에는 제목 아래 「조회」 칸에 누적 조회수를 붙인다.
-     숫자는 GoatCounter 설정의 "Allow adding visitor counts on your website"가 켜져 있어야 나온다. 기록이 없으면 칸을 만들지 않는다. -->
+     숫자는 GoatCounter 설정의 "Allow adding visitor counts on your website"가 켜져 있어야 나온다. 아직 기록이 없으면 0으로 보이고, 설정이 꺼져 있으면(403) 칸을 만들지 않는다. -->
 <script>
   if (localStorage.getItem("sveltia-cms.user")) { window.goatcounter = { no_onload: true }; }
 </script>
@@ -13,7 +13,7 @@
   var meta = document.querySelector(".quarto-title-meta");
   if (!meta || !window.fetch) return;
   fetch("https://kangminku.goatcounter.com/counter/" + encodeURIComponent(path) + ".json")
-    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (r) { return r.ok ? r.json() : (r.status === 404 ? { count: "0" } : null); })   // 404는 아직 기록 없음, 403은 설정이 꺼짐
     .then(function (d) {
       if (!d || !d.count) return;
       var box = document.createElement("div");
