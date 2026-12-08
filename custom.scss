@@ -411,6 +411,7 @@ main h3{ margin-top:1.7rem; }
   box-shadow:0 0 0 .5px rgba(26,26,26,.18);
 }
 .mk-flag svg{ display:block; width:100%; height:100%; }
+.navbar .dropdown-item.mk-langitem{ display:flex; align-items:center; gap:.55rem; }
 
 @media(max-width:768px){
   .mk-langbar{ margin-top:22px; padding-top:14px; }
