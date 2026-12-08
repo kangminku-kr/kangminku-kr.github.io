@@ -1,5 +1,5 @@
 ---
-title: "감염병 정보 Infectious Diseases"
+title: "감염병 정보"
 pagetitle: "감염병 정보 — 강민구"
 lang: ko
 listing:
@@ -9,9 +9,9 @@ listing:
   categories: true
   fields: [date, title, description]
   field-display-names:
-    date: "날짜 Date"
-    title: "제목 Title"
-    description: "요약 Summary"
+    date: "날짜"
+    title: "제목"
+    description: "요약"
   date-format: "YYYY-MM-DD"
   page-size: 10000
   sort-ui: false
@@ -20,6 +20,54 @@ listing:
 
 {{< include _blog-tabs.html >}}
 
-유행하는 감염병의 발생 현황, 주요 증상, 진단과 치료, 예방관리를 정리한 글입니다. 분류는 「감염병의 예방 및 관리에 관한 법률」의 법정감염병 급수(제1급부터 제4급까지)를 따릅니다. 작성 당시의 자료를 바탕으로 하므로 최신 지침은 질병관리청 자료를 함께 확인하시기 바랍니다.
+<p id="mk-inf-intro">유행하는 감염병의 발생 현황, 주요 증상, 진단과 치료, 예방관리를 정리한 글입니다. 분류는 「감염병의 예방 및 관리에 관한 법률」의 법정감염병 급수(제1급부터 제4급까지)를 따릅니다. 작성 당시의 자료를 바탕으로 하므로 최신 지침은 질병관리청 자료를 함께 확인하시기 바랍니다.</p>
 
 <script src="assets/mk-pager.js"></script>
+
+<script>
+// 감염병 정보 목록 화면의 7개 언어 표기(2026-12-08 본부장 지시 「감염병 정보도 7개 국어 연동」, 범위는 목록 화면만).
+// 글 본문은 한국어로 둔다. 언어는 메뉴와 같은 기준으로 고른다: 마지막으로 본 언어판 > 직접 고른 언어 > 브라우저 1순위(fr, ja, de, es, ru) > 한국어.
+(function(){
+  var T={
+    en:{h:'Infectious Diseases',d:'Date',t:'Title',s:'Summary',cat:'Class',all:'All',f:'Filter',g:['Class 1','Class 2','Class 3','Class 4'],
+        i:'Notes on infectious diseases in circulation: incidence, main symptoms, diagnosis and treatment, and prevention. Posts are grouped by the notifiable disease classes (Class 1 to Class 4) of Korea\'s Infectious Disease Control and Prevention Act. The posts are written in Korean and reflect the data available at the time of writing; please check the Korea Disease Control and Prevention Agency (KDCA) for current guidance.'},
+    ja:{h:'感染症情報',d:'日付',t:'タイトル',s:'概要',cat:'分類',all:'すべて',f:'絞り込み',g:['第1級感染症','第2級感染症','第3級感染症','第4級感染症'],
+        i:'流行している感染症の発生状況、主な症状、診断と治療、予防管理をまとめた記事です。分類は韓国の「感染症の予防及び管理に関する法律」の法定感染症の等級（第1級から第4級）に従います。記事は韓国語で、執筆時点の資料に基づいています。最新の指針は韓国疾病管理庁（KDCA）の資料もあわせてご確認ください。'},
+    de:{h:'Infektionskrankheiten',d:'Datum',t:'Titel',s:'Zusammenfassung',cat:'Kategorie',all:'Alle',f:'Filter',g:['Klasse 1','Klasse 2','Klasse 3','Klasse 4'],
+        i:'Beiträge zu aktuell auftretenden Infektionskrankheiten: Vorkommen, Hauptsymptome, Diagnose und Behandlung sowie Prävention. Die Einteilung folgt den Klassen meldepflichtiger Krankheiten (Klasse 1 bis 4) des koreanischen Gesetzes zur Prävention und Kontrolle von Infektionskrankheiten. Die Beiträge sind auf Koreanisch verfasst und geben den Datenstand zum Zeitpunkt des Schreibens wieder; aktuelle Empfehlungen finden Sie bei der Korea Disease Control and Prevention Agency (KDCA).'},
+    es:{h:'Enfermedades infecciosas',d:'Fecha',t:'Título',s:'Resumen',cat:'Clase',all:'Todas',f:'Filtrar',g:['Clase 1','Clase 2','Clase 3','Clase 4'],
+        i:'Notas sobre enfermedades infecciosas en circulación: incidencia, síntomas principales, diagnóstico y tratamiento, y prevención. Las entradas se clasifican según las clases de enfermedades de declaración obligatoria (clase 1 a 4) de la Ley de Prevención y Control de Enfermedades Infecciosas de Corea. Están escritas en coreano y reflejan los datos disponibles en el momento de su redacción; consulte la Korea Disease Control and Prevention Agency (KDCA) para las recomendaciones vigentes.'},
+    fr:{h:'Maladies infectieuses',d:'Date',t:'Titre',s:'Résumé',cat:'Classe',all:'Toutes',f:'Filtrer',g:['Classe 1','Classe 2','Classe 3','Classe 4'],
+        i:'Notes sur les maladies infectieuses en circulation : incidence, principaux symptômes, diagnostic et traitement, prévention. Les articles sont classés selon les classes de maladies à déclaration obligatoire (classes 1 à 4) de la loi coréenne sur la prévention et le contrôle des maladies infectieuses. Ils sont rédigés en coréen et reflètent les données disponibles au moment de leur rédaction ; consultez la Korea Disease Control and Prevention Agency (KDCA) pour les recommandations en vigueur.'},
+    ru:{h:'Инфекционные заболевания',d:'Дата',t:'Заголовок',s:'Кратко',cat:'Класс',all:'Все',f:'Фильтр',g:['Класс 1','Класс 2','Класс 3','Класс 4'],
+        i:'Заметки о распространяющихся инфекционных заболеваниях: заболеваемость, основные симптомы, диагностика и лечение, профилактика. Записи сгруппированы по классам подлежащих регистрации заболеваний (классы 1–4) корейского Закона о профилактике инфекционных заболеваний и борьбе с ними. Записи написаны на корейском языке и отражают данные на момент написания; актуальные рекомендации см. на сайте Korea Disease Control and Prevention Agency (KDCA).'}
+  };
+  function pick(){
+    var t=null, ok=function(x){ return x==='ko' || !!T[x]; };
+    try{ t=localStorage.getItem('mk-lang-last'); }catch(e){}
+    if(!t || !ok(t)){ try{ t=localStorage.getItem('mk-lang'); }catch(e){} }
+    if(t && ok(t)) return t;
+    var L=(navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language||''];
+    var f=String(L[0]||'').toLowerCase().split('-')[0];
+    return (T[f] && f!=='en') ? f : 'ko';
+  }
+  function apply(){
+    var lg=pick(), x=T[lg]; if(!x) return;
+    document.documentElement.lang=lg;
+    var h=document.querySelector('h1.title'); if(h) h.textContent=x.h;
+    document.title=x.h+' — Minku Kang';
+    var p=document.getElementById('mk-inf-intro'); if(p) p.textContent=x.i;
+    var th=document.querySelectorAll('.quarto-listing-table thead th, table thead th');
+    [x.d,x.t,x.s].forEach(function(v,k){ if(th[k]) th[k].textContent=v; });
+    var ct=document.querySelector('.quarto-listing-category-title'); if(ct) ct.textContent=x.cat;
+    document.querySelectorAll('.quarto-listing-category .category').forEach(function(c){
+      var n=c.firstChild; if(!n || n.nodeType!==3) return;
+      var v=n.nodeValue.trim(), m=v.match(/^제([1-4])급감염병$/);
+      if(v==='전체') n.nodeValue=x.all+' ';
+      else if(m) n.nodeValue=x.g[+m[1]-1]+' ';
+    });
+    var fi=document.querySelector('input.search, .quarto-listing-filter input, input[placeholder="필터"]'); if(fi) fi.setAttribute('placeholder',x.f);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',apply); else apply();
+})();
+</script>
