@@ -1,7 +1,7 @@
 ---
 title: "조류인플루엔자 인체감염증"
 date: 2025-01-24
-categories: [예방의학, 감염병]
+categories: [제1급감염병]
 description: "조류인플루엔자 인체감염증의 특성과 대응"
 aliases:
   - /posts/2025-01-24-avian-influenza.html

@@ -6,7 +6,7 @@ listing:
   contents: infectious
   sort: "date desc"
   type: table
-  categories: false
+  categories: true
   fields: [date, title, description]
   field-display-names:
     date: "날짜 Date"
@@ -20,6 +20,6 @@ listing:
 
 {{< include _blog-tabs.html >}}
 
-유행하는 감염병의 발생 현황, 주요 증상, 진단과 치료, 예방관리를 정리한 글입니다. 작성 당시의 자료를 바탕으로 하므로 최신 지침은 질병관리청 자료를 함께 확인하시기 바랍니다.
+유행하는 감염병의 발생 현황, 주요 증상, 진단과 치료, 예방관리를 정리한 글입니다. 분류는 「감염병의 예방 및 관리에 관한 법률」의 법정감염병 급수(제1급부터 제4급까지)를 따릅니다. 작성 당시의 자료를 바탕으로 하므로 최신 지침은 질병관리청 자료를 함께 확인하시기 바랍니다.
 
 <script src="assets/mk-pager.js"></script>

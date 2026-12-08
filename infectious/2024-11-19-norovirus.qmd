@@ -1,7 +1,7 @@
 ---
 title: "노로바이러스 겨울철 유행"
 date: 2024-11-19
-categories: [예방의학, 감염병]
+categories: [제4급감염병]
 description: "노로바이러스 겨울철 유행과 예방관리"
 aliases:
   - /posts/2024-11-19-norovirus.html

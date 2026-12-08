@@ -1,7 +1,7 @@
 ---
 title: "쯔쯔가무시증"
 date: 2024-09-25
-categories: [예방의학, 감염병]
+categories: [제3급감염병]
 description: "쯔쯔가무시증의 특성과 예방관리"
 aliases:
   - /posts/2024-09-25-scrub-typhus.html

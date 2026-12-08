@@ -1,7 +1,7 @@
 ---
 title: "백일해(pertussis) 전년 대비 발생 증가"
 date: 2024-06-12
-categories: [예방의학, 감염병]
+categories: [제2급감염병]
 description: "백일해 발생 증가와 예방관리"
 aliases:
   - /posts/2024-06-12-pertussis.html

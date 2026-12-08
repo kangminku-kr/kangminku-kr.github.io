@@ -1,7 +1,7 @@
 ---
 title: "인플루엔자 유행 대비"
 date: 2024-10-17
-categories: [예방의학, 감염병]
+categories: [제4급감염병]
 description: "인플루엔자 유행 대비와 예방접종"
 aliases:
   - /posts/2024-10-17-influenza.html

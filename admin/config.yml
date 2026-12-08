@@ -157,7 +157,7 @@ collections:
       - { label: 비공개, name: draft, widget: boolean, default: false, required: false, hint: "켜면 사이트에 올라가지 않고 이 편집기에서만 보입니다. 끄면 공개됩니다." }
       - { label: 날짜, name: date, widget: datetime, format: "YYYY-MM-DD", time_format: false, default: "{{now}}" }
       - { label: 한 줄 요약, name: description, widget: string }
-      - { label: 주제, name: categories, widget: select, multiple: true, required: false, options: [감염병, 예방의학, 호흡기 감염병, 매개체 감염병, 장관 감염병, 예방접종] }
+      - { label: 주제, name: categories, widget: select, multiple: true, required: false, options: [제1급감염병, 제2급감염병, 제3급감염병, 제4급감염병], hint: "감염병예방법의 법정감염병 급수로 고릅니다." }
       - { label: 본문, name: body, widget: markdown }
       - label: 첨부파일
         name: attachments

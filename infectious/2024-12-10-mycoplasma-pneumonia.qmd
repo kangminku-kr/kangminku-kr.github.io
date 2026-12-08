@@ -1,7 +1,7 @@
 ---
 title: "마이코플라스마 폐렴 유행"
 date: 2024-12-10
-categories: [예방의학, 감염병]
+categories: [제4급감염병]
 description: "마이코플라스마 폐렴 유행과 예방관리"
 aliases:
   - /posts/2024-12-10-mycoplasma-pneumonia.html

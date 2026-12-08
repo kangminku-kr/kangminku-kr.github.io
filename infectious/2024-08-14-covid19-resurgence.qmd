@@ -1,7 +1,7 @@
 ---
 title: "코로나19 재유행 주의"
 date: 2024-08-14
-categories: [예방의학, 감염병]
+categories: [제4급감염병]
 description: "KP.3 변이와 코로나19 여름 재유행 대비"
 aliases:
   - /posts/2024-08-14-covid19-resurgence.html

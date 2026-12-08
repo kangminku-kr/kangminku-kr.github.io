@@ -1,7 +1,7 @@
 ---
 title: "아데노바이러스 55형"
 date: 2024-07-25
-categories: [예방의학, 감염병]
+categories: [제4급감염병]
 description: "아데노바이러스 55형의 특성과 예방관리"
 aliases:
   - /posts/2024-07-25-adenovirus-55.html
