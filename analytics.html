@@ -3,7 +3,9 @@
      글 페이지(posts, notes, lectures, org, talks, infectious)에는 제목 아래 「조회」 칸에 누적 조회수를 붙인다.
      숫자는 GoatCounter 설정의 "Allow adding visitor counts on your website"가 켜져 있어야 나온다. 아직 기록이 없으면 0으로 보이고, 설정이 꺼져 있으면(403) 칸을 만들지 않는다. -->
 <script>
-  if (localStorage.getItem("sveltia-cms.user")) { window.goatcounter = { no_onload: true }; }
+  // 주소 뒤 ?v=1, ?fbclid= 같은 꼬리를 떼고 세야 같은 글이 한 줄로 모인다.
+  window.goatcounter = { path: function (p) { return p.split("?")[0].split("#")[0]; } };
+  if (localStorage.getItem("sveltia-cms.user")) { window.goatcounter.no_onload = true; }
 </script>
 <script data-goatcounter="https://kangminku.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script>
