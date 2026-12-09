@@ -20,7 +20,8 @@ listing:
   filter-ui: false
 ---
 
-> **Введение** — [What is preventive medicine?](../teaching-prevmed.qmd): обзор основного содержания специальности по материалам American Board of Preventive Medicine (на английском).
+> **Введение** — [What is preventive medicine?](../teaching-prevmed.qmd)\
+> Обзор основного содержания специальности по материалам American Board of Preventive Medicine (на английском).
 
 ## Опыт преподавания
 

@@ -20,7 +20,8 @@ listing:
   filter-ui: false
 ---
 
-> **Einführung** — [What is preventive medicine?](../teaching-prevmed.qmd): Überblick über die Kerninhalte des Fachgebiets nach dem American Board of Preventive Medicine (auf Englisch).
+> **Einführung** — [What is preventive medicine?](../teaching-prevmed.qmd)\
+> Überblick über die Kerninhalte des Fachgebiets nach dem American Board of Preventive Medicine (auf Englisch).
 
 ## Lehrerfahrung
 

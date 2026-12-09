@@ -20,7 +20,8 @@ listing:
   filter-ui: false
 ---
 
-> **Introducción** — [What is preventive medicine?](../teaching-prevmed.qmd): esquema de los contenidos esenciales de la especialidad, basado en el American Board of Preventive Medicine (en inglés).
+> **Introducción** — [What is preventive medicine?](../teaching-prevmed.qmd)\
+> Esquema de los contenidos esenciales de la especialidad, basado en el American Board of Preventive Medicine (en inglés).
 
 ## Experiencia docente
 

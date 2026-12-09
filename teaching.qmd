@@ -19,7 +19,8 @@ listing:
   filter-ui: false
 ---
 
-> **Primer** — [What is preventive medicine?](teaching-prevmed.qmd): the core content outline of the specialty, adapted from the American Board of Preventive Medicine.
+> **Primer** — [What is preventive medicine?](teaching-prevmed.qmd)\
+> The core content outline of the specialty, adapted from the American Board of Preventive Medicine.
 
 ## Teaching experience
 

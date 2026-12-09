@@ -21,7 +21,8 @@ listing:
   filter-ui: false
 ---
 
-> **入門** — [What is preventive medicine?](../teaching-prevmed.qmd)：米国予防医学専門医委員会（ABPM）による予防医学の中核内容の概要をまとめたページです（英語）。
+> **入門** — [What is preventive medicine?](../teaching-prevmed.qmd)\
+> 米国予防医学専門医委員会（ABPM）による予防医学の中核内容の概要をまとめたページです（英語）。
 
 ## 教育経験
 
