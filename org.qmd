@@ -3,7 +3,10 @@ title: "정책 활동 Policy Work"
 pagetitle: "정책 활동 — 강민구"
 lang: ko
 listing:
-  contents: org
+  contents:
+    - org
+    - talks/2025-10-23-kspm-2025-autumn-presentations.qmd
+    - talks/2026-10-23-kspm-2026-residency-curriculum-survey.qmd
   sort: "date desc"
   type: table
   categories: true
@@ -20,6 +23,6 @@ listing:
 
 {{< include _blog-tabs.html >}}
 
-활동했던 단체의 이름으로 낸 글입니다. 대한전공의협의회 회장(2022–2023), 고려대학교 부총학생회장(2015) 때의 글로, 개인 의견이 아니라 단체의 공식 입장입니다.
+활동했던 단체의 이름으로 낸 글과 발표입니다. 대한예방의학과의사회 부회장(2025–2027), 대한전공의협의회 회장(2022–2023), 고려대학교 부총학생회장(2015) 때의 글과 발표로, 개인 의견이 아니라 단체의 공식 입장입니다.
 
 <script src="assets/mk-pager.js"></script>
