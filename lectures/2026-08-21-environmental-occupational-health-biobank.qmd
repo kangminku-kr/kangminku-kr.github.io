@@ -1,6 +1,6 @@
 ---
-title: "Working Hours, Shift Work, and Mental Health"
-subtitle: "Three epidemiologic studies across occupations"
+title: "노동시간, 교대근무, 정신건강"
+subtitle: "직종별 역학연구 세 편"
 date: 2026-08-21
 categories: [초청 강연, 노동과 건강]
 description: "국가 바이오빅데이터 자료원 확장 연자 초청 강연(연세대학교)"
