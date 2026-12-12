@@ -1,7 +1,7 @@
 ---
 title: "신속항원검사 전면 도입에 대한 단상"
 date: 2022-02-02
-categories: [감염병, 보건의료정책]
+categories: [감염병, 보건의료정책, 단상]
 description: "코로나19 검사 체계를 신속항원검사 중심으로 바꾸는 데 대한 생각"
 toc: false
 ---

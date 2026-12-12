@@ -1,7 +1,7 @@
 ---
 title: "정치의 어려움"
 date: 2019-08-27
-categories: [일상]
+categories: [일상, 단상]
 description: "한때 정치를 꿈꿨던 사람으로서 본 정치와 학생회의 어려움"
 toc: false
 ---

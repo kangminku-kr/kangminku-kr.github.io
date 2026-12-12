@@ -1,7 +1,7 @@
 ---
 title: "월말 일기, 2025년 1월"
 date: 2025-01-31
-categories: [근황]
+categories: [근황, 단상]
 description: "35세까지 인생 1막의 성적표를 돌아본 1월 말의 메모"
 toc: false
 ---

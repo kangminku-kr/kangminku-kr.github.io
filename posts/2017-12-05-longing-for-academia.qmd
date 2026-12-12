@@ -1,7 +1,7 @@
 ---
 title: "아카데미아에 대한 동경과 나의 미래"
 date: 2017-12-05
-categories: [일상]
+categories: [일상, 단상]
 description: "학교를 떠나야 하는 의대생이 적은 아카데미아에 대한 동경"
 toc: false
 ---

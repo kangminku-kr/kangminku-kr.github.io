@@ -1,7 +1,7 @@
 ---
 title: "학생회관 4층"
 date: 2026-03-27
-categories: [근황, 도시와 공간]
+categories: [근황, 도시와 공간, 단상]
 description: "밤낮 주말 없이 있었던 학생회관을 다시 지나며"
 toc: false
 ---

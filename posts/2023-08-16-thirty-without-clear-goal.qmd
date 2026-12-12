@@ -1,7 +1,7 @@
 ---
 title: "뚜렷한 목표가 없는 서른 살의 고백"
 date: 2023-08-16
-categories: [일상]
+categories: [일상, 단상]
 description: "뚜렷한 목표 없이 서른을 맞은 고백"
 toc: false
 ---

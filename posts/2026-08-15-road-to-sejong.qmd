@@ -1,7 +1,7 @@
 ---
 title: "세종시로 가는 아침"
 date: 2026-08-08
-categories: [근황, 도시와 공간]
+categories: [근황, 도시와 공간, 단상]
 description: "오전 6시 세종시로 가는 길에 쓴 긴 메모: 풍경, 미뤄 둔 경험, 다음 챕터"
 toc: false
 ---

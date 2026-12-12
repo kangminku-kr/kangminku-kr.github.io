@@ -1,7 +1,7 @@
 ---
 title: "공간과 글쓰기"
 date: 2017-11-08
-categories: [도시와 공간, 일상]
+categories: [도시와 공간, 일상, 단상]
 description: "공간을 만드는 일과 글쓰기에 대한 오랜 동경"
 toc: false
 ---

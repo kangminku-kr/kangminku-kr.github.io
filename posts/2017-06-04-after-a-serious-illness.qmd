@@ -1,7 +1,7 @@
 ---
 title: "죽음의 유혹을 이겨 낸 뒤"
 date: 2017-06-04
-categories: [일상]
+categories: [일상, 단상, 정신건강]
 description: "큰 병을 앓은 뒤 찾아온 죽음의 유혹과 공포, 그 뒤에 선물처럼 느껴진 삶에 대하여"
 toc: false
 ---

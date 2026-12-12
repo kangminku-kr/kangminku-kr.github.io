@@ -5,8 +5,8 @@ lang: ko
 listing:
   contents:
     - org
-    - talks/2025-10-23-kspm-2025-autumn-presentations.qmd
-    - talks/2026-10-23-kspm-2026-residency-curriculum-survey.qmd
+    - /talks/2025-10-23-kspm-2025-kapmp-founding-survey.qmd
+    - /talks/2026-10-23-kspm-2026-residency-curriculum-survey.qmd
   sort: "date desc"
   type: table
   categories: true

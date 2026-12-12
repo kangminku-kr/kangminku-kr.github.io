@@ -1,7 +1,7 @@
 ---
 title: "지식의 데이터베이스화 잡상"
 date: 2021-09-18
-categories: [일상]
+categories: [일상, 단상]
 description: "읽은 책과 논문을 데이터베이스로 정리하는 방법에 대한 구상"
 toc: false
 ---

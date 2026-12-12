@@ -1,7 +1,7 @@
 ---
 title: "부산역 어느 허름한 모텔에서"
 date: 2026-10-05
-categories: [근황]
+categories: [근황, 단상]
 description: "연이은 일정 끝의 아침, 30대 중반의 삶에 대한 짧은 메모"
 toc: false
 ---

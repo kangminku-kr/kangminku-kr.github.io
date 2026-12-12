@@ -1,7 +1,7 @@
 ---
 title: "3년 전 베를린의 10인실"
 date: 2025-10-29
-categories: [근황]
+categories: [외교, 단상]
 description: "베를린 호스텔에서 만난 두 사람을 떠올리며, 한국 사회의 인권 감각에 대해 쓴 글"
 toc: false
 ---

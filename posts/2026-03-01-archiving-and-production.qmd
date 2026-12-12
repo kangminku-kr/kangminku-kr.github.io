@@ -1,7 +1,7 @@
 ---
 title: "쌓아 둔 것을 생산물로 바꾸는 일"
 date: 2026-03-08
-categories: [근황]
+categories: [근황, 단상]
 description: "학술 지식과 사진, 영상은 많이 쌓였는데 구조화와 생산이 따라가지 못한다는 고민"
 toc: false
 ---

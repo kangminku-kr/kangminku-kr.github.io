@@ -1,7 +1,7 @@
 ---
 title: "전공의법 7년, 노동권 고려해 법 바꿀 때"
 date: 2022-02-11
-categories: [기고, 노동과 건강, 보건의료정책]
+categories: [기고, 노동과 건강, 보건의료정책, 정신건강]
 description: "유럽 주 56시간과 한국 주 88시간, 코로나19 진료에 투입된 전공의와 전공의법 개정"
 aliases:
   - /posts/2022-02-22-residents-act-and-specialist-hospitals.html

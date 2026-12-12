@@ -1,7 +1,7 @@
 ---
 title: "지난 10년 돌아보기"
 date: 2019-10-02
-categories: [일상]
+categories: [일상, 단상, 정신건강]
 description: "스무 살부터 서른 즈음까지 지난 10년을 돌아본 글"
 toc: false
 ---

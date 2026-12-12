@@ -1,7 +1,7 @@
 ---
 title: "일요일 아침의 단상, 서울의 색"
 date: 2025-12-14
-categories: [도시와 공간]
+categories: [도시와 공간, 단상]
 description: "회색 도시가 되어 가는 서울과 이 시기에 남길 건축에 대한 생각"
 toc: false
 ---

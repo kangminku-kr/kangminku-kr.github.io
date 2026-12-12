@@ -1,7 +1,7 @@
 ---
 title: "이리카페가 문을 닫는다"
 date: 2026-11-18
-categories: [도시와 공간]
+categories: [도시와 공간, 단상]
 description: "십 년 넘게 드나든 상수동 이리카페의 폐업 소식에 남긴 다섯 개의 기억"
 toc: false
 ---
