@@ -454,11 +454,11 @@ main.content li > strong:first-child,
   font-family:$font-name; font-size:17px; font-weight:400;
   letter-spacing:.02em; color:$muted; margin:.28rem 0 0;
 }
-/* 키워드 세 개(본부장 2026-11-15): 넓은 화면은 쉼표로 한 줄, 휴대폰은 하나씩 한 줄. 일본어는 가운뎃점. */
+/* 키워드(본부장 2026-11-15, 12-12 개정): 쉼표로 한 줄. 휴대폰은 하나씩 줄을 나누지 않고 글자를 줄여
+   한 줄에 담는다. 키워드 안에서는 줄을 바꾸지 않고, 넘치면 키워드 사이에서만 바꾼다. 일본어는 가운뎃점. */
 .mk-fields span:not(.mk-sep){ white-space:nowrap; }
 @media(max-width:620px){
-  .mk-fields span{ display:block; }
-  .mk-fields .mk-sep{ display:none; }
+  .mk-fields{ font-size:clamp(11.5px, 3.45vw, 16px)!important; letter-spacing:-.01em!important; line-height:1.55!important; }
 }
 
 /* ---------- 왼쪽 프로필 기둥 (2026-10-20) ----------
