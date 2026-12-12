@@ -1,7 +1,7 @@
 ---
 title: "세계의사회 활동과 세계보건총회 성명 기여"
 date: 2022-05-23
-categories: [보건의료정책, 근황]
+categories: [보건의료정책, 근황, 외교와 국제관계]
 description: "세계의사회 활동과 세계보건총회 성명에 기여한 경험"
 toc: false
 ---

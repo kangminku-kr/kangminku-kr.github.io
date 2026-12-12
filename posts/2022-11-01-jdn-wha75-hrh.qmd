@@ -1,7 +1,7 @@
 ---
 title: "WHA75 WMA Intervention Writing: Human Resource for Health"
 date: 2022-11-01
-categories: [기고, 보건의료정책]
+categories: [기고, 보건의료정책, 외교와 국제관계]
 description: "제75차 세계보건총회 보건의료인력 의제에 낸 세계의사회 성명을 함께 쓴 과정"
 toc: false
 ---

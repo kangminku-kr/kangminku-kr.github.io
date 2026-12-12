@@ -1,7 +1,7 @@
 ---
 title: "Theories of International Relations: Weekly Critiques"
 date: 2024-11-25
-categories: [발제와 세미나]
+categories: [발제와 세미나, 외교와 국제관계]
 aliases:
   - /posts/2024-11-25-theories-of-international-relations-critiques.html
 description: "한국개발연구원 국제정책대학원 2024년 가을학기 수업 주간 비평문"
