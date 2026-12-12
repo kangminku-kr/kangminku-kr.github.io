@@ -2,7 +2,7 @@
 title: "전공의 및 전문의 대상 수련교육과정 인식조사 초기 분석 결과"
 date: 2026-10-23
 categories: [학술발표, 예방의학, 전공의 수련]
-description: "제78차 대한예방의학회 가을학술대회 구연 발표"
+description: "대한예방의학과의사회 · 구연발표"
 attachments:
   - title: "발표자료"
     file: /files/2026-10-23-kspm-2026-residency-curriculum-survey.pdf
