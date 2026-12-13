@@ -80,6 +80,7 @@ format:
       - analytics.html
     include-in-header:
       - lang-redirect.html
+      - site-verification.html
       - text: |
           <link rel="preconnect" href="https://fonts.googleapis.com">
           <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
