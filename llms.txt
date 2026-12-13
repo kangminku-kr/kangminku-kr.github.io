@@ -1,0 +1,31 @@
+# Minku Kang (강민구)
+
+> Minku Kang, MD, MPP, PhD, is a Korean preventive medicine physician and social epidemiologist. His research asks how conditions of work and employment shape mental health, with a focus on worker mental health, social epidemiology, clinical preventive medicine, and health policy. He also works on health workforce policy, including resident physicians' working hours.
+
+강민구는 예방의학과 전문의이자 사회역학 연구자입니다. 노동과 고용 조건이 정신건강에 미치는 영향을 연구하며, 노동자 정신건강, 사회역학, 임상예방의학, 보건정책을 다룹니다.
+
+## Profile
+
+- Education: MD and BA (Sociology, minor in Economics), Korea University; MPP, KDI School of Public Policy and Management; PhD in Public Health, Korea University Graduate School
+- Board certification: Preventive Medicine (Korea University Medical Center residency)
+- Current roles: Occupational Health Physician, Armed Forces Capital Hospital and Gyeonggi-do Office of Education; Epidemiologist, Ministry of National Defense
+- Doctoral dissertation: social determinants of worker mental health, covering working hours, extended-duration work shifts, precarious employment, and sex differences
+
+## Main pages
+
+- [Home (English)](https://kangminku-kr.github.io/): overview and biography
+- [Home (Korean)](https://kangminku-kr.github.io/ko/): 소개와 약력
+- [CV](https://kangminku-kr.github.io/cv.html): positions, education, service, honours
+- [CV PDF](https://kangminku-kr.github.io/assets/CV_Minku_Kang_2026.pdf)
+- [Publications](https://kangminku-kr.github.io/publications.html): peer-reviewed papers and manuscripts under review
+- [Projects](https://kangminku-kr.github.io/research.html): research projects and grants
+- [Teaching](https://kangminku-kr.github.io/teaching.html)
+- [Media](https://kangminku-kr.github.io/media.html): interviews and press coverage
+- [Blog](https://kangminku-kr.github.io/blog.html): essays and talks, mostly in Korean
+- [Contact](https://kangminku-kr.github.io/contact.html)
+
+## Other profiles
+
+- [ORCID 0000-0002-7226-8159](https://orcid.org/0000-0002-7226-8159)
+- [Google Scholar](https://scholar.google.com/citations?user=BUn--4YAAAAJ)
+- [LinkedIn](https://www.linkedin.com/in/kangminku/)

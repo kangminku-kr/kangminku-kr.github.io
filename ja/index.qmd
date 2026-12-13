@@ -9,6 +9,46 @@ lang: ja
 
 <style>#title-block-header{display:none}</style>
 
+```{=html}
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Person",
+ "name": "Minku Kang",
+ "alternateName": "강민구",
+ "honorificSuffix": "MD, MPP, PhD",
+ "jobTitle": "Preventive Medicine Physician",
+ "description": "Preventive medicine physician and social epidemiologist studying how conditions of work and employment shape mental health.",
+ "url": "https://kangminku-kr.github.io/",
+ "image": "https://kangminku-kr.github.io/images/profile_home.jpg",
+ "email": "mailto:kangminku.kr@gmail.com",
+ "alumniOf": [
+  {
+   "@type": "CollegeOrUniversity",
+   "name": "Korea University"
+  },
+  {
+   "@type": "CollegeOrUniversity",
+   "name": "KDI School of Public Policy and Management"
+  }
+ ],
+ "knowsAbout": [
+  "Worker mental health",
+  "Social epidemiology",
+  "Clinical preventive medicine",
+  "Health policy",
+  "Occupational health",
+  "Health workforce"
+ ],
+ "sameAs": [
+  "https://orcid.org/0000-0002-7226-8159",
+  "https://scholar.google.com/citations?user=BUn--4YAAAAJ",
+  "https://www.linkedin.com/in/kangminku/"
+ ]
+}
+</script>
+```
+
 <div class="mk-wrap">
 
 <section class="mk-hero">
