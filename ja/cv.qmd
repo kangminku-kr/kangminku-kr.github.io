@@ -28,19 +28,19 @@ toc-depth: 3
 ### Mar 2024–Apr 2027
 
 <details class="mk-entry mk-bullet">
-<summary>予防医学将校、Armed Forces Medical Research Institute, MND（May 2024–Apr 2025）</summary>
+<summary>予防医学将校、Armed Forces Medical Research Institute（AFMRI）, MND（May 2024–Apr 2025）</summary>
 
 **主な業務**
 
 - 軍における感染症サーベイランスおよびバイオセーフティ点検
-- Monthly Infectious Disease Report（月間感染症報告）の刊行、Armed Forces Medical Research Institute, MND
-- Institutional Biosafety Committee 委員およびバイオセーフティ点検官、Armed Forces Medical Research Institute, MND
+- Monthly Infectious Disease Report（月間感染症報告）の刊行、Armed Forces Medical Research Institute（AFMRI）, MND
+- Institutional Biosafety Committee 委員およびバイオセーフティ点検官、Armed Forces Medical Research Institute（AFMRI）, MND
 - Biosafety Inspection Committee 委員、Arms Control and Verification Team, MND
 
 **予防医学・公衆衛生研究**
 
-- 海外派遣された韓国軍におけるマラリア・スクリーニング支援と気候に基づく予測モデリング、Armed Forces Medical Research Institute, MND（2025）
-- 南スーダンに派遣された韓国軍における発熱性感染症への曝露、Armed Forces Medical Command, MND（2025）
+- 海外派遣された韓国軍におけるマラリア・スクリーニング支援と気候に基づく予測モデリング、Armed Forces Medical Research Institute（AFMRI）, MND（2025）
+- 南スーダンに派遣された韓国軍における発熱性感染症への曝露、Armed Forces Medical Command（AFMC）, MND（2025）
 
 </details>
 
@@ -53,33 +53,33 @@ toc-depth: 3
 
 **予防医学・公衆衛生研究**
 
-- 軍の予防接種政策決定のための包括的レビュー、Armed Forces Medical Command, MND（2024）
-- 軍における感染症の対応・管理能力の強化、Korea Disease Control and Prevention Agency（2025）
+- 軍の予防接種政策決定のための包括的レビュー、Armed Forces Medical Command（AFMC）, MND（2024）
+- 軍における感染症の対応・管理能力の強化、Korea Disease Control and Prevention Agency（KDCA）（2025）
 
 </details>
 
 <details class="mk-entry mk-bullet">
-<summary>医療管理課 将校、Armed Forces Medical Command, MND（May 2025–Apr 2027）</summary>
+<summary>医療管理課 将校、Armed Forces Medical Command（AFMC）, MND（May 2025–Apr 2027）</summary>
 
 **主な業務**
 
-- Military Health Statistics Annual Report（軍保健統計年報）の刊行、Armed Forces Medical Command, MND
+- Military Health Statistics Annual Report（軍保健統計年報）の刊行、Armed Forces Medical Command（AFMC）, MND
 - 軍病院の利用状況および質指標の四半期分析と政策提言の策定
 
 **予防医学・公衆衛生研究**
 
-- 軍人のメンタルヘルスの決定要因：労働時間・交代勤務・社会的支援を中心に、Armed Forces Medical Command, MND（2026–2027）
-- 2024年の医療危機以降の軍病院における医療利用の変化、Armed Forces Medical Command, MND（2026）
-- 軍病院および民間病院における軍人の医療利用の分析、Armed Forces Medical Command, MND（2025–2026）
+- 軍人のメンタルヘルスの決定要因：労働時間・交代勤務・社会的支援を中心に、Armed Forces Medical Command（AFMC）, MND（2026–2027）
+- 2024年の医療危機以降の軍病院における医療利用の変化、Armed Forces Medical Command（AFMC）, MND（2026）
+- 軍病院および民間病院における軍人の医療利用の分析、Armed Forces Medical Command（AFMC）, MND（2025–2026）
 
 </details>
 
 ::: {.mk-entry .mk-static .mk-bullet}
-産業医、Armed Forces Capital Hospital（Nov 2026–Apr 2027）
+産業医、Armed Forces Capital Hospital（AFCH）（Nov 2026–Apr 2027）
 :::
 
 ::: {.mk-entry .mk-static .mk-bullet}
-産業医、Gyeonggido Office of Education（Nov 2026–）
+産業医、Gyeonggi-do Office of Education（Nov 2026–）
 :::
 
 ### Mar 2020–Feb 2024
@@ -100,13 +100,13 @@ toc-depth: 3
 
 **1. 予防医学・公衆衛生実務**
 
-職域健康プログラムと疫学サーベイランスを中心に、国の健康増進・疾病予防事業に貢献した。Livestock Health Control Association の健康診断（2022）を支援し、専攻医の36時間連続勤務制度の改革を提言した（2023）。National Center for Mental Health への派遣（2023）を通じて、国の精神保健政策およびサービス事業に関する実務経験を積んだ。
+職域健康プログラムと疫学サーベイランスを中心に、国の健康増進・疾病予防事業に貢献した。Livestock Health Control Association の健康診断（2022）を支援し、専攻医の36時間連続勤務制度の改革を提言した（2023）。National Center for Mental Health（NCMH） への派遣（2023）を通じて、国の精神保健政策およびサービス事業に関する実務経験を積んだ。
 
 派遣：Center for Mental Health Services, National Center for Mental Health (NCMH)、Jan 2023–Feb 2023。
 
 **2. 予防医学・公衆衛生研究**
 
-健康の社会的決定要因、公衆精神保健、職域ウェルビーイングを研究している。専攻医の勤務時間、COVID-19と健康の公平性、疾病の時空間分析に関する研究を主導し、または共同研究者として参画した。Korean Society for Preventive Medicine、KAHPM、KAMS の学術大会で研究成果を発表した。
+健康の社会的決定要因、公衆精神保健、職域ウェルビーイングを研究している。専攻医の勤務時間、COVID-19と健康の公平性、疾病の時空間分析に関する研究を主導し、または共同研究者として参画した。Korean Society for Preventive Medicine（KSPM）、KAHPM、KAMS の学術大会で研究成果を発表した。
 
 **3. 一般臨床実務**
 
@@ -135,12 +135,12 @@ Korea University College of Medicine のティーチングアシスタントと�
 
 ## 受賞歴
 
-- 若手研究者賞、Korean Society for Preventive Medicine（Oct 2026）
+- 若手研究者賞、Korean Society for Preventive Medicine（KSPM）（Oct 2026）
 - 学術賞、Korean Military Medical Association、57th Conference on Military Medicine（Sep 2026）
 - 大韓民国 国軍医務司令官表彰（Jun 2026）
-- Kang Sang-ho Award（優秀ポスター賞）、Korean Society for Equity in Health（May 2026）
-- 優秀口演賞、Korean Society for Preventive Medicine（Oct 2025）
-- Kim Il-ho Award、Korean Intern Resident Association（Dec 2023）
+- Kang Sang-ho Award（優秀ポスター賞）、Korean Society for Equity in Health（KSEH）（May 2026）
+- 優秀口演賞、Korean Society for Preventive Medicine（KSPM）（Oct 2025）
+- Kim Il-ho Award、Korean Intern Resident Association（KIRA）（Dec 2023）
 - 大韓民国 保健福祉部長官表彰（Apr 2023）
 - 優秀論文賞、COVID-19 Student Paper Contest、Institute of Health and Environment, Seoul National University（Dec 2022）
 
@@ -166,7 +166,7 @@ Korea University College of Medicine のティーチングアシスタントと�
 ## 学会
 
 <details class="mk-entry">
-<summary><span class="mk-e-name">Korean Society for Preventive Medicine</span> <span class="mk-e-role">理事</span></summary>
+<summary><span class="mk-e-name">Korean Society for Preventive Medicine（KSPM）</span> <span class="mk-e-role">理事</span></summary>
 
 **主な役職**
 
@@ -179,7 +179,7 @@ Korea University College of Medicine のティーチングアシスタントと�
 </details>
 
 <details class="mk-entry">
-<summary><span class="mk-e-name">Korean Society of Occupational and Environmental Medicine</span></summary>
+<summary><span class="mk-e-name">Korean Society of Occupational and Environmental Medicine（KSOEM）</span></summary>
 
 **主な活動**
 
@@ -189,11 +189,11 @@ Korea University College of Medicine のティーチングアシスタントと�
 </details>
 
 ::: {.mk-entry .mk-static}
-[Korean Society of Occupational Stress]{.mk-e-name} [理事]{.mk-e-role}
+[Korean Society of Occupational Stress（KSOS）]{.mk-e-name} [理事]{.mk-e-role}
 :::
 
 <details class="mk-entry">
-<summary><span class="mk-e-name">Korean Society for Equity in Health</span></summary>
+<summary><span class="mk-e-name">Korean Society for Equity in Health（KSEH）</span></summary>
 
 **研究会活動**
 
@@ -230,21 +230,21 @@ Korea University College of Medicine のティーチングアシスタントと�
 ## 専門職団体
 
 <details class="mk-entry">
-<summary><span class="mk-e-name">Korean Association of Preventive Medicine Physicians</span> <span class="mk-e-role">副会長・創立会員</span> <span class="mk-e-when">(Oct 2025–現在)</span></summary>
+<summary><span class="mk-e-name">Korean Association of Preventive Medicine Physicians（KAPMP）</span> <span class="mk-e-role">副会長・創立会員</span> <span class="mk-e-when">(Oct 2025–現在)</span></summary>
 
 **主な業務**
 
 - 学会の対外関係、組織運営、保健医療政策業務を統括する。
-- Korean Society for Preventive Medicine 第77回秋季学術大会（Oct 2025）で「Korean Association of Preventive Medicine Physicians 設立のための準備調査：予防医学専門医は今どこに立っているのか」を発表した。
+- Korean Society for Preventive Medicine（KSPM） 第77回秋季学術大会（Oct 2025）で「Korean Association of Preventive Medicine Physicians 設立のための準備調査：予防医学専門医は今どこに立っているのか」を発表した。
 
 </details>
 
 ::: {.mk-entry .mk-static}
-[Korean Intern Resident Union]{.mk-e-name} [政策諮問委員]{.mk-e-role} [(Sep 2025–現在)]{.mk-e-when}
+[Korean Intern Resident Union（KIRU）]{.mk-e-name} [政策諮問委員]{.mk-e-role} [(Sep 2025–現在)]{.mk-e-when}
 :::
 
 <details class="mk-entry">
-<summary><span class="mk-e-name">Korean Intern Resident Association</span> <span class="mk-e-role">会長</span> <span class="mk-e-when">(Sep 2022–Aug 2023)</span></summary>
+<summary><span class="mk-e-name">Korean Intern Resident Association（KIRA）</span> <span class="mk-e-role">会長</span> <span class="mk-e-when">(Sep 2022–Aug 2023)</span></summary>
 
 **主な業務と役職**
 
@@ -257,7 +257,7 @@ Korea University College of Medicine のティーチングアシスタントと�
 </details>
 
 <details class="mk-entry">
-<summary><span class="mk-e-name">Korean Medical Association</span> <span class="mk-e-role">政策理事</span> <span class="mk-e-when">(Sep 2022–Aug 2023)</span></summary>
+<summary><span class="mk-e-name">Korean Medical Association（KMA）</span> <span class="mk-e-role">政策理事</span> <span class="mk-e-when">(Sep 2022–Aug 2023)</span></summary>
 
 **主な役職と研修**
 
@@ -268,7 +268,7 @@ Korea University College of Medicine のティーチングアシスタントと�
 - 副委員長、Special Committee on Eradicating Unlicensed Medical Practice（Sep 2022–Aug 2023）
 - 委員、Member Rights Committee（Sep 2022–Aug 2023）
 - 委員、Healthcare and Medical Policy Division, KMA Policy Committee（Sep 2021–Aug 2023）
-- Advanced Course on Health Policy 修了、Korean Medical Association（May 2023–Oct 2023）
+- Advanced Course on Health Policy 修了、Korean Medical Association（KMA）（May 2023–Oct 2023）
 - Health Policy Academy for Junior Doctors 修了（Jan 2024–Feb 2024）
 
 </details>
@@ -287,33 +287,33 @@ Korea University College of Medicine のティーチングアシスタントと�
 
 ### 1. 学会・セミナー発表
 
-- **Nov 2026**. ポスター発表、「韓国の若手医師における極端な勤務形態とメンタルヘルス：週労働時間、24時間を超える連続勤務、当直中の睡眠に関する全国横断研究」、76th Fall Academic Conference, Korean Society of Occupational and Environmental Medicine
-- **Nov 2026**. ポスター発表、「韓国軍人における労働時間、交代勤務と抑うつ：Military Health Survey（2023–2025）の反復横断分析」、76th Fall Academic Conference, Korean Society of Occupational and Environmental Medicine
-- **Oct 2026**. 口演発表、「韓国軍人における労働時間、交代勤務と抑うつ：Military Health Survey（2023–2025）の反復横断分析」、78th Fall Academic Conference, Korean Society for Preventive Medicine
-- **Oct 2026**. 口演発表、「専攻医および専門医を対象とした研修カリキュラム認識調査の初期分析結果」、78th Fall Academic Conference, Korean Society for Preventive Medicine
-- **Oct 2026**. 口演発表、「誰の長時間労働か？韓国の労働者コホートにおける労働時間と抑うつの関連に対する不安定雇用の効果修飾」、78th Fall Academic Conference, Korean Society for Preventive Medicine
-- **Oct 2026**. 口演発表、「韓国の若手医師における極端な勤務形態とメンタルヘルス：週労働時間、24時間を超える連続勤務、当直中の睡眠に関する全国横断研究」、78th Fall Academic Conference, Korean Society for Preventive Medicine
+- **Nov 2026**. ポスター発表、「韓国の若手医師における極端な勤務形態とメンタルヘルス：週労働時間、24時間を超える連続勤務、当直中の睡眠に関する全国横断研究」、76th Fall Academic Conference, Korean Society of Occupational and Environmental Medicine（KSOEM）
+- **Nov 2026**. ポスター発表、「韓国軍人における労働時間、交代勤務と抑うつ：Military Health Survey（2023–2025）の反復横断分析」、76th Fall Academic Conference, Korean Society of Occupational and Environmental Medicine（KSOEM）
+- **Oct 2026**. 口演発表、「韓国軍人における労働時間、交代勤務と抑うつ：Military Health Survey（2023–2025）の反復横断分析」、78th Fall Academic Conference, Korean Society for Preventive Medicine（KSPM）
+- **Oct 2026**. 口演発表、「専攻医および専門医を対象とした研修カリキュラム認識調査の初期分析結果」、78th Fall Academic Conference, Korean Society for Preventive Medicine（KSPM）
+- **Oct 2026**. 口演発表、「誰の長時間労働か？韓国の労働者コホートにおける労働時間と抑うつの関連に対する不安定雇用の効果修飾」、78th Fall Academic Conference, Korean Society for Preventive Medicine（KSPM）
+- **Oct 2026**. 口演発表、「韓国の若手医師における極端な勤務形態とメンタルヘルス：週労働時間、24時間を超える連続勤務、当直中の睡眠に関する全国横断研究」、78th Fall Academic Conference, Korean Society for Preventive Medicine（KSPM）
 - **Sep 2026**. 口演発表、「軍感染症の対応・管理能力強化に関する研究の紹介」、57th Conference on Military Medicine
 - **Sep 2026**. 口演発表、「軍人のメンタルヘルスの決定要因」、57th Conference on Military Medicine
-- **May 2026**. ポスター発表、「韓国軍人における労働時間とうつの関連：Military Health Survey（2023–2025）の反復横断分析」、2026 Spring Conference of the Korean Society for Equity in Health
+- **May 2026**. ポスター発表、「韓国軍人における労働時間とうつの関連：Military Health Survey（2023–2025）の反復横断分析」、2026 Spring Conference of the Korean Society for Equity in Health（KSEH）
 - **Apr 2026**. 口演発表、「韓国の専攻医における極端な労働・抑うつ症状・自殺念慮：労働時間・連続勤務・当直中の睡眠剥奪を中心に」、2026 Spring Conference of the Academy of Critical Health Policy
-- **Oct 2025**. 口演発表、「Korean Association of Preventive Medicine Physicians 設立のための準備調査：予防医学専門医は今どこに立っているのか」、77th Fall Academic Conference, Korean Society for Preventive Medicine
-- **Oct 2025**. 口演発表、「Complex Associations between Alcohol Use and Suicidal Ideation in South Korea: Cross-sectional and Longitudinal Analyses of a National Panel, 2011–2022」、77th Fall Academic Conference, Korean Society for Preventive Medicine
+- **Oct 2025**. 口演発表、「Korean Association of Preventive Medicine Physicians 設立のための準備調査：予防医学専門医は今どこに立っているのか」、77th Fall Academic Conference, Korean Society for Preventive Medicine（KSPM）
+- **Oct 2025**. 口演発表、「Complex Associations between Alcohol Use and Suicidal Ideation in South Korea: Cross-sectional and Longitudinal Analyses of a National Panel, 2011–2022」、77th Fall Academic Conference, Korean Society for Preventive Medicine（KSPM）
 - **Nov 2023**. ポスター発表、「The Unequal Impact of the COVID-19 Pandemic: Case Fatality in Residents of Long-term Care Facilities and Community Dwellers, Korea」、APHA 2023 Annual Meeting and Expo
 - **Oct 2023**. 口演発表、「COVID-19パンデミック下のメンタルヘルスにおけるジェンダー不平等：都市部と非都市部の差異」、3rd Joint Academic Conference of Five Academic Societies on Identifying and Reducing Regional Health Inequalities
 - **Jul 2023**. 口演発表、「COVID-19と健康格差」、Preventive Medicine Grand Rounds, Department of Preventive Medicine, Korea University College of Medicine
-- **Oct 2022**. ポスター発表、「Health Inequalities in Cardiovascular Diseases Morbidity and Mortality: 10-year National Representative Cohort Follow-up Study」、74th Fall Academic Conference, Korean Society for Preventive Medicine
+- **Oct 2022**. ポスター発表、「Health Inequalities in Cardiovascular Diseases Morbidity and Mortality: 10-year National Representative Cohort Follow-up Study」、74th Fall Academic Conference, Korean Society for Preventive Medicine（KSPM）
 - **Dec 2021**. 口演発表、「福祉国家、社会政策、そして健康」、Preventive Medicine Grand Rounds, Department of Preventive Medicine, Korea University College of Medicine
-- **Oct 2021**. 口演発表、「COVID-19 and Mental Health: Inequalities by Age, Gender, and Region Using Nationwide Data from 2015–2020」、73rd Fall Academic Conference, Korean Society for Preventive Medicine
+- **Oct 2021**. 口演発表、「COVID-19 and Mental Health: Inequalities by Age, Gender, and Region Using Nationwide Data from 2015–2020」、73rd Fall Academic Conference, Korean Society for Preventive Medicine（KSPM）
 
 ### 2. 招待講演
 
 - **Aug 2026**. 招待講演、「労働者の職種別労働時間・交代勤務とメンタルヘルスの疫学研究（論文3編の統合）」、Seminar on Expanding the National Bio Big Data: Environmental Exposure and Occupational Health Research (Department of Preventive Medicine, Yonsei University College of Medicine)
 - **Apr 2026**. 講師、「現行インターン制度の問題点と改革方向」、Korean Healthcare Policy School
-- **Nov 2025**. 講師、「専攻医の復帰後：専攻医の労働環境改善政策はどこへ向かうべきか」、42nd Online Comprehensive Academic Conference, Korean Medical Association
+- **Nov 2025**. 講師、「専攻医の復帰後：専攻医の労働環境改善政策はどこへ向かうべきか」、42nd Online Comprehensive Academic Conference, Korean Medical Association（KMA）
 - **Feb 2025**. 講師、「天然痘（痘瘡）予防接種の概要」、Korea Armed Forces Nursing Academy
-- **Oct 2024**. 講師、「天然痘（痘瘡）予防接種の概要」、Armed Forces Medical Research Institute
-- **Feb 2023**. 講師、「初期キャリア医師の進路選択」、Korean Medical Association
+- **Oct 2024**. 講師、「天然痘（痘瘡）予防接種の概要」、Armed Forces Medical Research Institute（AFMRI）
+- **Feb 2023**. 講師、「初期キャリア医師の進路選択」、Korean Medical Association（KMA）
 
 ### 3. 政策フォーラム・政府発表
 
@@ -321,14 +321,14 @@ Korea University College of Medicine のティーチングアシスタントと�
 - **Sep 2023**. 発表、「専攻医研修制度の改革方向」、Taskforce on Residency Training System Reform, Ministry of Health and Welfare
 - **Jul 2023**. 発表、「Physician Assistant（PA）制度に関する主要政策課題」、Consultative Body for Improving the Physician Assistant System, Ministry of Health and Welfare
 - **Apr 2023**. 発表、「専攻医の労働時間短縮と連続勤務の24時間制限」、Shin Hyun-young 議員 主催の国会討論会
-- **Jan 2023**. 発表、「医療一元化」、KMA Policy Workshop, Korean Medical Association
+- **Jan 2023**. 発表、「医療一元化」、KMA Policy Workshop, Korean Medical Association（KMA）
 - **Oct 2022**. 発表、「専攻医の労働時間短縮と連続勤務の24時間制限」、World Medical Association – Junior Doctors Network (WMA-JDN)
 
 ### 4. 討論者
 
 - **Nov 2026**. 「すべての人の健康：時間と空間をつなぐ」、15th Future Health Strategy Forum、Ministry of Health and Welfare・Korea Health Promotion Institute（予定）
-- **Oct 2026**. 「デジタル時代の知識の生産と共有」、78th Fall Academic Conference, Korean Society for Preventive Medicine
-- **Oct 2026**. 「肥満治療薬の疾病予防と健康増進への活用方策：GLP-1の保険給付化の根拠と政策方向」、78th Fall Academic Conference, Korean Society for Preventive Medicine
+- **Oct 2026**. 「デジタル時代の知識の生産と共有」、78th Fall Academic Conference, Korean Society for Preventive Medicine（KSPM）
+- **Oct 2026**. 「肥満治療薬の疾病予防と健康増進への活用方策：GLP-1の保険給付化の根拠と政策方向」、78th Fall Academic Conference, Korean Society for Preventive Medicine（KSPM）
 - **Jun 2026**. 「診療支援専従人材（Physician Assistant）の制度化と医療体制の再編：専攻医研修環境の改善と患者安全の確保を中心に」、Academic Conference, Korean Society for Quality in Health Care
 - **Feb 2026**. 「専攻医の健康権確保および研修環境改善のための国会討論会」、Lee Soo-jin 議員 主催の国会討論会
 - **Dec 2025**. 「Healthcare Workforce Shortage」、ETHOS (Ethics in a World of Emerging Technologies) 7.0

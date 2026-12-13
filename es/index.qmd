@@ -77,41 +77,41 @@ lang: es
 <ul>
 <li>Interno y residente (medicina preventiva), Korea University Medical Center</li>
 <li>Epidemiólogo, Ministerio de Defensa Nacional (MND)</li>
-<li>Oficial militar, Departamento de Gestión Sanitaria, Armed Forces Medical Command</li>
-<li>Médico del trabajo, Armed Forces Capital Hospital</li>
-<li>Médico del trabajo, Gyeonggido Office of Education</li>
+<li>Oficial militar, Departamento de Gestión Sanitaria, Armed Forces Medical Command (AFMC)</li>
+<li>Médico del trabajo, Armed Forces Capital Hospital (AFCH)</li>
+<li>Médico del trabajo, Gyeonggi-do Office of Education</li>
 </ul>
 <h3>Actividades institucionales</h3>
 <ul>
 <li>Asesor de políticas, Korean Intern Resident Union (KIRU)</li>
-<li>Comisionado para las Generaciones Futuras, Korean Society for Preventive Medicine</li>
-<li>Vicepresidente, Korean Association of Preventive Medicine Physicians</li>
-<li>Miembro de la junta directiva, Korean Society of Occupational Stress</li>
+<li>Comisionado para las Generaciones Futuras, Korean Society for Preventive Medicine (KSPM)</li>
+<li>Vicepresidente, Korean Association of Preventive Medicine Physicians (KAPMP)</li>
+<li>Miembro de la junta directiva, Korean Society of Occupational Stress (KSOS)</li>
 <li>Exmiembro, Medical Residency Training Environment Evaluation Committee, Ministry of Health and Welfare</li>
 <li>Exmiembro experto, Subcommittee on Physician Workforce, Healthcare Policy Deliberation Committee, Ministry of Health and Welfare</li>
 <li>Exmiembro, Consultative Body for Improving the Physician Assistant System, Ministry of Health and Welfare</li>
-<li>Expresidente y asesor de políticas, Korean Intern Resident Association</li>
-<li>Exdirector de Políticas, Korean Medical Association</li>
+<li>Expresidente y asesor de políticas, Korean Intern Resident Association (KIRA)</li>
+<li>Exdirector de Políticas, Korean Medical Association (KMA)</li>
 <li>Exmiembro de la delegación coreana, World Medical Association – Junior Doctors Network (WMA-JDN)</li>
 <li>Exvicepresidente, Korea University Undergraduate Student Union; miembro, Tuition Review Committee, Korea University</li>
 </ul>
 <h3>Reconocimientos</h3>
 <ul>
 <li>Reconocimiento otorgado por el Minister of Health and Welfare, Republic of Korea</li>
-<li>Premio al joven investigador, Korean Society for Preventive Medicine</li>
-<li>Premio a la mejor presentación oral, Korean Society for Preventive Medicine</li>
-<li>Premio Kang Sang-ho (premio al mejor póster), Korean Society for Equity in Health</li>
-<li>Reconocimiento otorgado por el comandante del Armed Forces Medical Command, Republic of Korea</li>
+<li>Premio al joven investigador, Korean Society for Preventive Medicine (KSPM)</li>
+<li>Premio a la mejor presentación oral, Korean Society for Preventive Medicine (KSPM)</li>
+<li>Premio Kang Sang-ho (premio al mejor póster), Korean Society for Equity in Health (KSEH)</li>
+<li>Reconocimiento otorgado por el comandante del Armed Forces Medical Command (AFMC), Republic of Korea</li>
 <li>Premio académico, Korean Military Medical Association</li>
-<li>Premio Kim Il-ho, Korean Intern Resident Association</li>
+<li>Premio Kim Il-ho, Korean Intern Resident Association (KIRA)</li>
 <li>Premio al mejor artículo, COVID-19 Student Paper Contest, Institute of Health and Environment, Seoul National University</li>
 </ul>
 </div>
 <details class="mk-bio">
 <summary>Biografía completa</summary>
 <p>Me gradué en Korea University con los títulos de Medicina (MD) y de Sociología (BA), con una mención secundaria en Economía; obtuve un máster en Políticas Públicas (MPP) en la KDI School y el doctorado (Ph.D.) en Salud Pública en Korea University. Durante mis años de grado, fui vicepresidente del Korea University Undergraduate Student Union, donde participé activamente en la gobernanza universitaria y comunitaria, centrándome en cuestiones de vivienda juvenil y de política educativa. Tras graduarme, completé el internado médico y la residencia en Medicina Preventiva en el Korea University Medical Center.</p>
-<p>Durante la residencia, me impliqué profundamente en la política sanitaria y en la defensa del personal sanitario. Fui presidente de la Korean Intern Resident Association (KIRA), donde lideré los esfuerzos para mejorar las condiciones laborales y la salud mental de los médicos jóvenes. Ejercí como investigador principal del «Estudio sobre la reforma del sistema de guardias consecutivas de 36 horas para internos y residentes médicos» (Research Institute for Healthcare Policy, Korean Medical Association), y mi labor contribuyó a reformas cruciales en la regulación de la jornada laboral de los residentes. Por mi labor como presidente de KIRA y director de Políticas de la Korean Medical Association, recibí en abril de 2023 un reconocimiento del ministro de Salud y Bienestar. También representé a los médicos jóvenes coreanos en el ámbito internacional como miembro de la delegación coreana ante la World Medical Association – Junior Doctors Network (WMA-JDN). En esos años también contribuí a la gestión de crisis de salud pública en el COVID-19 Community Treatment Center del Seoul Metropolitan Government y trabajé como investigador visitante en el National Center for Mental Health.</p>
-<p>Tras obtener la certificación de especialista en Medicina Preventiva, comencé el servicio militar. Actualmente ejerzo como médico del trabajo en el Armed Forces Capital Hospital, oficial militar del Departamento de Gestión Sanitaria del Armed Forces Medical Command (AFMC) y epidemiólogo del Ministerio de Defensa Nacional (MND). En este puesto, publico el Informe Anual de Estadísticas de Salud Militar y analizo trimestralmente la utilización de los hospitales militares y los indicadores de calidad para identificar prioridades de política. En ese cargo, también participé como coinvestigador en el proyecto de la Korea Disease Control and Prevention Agency (KDCA) «Mejora de las capacidades de respuesta y gestión de las enfermedades infecciosas en las fuerzas armadas coreanas». Mis proyectos de investigación examinan los determinantes de la salud mental y el uso de servicios sanitarios del personal militar.</p>
+<p>Durante la residencia, me impliqué profundamente en la política sanitaria y en la defensa del personal sanitario. Fui presidente de la Korean Intern Resident Association (KIRA), donde lideré los esfuerzos para mejorar las condiciones laborales y la salud mental de los médicos jóvenes. Ejercí como investigador principal del «Estudio sobre la reforma del sistema de guardias consecutivas de 36 horas para internos y residentes médicos» (Research Institute for Healthcare Policy (RIHP), Korean Medical Association (KMA)), y mi labor contribuyó a reformas cruciales en la regulación de la jornada laboral de los residentes. Por mi labor como presidente de KIRA y director de Políticas de la Korean Medical Association (KMA), recibí en abril de 2023 un reconocimiento del ministro de Salud y Bienestar. También representé a los médicos jóvenes coreanos en el ámbito internacional como miembro de la delegación coreana ante la World Medical Association – Junior Doctors Network (WMA-JDN). En esos años también contribuí a la gestión de crisis de salud pública en el COVID-19 Community Treatment Center del Seoul Metropolitan Government y trabajé como investigador visitante en el National Center for Mental Health (NCMH).</p>
+<p>Tras obtener la certificación de especialista en Medicina Preventiva, comencé el servicio militar. Actualmente ejerzo como médico del trabajo en el Armed Forces Capital Hospital (AFCH), oficial militar del Departamento de Gestión Sanitaria del Armed Forces Medical Command (AFMC) y epidemiólogo del Ministerio de Defensa Nacional (MND). En este puesto, publico el Informe Anual de Estadísticas de Salud Militar y analizo trimestralmente la utilización de los hospitales militares y los indicadores de calidad para identificar prioridades de política. En ese cargo, también participé como coinvestigador en el proyecto de la Korea Disease Control and Prevention Agency (KDCA) «Mejora de las capacidades de respuesta y gestión de las enfermedades infecciosas en las fuerzas armadas coreanas». Mis proyectos de investigación examinan los determinantes de la salud mental y el uso de servicios sanitarios del personal militar.</p>
 <p>Mi investigación se sitúa en la intersección entre la epidemiología social y la política social y se pregunta cómo las condiciones de trabajo y de empleo moldean la salud mental. Mi tesis doctoral aborda esta pregunta en tres estudios como primer autor. El primero, basado en una encuesta nacional a médicos residentes, examina las jornadas muy largas, los turnos de duración prolongada, el sueño durante las guardias y la salud mental. El segundo analiza si el empleo precario modifica la asociación entre las jornadas largas y la depresión en una cohorte de trabajadores coreanos. El tercero utiliza un panel coreano de 13 olas para examinar por qué el empleo precario se asocia con menos fuerza a los síntomas depresivos en las mujeres, atendiendo a la posición como perceptora de ingresos en el hogar y a la medición.</p>
 <p>Planteo la misma pregunta en el ámbito militar. Con datos de la Military Health Survey he enviado un estudio sobre jornada laboral, trabajo por turnos y síntomas depresivos en el personal militar y civil de las Fuerzas Armadas de la República de Corea, y preparo estudios complementarios sobre apoyo social y depresión y sobre la evolución y los determinantes de los síntomas depresivos y la conducta suicida entre 2020 y 2025. En el ámbito de los sistemas de salud y los recursos humanos en salud, he publicado como primer autor trabajos sobre las desigualdades de género en salud mental durante la pandemia de COVID-19 y sobre el acceso oportuno a la atención pediátrica secundaria como clave para reducir la mortalidad infantil y adolescente. Los trabajos enviados comparan la letalidad de la COVID-19 entre residentes de centros de cuidados de larga duración y personas que viven en la comunidad y, como coprimer autor, identifican carencias y prioridades de reforma en la formación de residentes de medicina preventiva. También dirigí, como investigador principal, un estudio sobre la reforma del sistema de guardias de 36 horas consecutivas para médicos internos y residentes.</p>
 <p>Más allá de la investigación, he procurado contribuir a la medicina comunitaria y a la reforma institucional. En la actualidad soy miembro de la junta directiva y comisionado para las Generaciones Futuras de la Korean Society for Preventive Medicine (KSPM), así como vicepresidente y miembro fundador de la Korean Association of Preventive Medicine Physicians (KAPMP). A través de estas funciones, y de mi anterior participación en múltiples comités asesores del Ministry of Health and Welfare, sigo esforzándome por aplicar enfoques prácticos y preventivos que resuelvan problemas estructurales y construyan una sociedad cohesionada en la que personas diversas puedan prosperar juntas.</p>
