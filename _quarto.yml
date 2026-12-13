@@ -12,6 +12,7 @@ project:
     - files/**
     - robots.txt
     - llms.txt
+    - naverd70649d0abd59eb87aa1d97624cdbe83.html
 
 website:
   title: "Minku Kang"
