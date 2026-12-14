@@ -728,3 +728,12 @@ a.mk-attach:hover{ border-color:$ink; }
 
 /* 단체 활동 글 끝의 출처 표시(※): 본문보다 작고 흐리게(2026-12-06) */
 .mk-src-note{ display:block; margin-top:2rem; font-size:.82rem; line-height:1.6; color:$muted; }
+
+/* 휴대폰(폭 768px 미만)에서는 글자를 한 단계씩 줄인다(2026-12-14 본부장 지시).
+   --mk-step을 1px 낮추고(본문, 메뉴, 제목 등 calc 크기) rem 기준을 16px에서 15px로 낮춘다(제목과 rem 크기).
+   13px 이하의 작은 라벨은 더 줄이면 읽기 어려워 그대로 둔다. */
+@media (max-width: 767.98px){
+  html{ font-size:93.75%; }
+  :root{ --mk-step:-1px; }
+  html:lang(ko){ --mk-step:0px; }
+}
