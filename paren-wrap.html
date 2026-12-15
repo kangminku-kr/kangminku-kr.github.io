@@ -33,7 +33,16 @@
       frag.append(s);
       last = m.index + len;
     }
-    if(last){ frag.append(t.slice(last)); node.replaceWith(frag); }
+    if(!last) return;
+    frag.append(t.slice(last));
+    // 부모가 flex나 grid면(글 제목 아래 「개요」) 조각이 저마다 한 칸이 되므로 span 하나로 감싼다.
+    if(/flex|grid/.test(getComputedStyle(node.parentElement).display)){
+      var box = document.createElement('span');
+      box.style.minWidth = '0';
+      box.append(frag);
+      frag = box;
+    }
+    node.replaceWith(frag);
   });
 })();
 </script>
