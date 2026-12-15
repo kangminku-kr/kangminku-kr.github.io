@@ -1,0 +1,39 @@
+<!-- 휴대폰에서 괄호가 줄 끝에 「(」와 한 낱말만 남기고 끊기지 않게 한다(2026-12-16 본부장 지시).
+     짧은 괄호는 통째로, 긴 괄호는 첫머리 몇 낱말만 한 덩어리(.mk-par)로 묶는다. 실제 동작은 custom.scss의 768px 미만 규칙에만 있다. -->
+<script>
+(function(){
+  var main = document.querySelector('main');
+  if(!main) return;
+  var ja = document.documentElement.lang === 'ja';
+  var SKIP = 'script,style,pre,code,textarea,button,select,svg,.math,mjx-container,.quarto-listing,.mk-fields,.mk-par';
+  // 괄호 묶음 + 바로 붙은 조사나 문장부호. 일본어는 띄어쓰기가 없어 문장부호만 붙인다.
+  var RE = ja ? /[(（][^()（）]+[)）][.,;:、。，]?/g : /[(（][^()（）]+[)）][^\s(（)）]{0,4}(?=\s|$|[)）])|[(（][^()（）]+[)）]/g;
+  // 글자 폭 어림: 한글, 한자, 가나는 2, 나머지는 1
+  function units(s){ var u = 0; for(var i = 0; i < s.length; i++) u += s.charCodeAt(i) > 0x2E7F ? 2 : 1; return u; }
+  // 긴 괄호의 첫머리: 폭 14를 채우는 낱말까지
+  function head(s){
+    var re = /\s+/g, m;
+    while((m = re.exec(s))){ if(units(s.slice(0, m.index)) >= 14) return m.index; }
+    return 0;
+  }
+  var walker = document.createTreeWalker(main, NodeFilter.SHOW_TEXT), nodes = [], n;
+  while((n = walker.nextNode())){
+    if(/[(（]/.test(n.data) && !n.parentElement.closest(SKIP)) nodes.push(n);
+  }
+  nodes.forEach(function(node){
+    var t = node.data, last = 0, frag = document.createDocumentFragment(), m;
+    RE.lastIndex = 0;
+    while((m = RE.exec(t))){
+      var len = units(m[0]) <= 34 ? m[0].length : head(m[0]);
+      if(!len || units(m[0].slice(0, len)) > 34) continue;
+      frag.append(t.slice(last, m.index));
+      var s = document.createElement('span');
+      s.className = 'mk-par';
+      s.textContent = t.substr(m.index, len);
+      frag.append(s);
+      last = m.index + len;
+    }
+    if(last){ frag.append(t.slice(last)); node.replaceWith(frag); }
+  });
+})();
+</script>

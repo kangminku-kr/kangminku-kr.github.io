@@ -736,4 +736,8 @@ a.mk-attach:hover{ border-color:$ink; }
   :root{ --bs-root-font-size:15px; --mk-step:-2px; }
   html:lang(ko){ --mk-step:-1px; }
   .mk-title{ font-size:15px; }
+  /* 괄호 덩어리(paren-wrap.html)는 중간에서 끊지 않고 다음 줄로 넘긴다. 화면보다 길면 안에서 줄을 바꾼다. */
+  .mk-par{ display:inline-block; max-width:100%; text-indent:0; text-decoration:inherit; }
+  /* 문단 끝에 한 낱말만 남는 줄을 줄인다(지원하는 브라우저만). */
+  main p, main li{ text-wrap:pretty; }
 }

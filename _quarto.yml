@@ -78,6 +78,7 @@ format:
       - lang-toggle.html
       - profile-side.html
       - owner-bar.html
+      - paren-wrap.html
       - analytics.html
     include-in-header:
       - lang-redirect.html
