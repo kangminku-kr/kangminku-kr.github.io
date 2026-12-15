@@ -528,10 +528,10 @@ html:lang(ko){ --mk-step:1px; }
 body{ font-size:calc(16px + var(--mk-step)); line-height:1.68; }
 .navbar .nav-link{ font-size:calc(14px + var(--mk-step))!important; letter-spacing:0; }
 .navbar .dropdown-menu{ font-size:calc(14px + var(--mk-step)); }
-.nav-footer{ font-size:calc(13px + var(--mk-step)); }
+.nav-footer{ font-size:max(11.5px, calc(13px + var(--mk-step))); }
 
 .mk-side-name{ font-size:calc(16px + var(--mk-step)); }
-.mk-side-title{ font-size:calc(13.5px + var(--mk-step)); }
+.mk-side-title{ font-size:max(11.5px, calc(13.5px + var(--mk-step))); }
 .mk-side-links a{ font-size:calc(14px + var(--mk-step)); }
 
 /* 대문 첫 화면: 이름이 제목답게, 학위는 한 단계 작게 */
@@ -546,16 +546,16 @@ body{ font-size:calc(16px + var(--mk-step)); line-height:1.68; }
 main.content .mk-profile h3{ font-family:$font-family-sans-serif; font-size:calc(15.5px + var(--mk-step)); font-weight:600;
   line-height:1.45; color:$ink; letter-spacing:0; text-transform:none; }
 main.content .mk-profile li{ font-size:calc(15px + var(--mk-step)); line-height:1.65; }
-.mk-bio > summary{ font-size:calc(13.5px + var(--mk-step)); letter-spacing:.02em; text-transform:none; }
+.mk-bio > summary{ font-size:max(11.5px, calc(13.5px + var(--mk-step))); letter-spacing:.02em; text-transform:none; }
 .mk-bio p{ font-size:calc(15px + var(--mk-step)); }
 
 /* 구역 라벨: 영문 대문자용 넓은 자간을 걷고 읽히는 크기로 */
-.mk-lbl{ font-size:calc(13.5px + var(--mk-step)); letter-spacing:.03em; text-transform:none; }
+.mk-lbl{ font-size:max(11.5px, calc(13.5px + var(--mk-step))); letter-spacing:.03em; text-transform:none; }
 .mk-sec, .mk-contact{ padding-top:clamp(44px,5vw,68px); }
 
 /* 주요 활동과 관심분야 */
 .mk-list .t, main.content .mk-theme h3{ font-size:calc(17px + var(--mk-step)); line-height:1.45; }
-.mk-list .y, .mk-list .m{ font-size:calc(13.5px + var(--mk-step)); }
+.mk-list .y, .mk-list .m{ font-size:max(11.5px, calc(13.5px + var(--mk-step))); }
 .mk-theme p{ font-size:calc(15px + var(--mk-step)); line-height:1.68; }
 @media(min-width:721px){
   .mk-list a{ grid-template-columns:72px minmax(0,1fr) minmax(96px,150px); gap:20px; }
@@ -567,15 +567,15 @@ main.content .mk-profile li{ font-size:calc(15px + var(--mk-step)); line-height:
 main.content h2{ font-size:calc(22px + var(--mk-step)); line-height:1.35; }
 
 .mk-contact .mk-mail{ font-size:calc(16px + var(--mk-step)); }
-.mk-more, .mk-links a{ font-size:calc(13.5px + var(--mk-step)); }
-.mk-langpick > summary, .mk-langbar .mk-langlist a{ font-size:calc(13px + var(--mk-step)); }
-details.mk-entry > summary::after{ font-size:calc(12.5px + var(--mk-step)); }
+.mk-more, .mk-links a{ font-size:max(11.5px, calc(13.5px + var(--mk-step))); }
+.mk-langpick > summary, .mk-langbar .mk-langlist a{ font-size:max(11.5px, calc(13px + var(--mk-step))); }
+details.mk-entry > summary::after{ font-size:max(11.5px, calc(12.5px + var(--mk-step))); }
 
 /* ── 교육: 담당 희망 강의 (대학원/학부 묶음) ────────────────────
    대문 목록(.mk-list)과 같은 괘선 행. 카드, 칩, 색면 없이 크기와 괘선만으로 위계. */
 .mk-courses-lead{ display:block; color:$muted; font-size:calc(15px + var(--mk-step)); margin:.2rem 0 .4rem; }
 main.content .mk-courses h3{
-  font-family:$font-family-sans-serif; font-size:calc(13.5px + var(--mk-step)); font-weight:600;
+  font-family:$font-family-sans-serif; font-size:max(11.5px, calc(13.5px + var(--mk-step))); font-weight:600;
   letter-spacing:.03em; color:$accent; text-transform:none;
   margin:1.9rem 0 0 !important; padding-bottom:12px; border-bottom:1px solid $rule;
 }
@@ -587,14 +587,14 @@ main.content .mk-courses li{ margin:0; }
 }
 .mk-courses .c-t{ flex:1 1 20rem; font-family:$font-display; font-weight:600;
   font-size:calc(17px + var(--mk-step)); line-height:1.45; letter-spacing:-.008em; color:$ink; }
-.mk-courses .c-m{ margin-left:auto; font-size:calc(13.5px + var(--mk-step)); color:$muted; white-space:nowrap; }
+.mk-courses .c-m{ margin-left:auto; font-size:max(11.5px, calc(13.5px + var(--mk-step))); color:$muted; white-space:nowrap; }
 .mk-courses .c-d{ flex:0 0 100%; max-width:68ch; font-size:calc(15px + var(--mk-step)); line-height:1.65; color:$muted; }
 .mk-courses .c-d em{ font-style:normal; font-weight:600; color:$ink; }
 @media(max-width:720px){ .mk-courses .c-m{ margin-left:0; flex-basis:100%; } }
 /* 세미나 항목 안의 강의계획서 더보기: 목록이 느슨해져 생기는 <p>는 행 배치에 녹인다 */
 main.content .mk-courses li > p{ display:contents; }
 .mk-courses details.c-more{ flex:0 0 100%; border-top:0; padding:.2rem 0 0; margin:0; }
-.mk-courses details.c-more > summary{ font-size:calc(13.5px + var(--mk-step)); font-weight:500; color:$accent; }
+.mk-courses details.c-more > summary{ font-size:max(11.5px, calc(13.5px + var(--mk-step))); font-weight:500; color:$accent; }
 .mk-courses details.c-more > summary:hover{ color:$accent-h; }
 main.content .mk-courses details.c-more ul{ margin:.5rem 0 .2rem; }
 main.content .mk-courses details.c-more li{ display:block; padding:9px 2px; border-bottom:1px solid $hair;
@@ -623,9 +623,9 @@ main.content a.mk-btn:hover, a.mk-btn:hover{ background:#162b47; color:#fff; bor
 
 // Full press coverage table (media page, data/press.json)
 .mk-press-f{ display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:.6rem 0 .8rem; }
-.mk-press-f button{ font:inherit; font-size:calc(13.5px + var(--mk-step)); padding:4px 11px; border:1px solid $hair; border-radius:4px; background:#fff; color:$ink; cursor:pointer; }
+.mk-press-f button{ font:inherit; font-size:max(11.5px, calc(13.5px + var(--mk-step))); padding:4px 11px; border:1px solid $hair; border-radius:4px; background:#fff; color:$ink; cursor:pointer; }
 .mk-press-f button[aria-pressed="true"]{ background:$accent; border-color:$accent; color:#fff; }
-.mk-press-n{ margin-left:auto; font-size:calc(13.5px + var(--mk-step)); color:$muted; font-variant-numeric:tabular-nums; }
+.mk-press-n{ margin-left:auto; font-size:max(11.5px, calc(13.5px + var(--mk-step))); color:$muted; font-variant-numeric:tabular-nums; }
 .mk-press-w{ overflow-x:auto; }
 main.content table.mk-press-t{ width:100%; border-collapse:collapse; font-size:calc(14px + var(--mk-step)); }
 .mk-press-t th{ text-align:left; font-weight:600; border-bottom:1px solid $ink; padding:6px 8px; white-space:nowrap; }
@@ -650,14 +650,14 @@ details.mk-press-d > summary:hover{ color:$accent-h; }
 .mk-courses details.mk-cgroup[open] > summary::after{ content:"−"; }
 .mk-courses details.mk-cgroup > summary:hover{ color:$accent; }
 .mk-blog-write{ margin:.2rem 0 1.2rem; }
-.mk-blog-write .mk-btn{ font-size:calc(13.5px + var(--mk-step)); padding:4px 12px; }
-.mk-pager{ display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; margin:.8rem 0 0; font-size:calc(13.5px + var(--mk-step)); color:$muted; }
+.mk-blog-write .mk-btn{ font-size:max(11.5px, calc(13.5px + var(--mk-step))); padding:4px 12px; }
+.mk-pager{ display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; margin:.8rem 0 0; font-size:max(11.5px, calc(13.5px + var(--mk-step))); color:$muted; }
 .mk-pager select{ font:inherit; padding:2px 6px; border:1px solid $hair; border-radius:4px; background:#fff; color:$ink; }
 .mk-pager-nav{ display:flex; align-items:center; gap:10px; }
 .mk-pager-nav button{ font:inherit; min-width:32px; padding:2px 8px; border:1px solid $hair; border-radius:4px; background:#fff; color:$ink; cursor:pointer; }
 .mk-pager-nav button:disabled{ opacity:.35; cursor:default; }
 .mk-pager-info{ font-variant-numeric:tabular-nums; }
-.mk-blog-alt{ margin-left:12px; font-size:calc(12.5px + var(--mk-step)); color:$muted !important; }
+.mk-blog-alt{ margin-left:12px; font-size:max(11.5px, calc(12.5px + var(--mk-step))); color:$muted !important; }
 .mk-blog-bar{ display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; margin:.2rem 0 .6rem; }
 .mk-blog-bar .mk-blog-write{ margin:0; }
 .mk-blog-bar .quarto-listing-filter{ margin:0 0 0 auto !important; width:auto; max-width:260px; }
@@ -729,11 +729,11 @@ a.mk-attach:hover{ border-color:$ink; }
 /* 단체 활동 글 끝의 출처 표시(※): 본문보다 작고 흐리게(2026-12-06) */
 .mk-src-note{ display:block; margin-top:2rem; font-size:.82rem; line-height:1.6; color:$muted; }
 
-/* 휴대폰(폭 768px 미만)에서는 글자를 한 단계씩 줄인다(2026-12-14 본부장 지시).
-   --mk-step을 1px 낮추고(본문, 메뉴, 제목 등 calc 크기) rem 기준(--bs-root-font-size)을 17px에서 16px로 낮춘다(제목과 rem 크기).
-   13px 이하의 작은 라벨은 더 줄이면 읽기 어려워 그대로 둔다. */
+/* 휴대폰(폭 768px 미만)에서는 글자를 두 단계 줄인다(2026-12-14 한 단계, 2026-12-16 한 단계 더, 본부장 지시).
+   --mk-step을 2px 낮추고(본문, 메뉴, 제목 등 calc 크기) rem 기준(--bs-root-font-size)을 17px에서 15px로 낮춘다.
+   작은 라벨은 max()로 11.5px 아래로 내려가지 않게 했다. */
 @media (max-width: 767.98px){
-  :root{ --bs-root-font-size:16px; }
-  :root{ --mk-step:-1px; }
-  html:lang(ko){ --mk-step:0px; }
+  :root{ --bs-root-font-size:15px; --mk-step:-2px; }
+  html:lang(ko){ --mk-step:-1px; }
+  .mk-title{ font-size:15px; }
 }
