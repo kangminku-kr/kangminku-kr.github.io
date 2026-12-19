@@ -80,6 +80,7 @@ lang: de
 <li>Militäroffizier, Abteilung Gesundheitsversorgungsmanagement, Armed Forces Medical Command (AFMC)</li>
 <li>Betriebsarzt, Armed Forces Capital Hospital (AFCH)</li>
 <li>Betriebsarzt, Gyeonggi-do Office of Education</li>
+<li>Stellvertretender Leiter, EHS Wellness Care Office, Electronics Industry Safety and Health Center (ab Mai 2027)</li>
 </ul>
 <h3>Berufspolitisches Engagement</h3>
 <ul>

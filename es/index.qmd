@@ -80,6 +80,7 @@ lang: es
 <li>Oficial militar, Departamento de Gestión Sanitaria, Armed Forces Medical Command (AFMC)</li>
 <li>Médico del trabajo, Armed Forces Capital Hospital (AFCH)</li>
 <li>Médico del trabajo, Gyeonggi-do Office of Education</li>
+<li>Subdirector, EHS Wellness Care Office, Electronics Industry Safety and Health Center (desde mayo de 2027)</li>
 </ul>
 <h3>Actividades institucionales</h3>
 <ul>

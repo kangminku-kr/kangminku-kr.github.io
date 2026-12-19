@@ -79,6 +79,7 @@ toc: false
 <li>Military Officer, Department of Healthcare Management, Armed Forces Medical Command (AFMC)</li>
 <li>Occupational Health Physician, Armed Forces Capital Hospital (AFCH)</li>
 <li>Occupational Health Physician, Gyeonggi-do Office of Education</li>
+<li>Deputy Director, EHS Wellness Care Office, Electronics Industry Safety and Health Center (from May 2027)</li>
 </ul>
 <h3>Professional Service</h3>
 <ul>

@@ -80,6 +80,7 @@ lang: ja
 <li>Armed Forces Medical Command（AFMC） 医療管理課 将校</li>
 <li>Armed Forces Capital Hospital（AFCH） 産業医</li>
 <li>Gyeonggi-do Office of Education 産業医</li>
+<li>Electronics Industry Safety and Health Center EHS Wellness Care Office 副センター長（2027年5月着任予定）</li>
 </ul>
 <h3>対外活動</h3>
 <ul>

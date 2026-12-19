@@ -25,6 +25,12 @@ toc-depth: 3
 
 ## 職歴
 
+### 2027年5月から
+
+::: {.mk-entry .mk-static .mk-bullet}
+Electronics Industry Safety and Health Center EHS Wellness Care Office 副センター長（2027年5月着任予定）
+:::
+
 ### Mar 2024–Apr 2027
 
 <details class="mk-entry mk-bullet">

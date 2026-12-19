@@ -80,6 +80,7 @@ lang: ru
 <li>Военный офицер отдела управления здравоохранением, Armed Forces Medical Command (AFMC)</li>
 <li>Врач по гигиене труда, Armed Forces Capital Hospital (AFCH)</li>
 <li>Врач по гигиене труда, Gyeonggi-do Office of Education</li>
+<li>Заместитель директора, EHS Wellness Care Office, Electronics Industry Safety and Health Center (с мая 2027)</li>
 </ul>
 <h3>Общественная деятельность</h3>
 <ul>

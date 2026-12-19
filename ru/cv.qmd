@@ -25,6 +25,12 @@ toc-depth: 3
 
 ## Опыт работы
 
+### С мая 2027
+
+::: {.mk-entry .mk-static .mk-bullet}
+Заместитель директора, EHS Wellness Care Office, Electronics Industry Safety and Health Center (с мая 2027)
+:::
+
 ### Mar 2024–Apr 2027
 
 <details class="mk-entry mk-bullet">
