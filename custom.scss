@@ -105,17 +105,17 @@ details > summary:focus-visible{ outline-offset:4px; }
 .navbar > .container{ max-width:1120px; margin:0 auto; padding-left:clamp(20px,5vw,56px); padding-right:clamp(20px,5vw,56px); }
 .navbar .navbar-brand{
   font-family:$font-display;
-  font-weight:600; font-size:17px; letter-spacing:0; color:$ink;
+  font-weight:600; font-size:15px; letter-spacing:0; color:$ink;
 }
 .navbar .navbar-nav{ gap:14px; }
 .navbar .nav-link{
-  font-size:13.5px!important; letter-spacing:.015em; color:$muted!important;
+  font-size:11.5px!important; letter-spacing:.015em; color:$muted!important;
   padding-left:.55rem; padding-right:.55rem; transition:color .18s;
 }
 .navbar .nav-link:hover, .navbar .nav-link.active, .navbar .show > .nav-link{ color:$ink!important; }
 .navbar .dropdown-menu{
   border:1px solid $hair; border-radius:2px; box-shadow:0 8px 28px rgba(35,33,32,.07);
-  font-size:13.5px; background:$raised; padding:.35rem 0;
+  font-size:11.5px; background:$raised; padding:.35rem 0;
 }
 .navbar .dropdown-item{ color:$muted; padding:.4rem 1rem; }
 .navbar .dropdown-item:hover{ background:$wash; color:$ink; }
@@ -123,7 +123,7 @@ details > summary:focus-visible{ outline-offset:4px; }
 
 /* ---------- footer ---------- */
 .nav-footer{
-  border-top:1px solid $hair; color:$faint; font-size:12.5px; letter-spacing:.01em;
+  border-top:1px solid $hair; color:$faint; font-size:11.5px; letter-spacing:.01em;
   padding-top:1.6rem; padding-bottom:1.6rem; background:$paper;
 }
 .nav-footer a{ color:$faint; border-bottom:1px solid transparent; }
@@ -241,7 +241,7 @@ body.mk-home #quarto-content > *{ padding-top:0; }
 
 .mk-name{
   font-family:$font-name;
-  font-weight:600; font-size:19px; line-height:1.3;
+  font-weight:600; font-size:17px; line-height:1.3;
   letter-spacing:-.018em; margin:0;
 }
 .mk-name .mk-kr{
@@ -258,7 +258,7 @@ body.mk-home #quarto-content > *{ padding-top:0; }
 @media(max-width:620px){ .mk-home-photo{ width:120px; margin-top:26px; } }
 
 .mk-about{ max-width:62ch; padding:clamp(32px,4vw,48px) 0 0; border-top:1px solid $hair; }
-.mk-about p{ font-size:16.8px; line-height:1.76; margin:0; }
+.mk-about p{ font-size:14.8px; line-height:1.76; margin:0; }
 .mk-about p + p{ margin-top:1.15em; }
 
 /* 홈 약력 접기 — 전역 details 는 list-style:none 이라 삼각형이 없다.
@@ -272,12 +272,12 @@ body.mk-home #quarto-content > *{ padding-top:0; }
 }
 .mk-bio > summary::-webkit-details-marker{ display:none; }
 .mk-bio > summary::after{
-  content:"+"; font-size:13px; font-weight:400; letter-spacing:0; line-height:1;
+  content:"+"; font-size:11.5px; font-weight:400; letter-spacing:0; line-height:1;
 }
 .mk-bio[open] > summary::after{ content:"–"; }
 .mk-bio > summary:hover{ color:$accent-h; }
 .mk-bio[open] > summary{ margin-bottom:.2em; }
-.mk-bio p{ font-size:15.5px; line-height:1.76; color:$muted; margin:1.15em 0 0; }
+.mk-bio p{ font-size:13.5px; line-height:1.76; color:$muted; margin:1.15em 0 0; }
 
 .mk-sec{ padding:clamp(52px,7vw,86px) 0 0; }
 /* 구 테마: 라벨 밑에 굵은 검정 괘선. 신 테마: 라벨은 액센트로 속삭이고 괘선은 가늘게 */
@@ -294,7 +294,7 @@ body.mk-home #quarto-content > *{ padding-top:0; }
 }
 .mk-list a:hover{ background:$wash; padding-left:8px; }
 .mk-list a, .mk-list a:hover{ border-bottom:1px solid $hair; }
-.mk-list .y{ font-size:13px; color:$faint; font-variant-numeric:tabular-nums; letter-spacing:.01em; }
+.mk-list .y{ font-size:11.5px; color:$faint; font-variant-numeric:tabular-nums; letter-spacing:.01em; }
 .mk-list .t{
   /* 크기는 관심분야의 `.mk-theme h3`(1.08rem)와 맞춘다 — 두 섹션의 행 제목이
      같은 급이라 어느 한쪽만 커지면 대문 전체가 들쭉날쭉해진다. 함께 바꿀 것. */
@@ -303,7 +303,7 @@ body.mk-home #quarto-content > *{ padding-top:0; }
   line-height:1.32; color:$ink;
 }
 .mk-list a:hover .t{ color:$accent; }
-.mk-list .m{ font-size:13px; color:$muted; text-align:right; }
+.mk-list .m{ font-size:11.5px; color:$muted; text-align:right; }
 @media(max-width:720px){ .mk-list a{ grid-template-columns:60px 1fr; } .mk-list .m{ display:none; } }
 
 .mk-themes{ margin-top:2px; }
@@ -314,21 +314,21 @@ body.mk-home #quarto-content > *{ padding-top:0; }
      (그 여백이 제목만 32px 아래로 밀어 두 열이 어긋나 있었다.) */
   line-height:1.66; margin:0 !important;
 }
-.mk-theme p{ font-size:14.6px; color:$muted; line-height:1.66; margin:0; }
+.mk-theme p{ font-size:12.6px; color:$muted; line-height:1.66; margin:0; }
 @media(max-width:720px){ .mk-theme{ grid-template-columns:1fr; gap:6px; } }
 
 .mk-contact{ padding:clamp(52px,7vw,90px) 0 clamp(32px,4vw,44px); }
 /* 이메일·외부 링크·더 보기 — 연락처는 한 덩어리로 읽히게 같은 급(13px Inter)으로
    묶고 사이 여백도 좁혔다. 이메일만 $ink 로 두어 본선임을 표시한다. */
 .mk-contact .mk-mail{
-  display:inline-block; font-family:$font-family-sans-serif; font-weight:400; font-size:13px;
+  display:inline-block; font-family:$font-family-sans-serif; font-weight:400; font-size:11.5px;
   letter-spacing:.01em; border-bottom:1px solid $rule; padding-bottom:2px; margin-top:12px; color:$ink;
 }
 .mk-contact .mk-mail:hover{ color:$accent; border-color:$accent; }
 .mk-links{ display:flex; flex-wrap:wrap; gap:6px 22px; margin-top:13px; }
-.mk-links a{ font-size:13px; color:$muted; border-bottom:1px solid transparent; padding-bottom:2px; transition:color .18s, border-color .18s; }
+.mk-links a{ font-size:11.5px; color:$muted; border-bottom:1px solid transparent; padding-bottom:2px; transition:color .18s, border-color .18s; }
 .mk-links a:hover{ color:$accent; border-color:$accent; }
-.mk-more{ margin-top:15px; font-size:13px; color:$faint; }
+.mk-more{ margin-top:15px; font-size:11.5px; color:$faint; }
 .mk-more a{ color:$muted; border-bottom:1px solid $rule; }
 .mk-more a:hover{ color:$accent; border-color:$accent; }
 
@@ -336,7 +336,7 @@ body.mk-home #quarto-content > *{ padding-top:0; }
 .quarto-listing{ margin-top:1rem; }
 .quarto-listing .listing-title{ font-family:$font-display; font-weight:600; }
 .quarto-listing .listing-item{ border-bottom:1px solid $hair; padding:18px 0; }
-.quarto-listing .listing-date{ color:$faint; font-size:13px; font-variant-numeric:tabular-nums; }
+.quarto-listing .listing-date{ color:$faint; font-size:11.5px; font-variant-numeric:tabular-nums; }
 
 /* ---------- 인쇄 ---------- */
 @media print{
@@ -371,7 +371,7 @@ main h3{ margin-top:1.7rem; }
 .mk-langpick > summary{
   display:inline-flex; align-items:center; gap:.45rem;
   list-style:none; cursor:pointer; user-select:none;
-  font-size:12.5px; font-weight:400; line-height:1.15; letter-spacing:.01em;
+  font-size:11.5px; font-weight:400; line-height:1.15; letter-spacing:.01em;
   color:$muted; background:$raised;
   border:1px solid $rule; border-radius:999px;
   padding:.36rem .68rem .36rem .5rem; margin:0;
@@ -399,7 +399,7 @@ main h3{ margin-top:1.7rem; }
 .mk-langbar .mk-langlist a{
   display:flex; align-items:center; gap:.5rem;
   padding:.42rem .8rem; border:0;
-  font-size:12.5px; line-height:1.2; letter-spacing:.01em;
+  font-size:11.5px; line-height:1.2; letter-spacing:.01em;
   color:$muted; text-decoration:none;
   transition:color .15s, background .15s;
 }
@@ -415,8 +415,8 @@ main h3{ margin-top:1.7rem; }
 
 @media(max-width:768px){
   .mk-langbar{ margin-top:22px; padding-top:14px; }
-  .mk-langpick > summary{ font-size:13px; padding:.4rem .74rem .4rem .54rem; }
-  .mk-langbar .mk-langlist a{ font-size:13px; padding:.5rem .8rem; }
+  .mk-langpick > summary{ font-size:11.5px; padding:.4rem .74rem .4rem .54rem; }
+  .mk-langbar .mk-langlist a{ font-size:11.5px; padding:.5rem .8rem; }
 }
 
 /* 연도가 앞에 오는 목록(학력·경력·발표…)의 세로줄 정렬.
@@ -427,14 +427,14 @@ main.content li > strong:first-child,
 
 /* 대문 프로필 — 국내 공직자 소개 형태(학력·경력·수상 목록). 촘촘하게. */
 .mk-profile h3{
-  font-family:$font-family-sans-serif; font-size:12px; font-weight:600;
+  font-family:$font-family-sans-serif; font-size:11.5px; font-weight:600;
   letter-spacing:.06em; text-transform:uppercase; color:$faint;
   margin:1.25rem 0 .4rem !important; padding-bottom:.28rem; border-bottom:1px solid $hair;
 }
 .mk-profile h3:first-child{ margin-top:0 !important; }
 .mk-profile ul{ list-style:none; padding:0; margin:0; }
 .mk-profile li{
-  font-size:14.4px; line-height:1.5; color:$ink;
+  font-size:12.4px; line-height:1.5; color:$ink;
   padding:.14rem 0 .14rem .85rem; margin:0; position:relative;
 }
 .mk-profile li::before{
@@ -445,20 +445,20 @@ main.content li > strong:first-child,
 /* 이름 아래 직함 한 줄 */
 .mk-title{
   /* 이름 줄(19px)과 크기를 비슷하게 맞춘다(본부장 2026-10-18). */
-  font-family:$font-name; font-size:17px; font-weight:400;
+  font-family:$font-name; font-size:15px; font-weight:400;
   letter-spacing:.005em; color:$ink; margin:.5rem 0 0;
 }
 
 /* 직함 아래 정책분야 한 줄 — 직함과 같은 크기, 색만 옅게. */
 .mk-fields{
-  font-family:$font-name; font-size:17px; font-weight:400;
+  font-family:$font-name; font-size:15px; font-weight:400;
   letter-spacing:.02em; color:$muted; margin:.28rem 0 0;
 }
 /* 키워드(본부장 2026-11-15, 12-12 개정): 쉼표로 한 줄. 휴대폰은 하나씩 줄을 나누지 않고 글자를 줄여
    한 줄에 담는다. 키워드 안에서는 줄을 바꾸지 않고, 넘치면 키워드 사이에서만 바꾼다. 일본어는 가운뎃점. */
 .mk-fields span:not(.mk-sep){ white-space:nowrap; }
 @media(max-width:620px){
-  .mk-fields{ font-size:clamp(11.5px, 3.45vw, 16px)!important; letter-spacing:-.01em!important; line-height:1.55!important; }
+  .mk-fields{ font-size:clamp(11.5px, 3.45vw, 14px)!important; letter-spacing:-.01em!important; line-height:1.55!important; }
 }
 
 /* ---------- 왼쪽 프로필 기둥 (2026-10-20) ----------
@@ -492,13 +492,13 @@ main.content li > strong:first-child,
   object-fit:cover; object-position:50% 45%; border:1px solid $hair; background:$paper;
 }
 .mk-side-id{ margin:14px 0 16px; }
-.mk-side-name{ font-family:$font-name; font-weight:600; font-size:15px; line-height:1.3; color:$ink; }
-.mk-side-title{ font-family:$font-name; font-size:13px; line-height:1.4; color:$muted; margin-top:3px; }
+.mk-side-name{ font-family:$font-name; font-weight:600; font-size:13px; line-height:1.3; color:$ink; }
+.mk-side-title{ font-family:$font-name; font-size:11.5px; line-height:1.4; color:$muted; margin-top:3px; }
 .mk-side-links{ list-style:none; margin:0; padding:0; }
 .mk-side-links li{ margin:0 0 8px; }
-.mk-side-links a{ display:flex; align-items:center; gap:9px; font-family:$font-name; font-size:13px; color:$ink; text-decoration:none; }
+.mk-side-links a{ display:flex; align-items:center; gap:9px; font-family:$font-name; font-size:11.5px; color:$ink; text-decoration:none; }
 .mk-side-links a:hover{ text-decoration:underline; text-underline-offset:3px; }
-.mk-side-links i{ width:16px; text-align:center; font-size:14px; color:$muted; }
+.mk-side-links i{ width:16px; text-align:center; font-size:12px; color:$muted; }
 @media (max-width:1199.98px){
   .mk-side-compact{
     display:flex; flex-wrap:wrap; align-items:center; gap:10px 14px;
@@ -509,21 +509,22 @@ main.content li > strong:first-child,
   .mk-side-compact .mk-side-links{ display:flex; flex-wrap:wrap; gap:6px 16px; width:100%; }
   .mk-side-compact .mk-side-links li{ margin:0; }
   .mk-side-compact .mk-side-links span{ display:none; }
-  .mk-side-compact .mk-side-links i{ width:auto; font-size:17px; }
+  .mk-side-compact .mk-side-links i{ width:auto; font-size:15px; }
 }
 
 /* 본문 링크 밑줄(main.content a)이 카드의 사진과 아이콘에 붙지 않게, 아이콘 크기와 기준선을 맞춘다. */
 main.content .mk-side-compact a, main.content .mk-side-compact a:hover{ border-bottom:none; text-decoration:none; }
 .mk-side-links i{ display:inline-flex; align-items:center; justify-content:center; line-height:1; }
-.mk-side-links i.ai{ font-size:15px; }
-@media (max-width:1199.98px){ .mk-side-compact .mk-side-links i.ai{ font-size:18px; } }
+.mk-side-links i.ai{ font-size:13px; }
+@media (max-width:1199.98px){ .mk-side-compact .mk-side-links i.ai{ font-size:16px; } }
 
 /* =============================================================================
    글자 크기와 위계 보정(2026-11-25 미리보기). 디자인은 그대로 두고 크기, 위계, 여백만 고친다.
    GPT(Codex)와 Gemini 의견을 합침. 한국어는 같은 자리에서 1px 크게(--mk-step).
    ============================================================================= */
-:root{ --mk-step:0px; }
-html:lang(ko){ --mk-step:1px; }
+/* 2026-12-19 본부장 지시로 전체 글자를 2px씩 줄였다(종전 영문 0px, 한국어 1px, rem 기준 17px). */
+:root{ --mk-step:-2px; --bs-root-font-size:15px; }
+html:lang(ko){ --mk-step:-1px; }
 
 body{ font-size:calc(16px + var(--mk-step)); line-height:1.68; }
 .navbar .nav-link{ font-size:calc(14px + var(--mk-step))!important; letter-spacing:0; }
@@ -730,12 +731,12 @@ a.mk-attach:hover{ border-color:$ink; }
 .mk-src-note{ display:block; margin-top:2rem; font-size:.82rem; line-height:1.6; color:$muted; }
 
 /* 휴대폰(폭 768px 미만)에서는 글자를 두 단계 줄인다(2026-12-14 한 단계, 2026-12-16 한 단계 더, 본부장 지시).
-   --mk-step을 2px 낮추고(본문, 메뉴, 제목 등 calc 크기) rem 기준(--bs-root-font-size)을 17px에서 15px로 낮춘다.
+   2026-12-19 전체 2px 축소에 맞춰 여기서도 2px 더 낮췄다: --mk-step은 영문 -4px, 한국어 -3px, rem 기준은 13px.
    작은 라벨은 max()로 11.5px 아래로 내려가지 않게 했다. */
 @media (max-width: 767.98px){
-  :root{ --bs-root-font-size:15px; --mk-step:-2px; }
-  html:lang(ko){ --mk-step:-1px; }
-  .mk-title{ font-size:15px; }
+  :root{ --bs-root-font-size:13px; --mk-step:-4px; }
+  html:lang(ko){ --mk-step:-3px; }
+  .mk-title{ font-size:13px; }
   /* 괄호 덩어리(paren-wrap.html)는 중간에서 끊지 않고 다음 줄로 넘긴다. 화면보다 길면 안에서 줄을 바꾼다. */
   .mk-par{ display:inline-block; max-width:100%; text-indent:0; text-decoration:inherit; }
   /* 문단 끝에 한 낱말만 남는 줄을 줄인다(지원하는 브라우저만). */
