@@ -20,7 +20,8 @@ listing:
 ---
 
 > **Primer** — [What is preventive medicine?](teaching-prevmed.qmd)\
-> The core content outline of the specialty, adapted from the American Board of Preventive Medicine.
+> The core content outline of the specialty, adapted from the American Board of Preventive Medicine.\
+> For the specialty in Korea, see [Preventive Medicine Physicians](https://www.prevention.co.kr/en/about/prevmed) by the Korean Association of Preventive Medicine Physicians (KAPMP).
 
 ## Teaching experience
 
