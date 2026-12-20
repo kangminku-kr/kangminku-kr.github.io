@@ -22,7 +22,8 @@ listing:
 ---
 
 > **입문** — [What is preventive medicine?](../teaching-prevmed.qmd)\
-> 미국예방의학과전문의위원회(ABPM)의 예방의학 핵심 내용 개요를 정리한 페이지입니다(영문).
+> 미국예방의학과전문의위원회(ABPM)의 예방의학 핵심 내용 개요를 정리한 페이지입니다(영문).\
+> 국문 소개는 대한예방의학과의사회의 [예방의학과 전문의란](https://www.prevention.co.kr/about/prevmed)에 있습니다.
 
 ## 교육 경력
 
