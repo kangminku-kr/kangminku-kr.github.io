@@ -6,7 +6,8 @@ toc-depth: 3
 
 **Source:** [https://www.theabpm.org/become-certified/exam-content/preventive-medicine-core-content-outline/](https://www.theabpm.org/become-certified/exam-content/preventive-medicine-core-content-outline/)
 
-**In Korea:** [Preventive Medicine Physicians (Korean Association of Preventive Medicine Physicians)](https://www.prevention.co.kr/en/about/prevmed) · 국문: [예방의학과 전문의란 (대한예방의학과의사회)](https://www.prevention.co.kr/about/prevmed)
+**In Korea:** [Preventive Medicine Physicians (Korean Association of Preventive Medicine Physicians)](https://www.prevention.co.kr/en/about/prevmed)\
+국문: [예방의학과 전문의란 (대한예방의학과의사회)](https://www.prevention.co.kr/about/prevmed)
 
 ## I. Clinical Preventive Medicine 25%
 
