@@ -84,9 +84,9 @@ lang: de
 </ul>
 <h3>Berufspolitisches Engagement</h3>
 <ul>
-<li>Politikberater, Korean Intern Resident Union (KIRU)</li>
-<li>Beauftragter für künftige Generationen, Korean Society for Preventive Medicine (KSPM)</li>
 <li>Vizepräsident, Korean Association of Preventive Medicine Physicians (KAPMP)</li>
+<li>Beauftragter für künftige Generationen, Korean Society for Preventive Medicine (KSPM)</li>
+<li>Politikberater, Korean Intern Resident Union (KIRU)</li>
 <li>Vorstandsmitglied, Korean Society of Occupational Stress (KSOS)</li>
 <li>Ehem. Mitglied, Medical Residency Training Environment Evaluation Committee, Ministry of Health and Welfare</li>
 <li>Ehem. sachverständiges Mitglied, Subcommittee on Physician Workforce, Healthcare Policy Deliberation Committee, Ministry of Health and Welfare</li>

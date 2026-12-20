@@ -84,9 +84,9 @@ lang: ru
 </ul>
 <h3>Общественная деятельность</h3>
 <ul>
-<li>Советник по политике, Korean Intern Resident Union (KIRU)</li>
-<li>Уполномоченный по делам будущих поколений, Korean Society for Preventive Medicine (KSPM)</li>
 <li>Вице-президент, Korean Association of Preventive Medicine Physicians (KAPMP)</li>
+<li>Уполномоченный по делам будущих поколений, Korean Society for Preventive Medicine (KSPM)</li>
+<li>Советник по политике, Korean Intern Resident Union (KIRU)</li>
 <li>Член правления, Korean Society of Occupational Stress (KSOS)</li>
 <li>Бывший член, Medical Residency Training Environment Evaluation Committee, Ministry of Health and Welfare</li>
 <li>Бывший член-эксперт, Subcommittee on Physician Workforce, Healthcare Policy Deliberation Committee, Ministry of Health and Welfare</li>

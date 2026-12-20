@@ -84,9 +84,9 @@ lang: es
 </ul>
 <h3>Actividades institucionales</h3>
 <ul>
-<li>Asesor de políticas, Korean Intern Resident Union (KIRU)</li>
-<li>Comisionado para las Generaciones Futuras, Korean Society for Preventive Medicine (KSPM)</li>
 <li>Vicepresidente, Korean Association of Preventive Medicine Physicians (KAPMP)</li>
+<li>Comisionado para las Generaciones Futuras, Korean Society for Preventive Medicine (KSPM)</li>
+<li>Asesor de políticas, Korean Intern Resident Union (KIRU)</li>
 <li>Miembro de la junta directiva, Korean Society of Occupational Stress (KSOS)</li>
 <li>Exmiembro, Medical Residency Training Environment Evaluation Committee, Ministry of Health and Welfare</li>
 <li>Exmiembro experto, Subcommittee on Physician Workforce, Healthcare Policy Deliberation Committee, Ministry of Health and Welfare</li>

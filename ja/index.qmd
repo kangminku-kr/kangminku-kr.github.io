@@ -84,9 +84,9 @@ lang: ja
 </ul>
 <h3>対外活動</h3>
 <ul>
-<li>Korean Intern Resident Union (KIRU) 政策諮問委員</li>
-<li>Korean Society for Preventive Medicine（KSPM） 未来世代コミッショナー</li>
 <li>Korean Association of Preventive Medicine Physicians（KAPMP） 副会長</li>
+<li>Korean Society for Preventive Medicine（KSPM） 未来世代コミッショナー</li>
+<li>Korean Intern Resident Union (KIRU) 政策諮問委員</li>
 <li>Korean Society of Occupational Stress（KSOS） 理事</li>
 <li>元 保健福祉部 Medical Residency Training Environment Evaluation Committee 委員</li>
 <li>元 保健福祉部 Subcommittee on Physician Workforce, Healthcare Policy Deliberation Committee 専門委員</li>
