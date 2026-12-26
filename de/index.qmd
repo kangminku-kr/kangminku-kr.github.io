@@ -70,7 +70,8 @@ lang: de
 <ul>
 <li>Korea University Graduate School, Public Health (Gesundheitspolitik) (PhD)</li>
 <li>KDI School of Public Policy and Management, Public Policy (Sozialpolitik, Industriepolitik) (Master)</li>
-<li>Korea University, Medizin, Soziologie, Volkswirtschaftslehre (Nebenfach)</li>
+<li>Korea University, Medizin, Soziologie, Volkswirtschaftslehre (Nebenfach) (MD/BA)</li>
+<li>Hansung Science High School</li>
 </ul>
 <h3>Positionen</h3>
 <ul>

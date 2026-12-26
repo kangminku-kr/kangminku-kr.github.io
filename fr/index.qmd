@@ -70,7 +70,8 @@ lang: fr
 <ul>
 <li>Korea University Graduate School, santé publique (politiques de santé) (doctorat)</li>
 <li>KDI School of Public Policy and Management, politiques publiques (politiques sociales, politiques industrielles) (master)</li>
-<li>Korea University, médecine, sociologie, économie (mineure)</li>
+<li>Korea University, médecine, sociologie, économie (mineure) (MD/BA)</li>
+<li>Lycée scientifique Hansung</li>
 </ul>
 <h3>Fonctions</h3>
 <ul>
