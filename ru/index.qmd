@@ -68,10 +68,9 @@ lang: ru
 <div class="mk-profile">
 <h3>Образование</h3>
 <ul>
-<li>PhD по общественному здравоохранению (политика здравоохранения), Korea University Graduate School</li>
-<li>Магистр государственной политики (социальная политика, промышленная политика), KDI School of Public Policy and Management</li>
-<li>Диплом врача и бакалавр: медицина, социология, экономика (дополнительная специальность), Korea University</li>
-<li>Научная средняя школа Хансон</li>
+<li>Korea University Graduate School, общественное здравоохранение (политика здравоохранения) (PhD)</li>
+<li>KDI School of Public Policy and Management, государственная политика (социальная политика, промышленная политика) (магистр)</li>
+<li>Korea University, медицина, социология, экономика (дополнительная специальность)</li>
 </ul>
 <h3>Карьера</h3>
 <ul>

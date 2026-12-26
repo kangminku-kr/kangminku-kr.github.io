@@ -68,10 +68,9 @@ lang: de
 <div class="mk-profile">
 <h3>Ausbildung</h3>
 <ul>
-<li>PhD (Public Health, Schwerpunkt Gesundheitspolitik), Korea University Graduate School</li>
-<li>Master of Public Policy (Schwerpunkte Sozialpolitik, Industriepolitik), KDI School of Public Policy and Management</li>
-<li>Medizinstudium und Bachelor: Medizin, Soziologie, Volkswirtschaftslehre (Nebenfach), Korea University</li>
-<li>Hansung Science High School</li>
+<li>Korea University Graduate School, Public Health (Gesundheitspolitik) (PhD)</li>
+<li>KDI School of Public Policy and Management, Public Policy (Sozialpolitik, Industriepolitik) (Master)</li>
+<li>Korea University, Medizin, Soziologie, Volkswirtschaftslehre (Nebenfach)</li>
 </ul>
 <h3>Positionen</h3>
 <ul>
