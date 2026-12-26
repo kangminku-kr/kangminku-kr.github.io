@@ -67,9 +67,9 @@ toc: false
 <div class="mk-profile">
 <h3>Education</h3>
 <ul>
-<li>Korea University Graduate School, Public Health (PhD)</li>
-<li>KDI School of Public Policy and Management, Public Policy (MPP)</li>
-<li>Korea University, Medicine, Sociology, Economics (Minor) (MD/BA)</li>
+<li>PhD in Public Health (Health Policy), Korea University Graduate School</li>
+<li>MPP (Social Policy, Industrial Policy), KDI School of Public Policy and Management</li>
+<li>MD; BA in Sociology, Economics(Minor), Korea University</li>
 <li>Hansung Science High School</li>
 </ul>
 <h3>Positions</h3>
