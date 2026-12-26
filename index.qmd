@@ -67,19 +67,19 @@ toc: false
 <div class="mk-profile">
 <h3>Education</h3>
 <ul>
-<li>Hansung Science High School</li>
-<li>MD and BA, Medicine, Sociology, Economics (Minor), Korea University</li>
-<li>MPP, Public Policy (Social Policy, Industrial Policy), KDI School of Public Policy and Management</li>
 <li>PhD in Public Health (Health Policy), Korea University Graduate School</li>
+<li>MPP, Public Policy (Social Policy, Industrial Policy), KDI School of Public Policy and Management</li>
+<li>MD and BA, Medicine, Sociology, Economics (Minor), Korea University</li>
+<li>Hansung Science High School</li>
 </ul>
 <h3>Positions</h3>
 <ul>
-<li>Intern and Resident (Preventive Medicine), Korea University Medical Center</li>
-<li>Epidemiologist, Ministry of National Defense (MND)</li>
-<li>Military Officer, Department of Healthcare Management, Armed Forces Medical Command (AFMC)</li>
-<li>Occupational Health Physician, Armed Forces Capital Hospital (AFCH)</li>
-<li>Occupational Health Physician, Gyeonggi-do Office of Education</li>
 <li>Deputy Director, EHS Wellness Care Office, Electronics Industry Safety and Health Center (from May 2027)</li>
+<li>Occupational Health Physician, Gyeonggi-do Office of Education</li>
+<li>Occupational Health Physician, Armed Forces Capital Hospital (AFCH)</li>
+<li>Military Officer, Department of Healthcare Management, Armed Forces Medical Command (AFMC)</li>
+<li>Epidemiologist, Ministry of National Defense (MND)</li>
+<li>Intern and Resident (Preventive Medicine), Korea University Medical Center</li>
 </ul>
 <h3>Professional Service</h3>
 <ul>

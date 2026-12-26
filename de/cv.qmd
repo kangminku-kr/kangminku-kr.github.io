@@ -17,11 +17,11 @@ Psychische Gesundheit am Arbeitsplatz, Soziale Determinanten der Gesundheit, Gem
 
 ## Ausbildung
 
-- Hansung Science High School, Korea
-- **BA**, Soziologie, Volkswirtschaftslehre (Nebenfach), Korea University, Korea
-- **MD**, Medizin, Korea University, Korea
-- **MPP**, Public Policy (Sozialpolitik, Industriepolitik), KDI School of Public Policy and Management, Korea
 - **PhD**, Public Health (Gesundheitspolitik), Korea University Graduate School, Korea
+- **MPP**, Public Policy (Sozialpolitik, Industriepolitik), KDI School of Public Policy and Management, Korea
+- **MD**, Medizin, Korea University, Korea
+- **BA**, Soziologie, Volkswirtschaftslehre (Nebenfach), Korea University, Korea
+- Hansung Science High School, Korea
 
 ## Berufserfahrung
 
@@ -31,22 +31,31 @@ Psychische Gesundheit am Arbeitsplatz, Soziale Determinanten der Gesundheit, Gem
 Stellvertretender Leiter, EHS Wellness Care Office, Electronics Industry Safety and Health Center (ab Mai 2027)
 :::
 
+### Seit Nov 2026
+
+::: {.mk-entry .mk-static .mk-bullet}
+Betriebsarzt, Gyeonggi-do Office of Education (Nov 2026–)
+:::
+
 ### Mar 2024–Apr 2027
 
+::: {.mk-entry .mk-static .mk-bullet}
+Betriebsarzt, Armed Forces Capital Hospital (AFCH) (Nov 2026–Apr 2027)
+:::
+
 <details class="mk-entry mk-bullet">
-<summary>Offizier für Präventivmedizin, Armed Forces Medical Research Institute (AFMRI), MND (May 2024–Apr 2025)</summary>
+<summary>Militäroffizier, Abteilung Gesundheitsversorgungsmanagement, Armed Forces Medical Command (AFMC), MND (May 2025–Apr 2027)</summary>
 
 **Hauptaufgaben**
 
-- Überwachung von Infektionskrankheiten und Biosicherheitsinspektionen im militärischen Umfeld
-- Herausgabe des Monthly Infectious Disease Report (monatlicher Bericht zu Infektionskrankheiten), Armed Forces Medical Research Institute (AFMRI), MND
-- Mitglied, Institutional Biosafety Committee, und Biosicherheitsinspektor, Armed Forces Medical Research Institute (AFMRI), MND
-- Mitglied, Biosafety Inspection Committee, Arms Control and Verification Team, MND
+- Herausgabe des Military Health Statistics Annual Report (Jahresbericht zur Gesundheitsstatistik der Streitkräfte), Armed Forces Medical Command (AFMC), MND
+- Vierteljährliche Analyse der Inanspruchnahme von Militärkrankenhäusern und von Qualitätsindikatoren sowie Entwicklung von Politikvorschlägen
 
 **Forschung in Präventivmedizin und Public Health**
 
-- Unterstützung beim Malaria-Screening und klimabasierte prädiktive Modellierung bei entsandten südkoreanischen (ROK-)Streitkräften, Armed Forces Medical Research Institute (AFMRI), MND (2025)
-- Exposition gegenüber fieberhaften Infektionskrankheiten bei im Südsudan entsandten südkoreanischen (ROK-)Streitkräften, Armed Forces Medical Command (AFMC), MND (2025)
+- Forschung zu Determinanten der psychischen Gesundheit von Militärangehörigen: Arbeitszeit, Schichtarbeit und soziale Unterstützung, Armed Forces Medical Command (AFMC), MND (2026–2027)
+- Veränderungen der Inanspruchnahme medizinischer Leistungen in Militärkrankenhäusern nach der Gesundheitskrise von 2024, Armed Forces Medical Command (AFMC), MND (2026)
+- Analyse der Inanspruchnahme von Gesundheitsleistungen durch Militärangehörige in Militär- und Zivilkrankenhäusern, Armed Forces Medical Command (AFMC), MND (2025–2026)
 
 </details>
 
@@ -65,39 +74,23 @@ Stellvertretender Leiter, EHS Wellness Care Office, Electronics Industry Safety 
 </details>
 
 <details class="mk-entry mk-bullet">
-<summary>Militäroffizier, Abteilung Gesundheitsversorgungsmanagement, Armed Forces Medical Command (AFMC), MND (May 2025–Apr 2027)</summary>
+<summary>Offizier für Präventivmedizin, Armed Forces Medical Research Institute (AFMRI), MND (May 2024–Apr 2025)</summary>
 
 **Hauptaufgaben**
 
-- Herausgabe des Military Health Statistics Annual Report (Jahresbericht zur Gesundheitsstatistik der Streitkräfte), Armed Forces Medical Command (AFMC), MND
-- Vierteljährliche Analyse der Inanspruchnahme von Militärkrankenhäusern und von Qualitätsindikatoren sowie Entwicklung von Politikvorschlägen
+- Überwachung von Infektionskrankheiten und Biosicherheitsinspektionen im militärischen Umfeld
+- Herausgabe des Monthly Infectious Disease Report (monatlicher Bericht zu Infektionskrankheiten), Armed Forces Medical Research Institute (AFMRI), MND
+- Mitglied, Institutional Biosafety Committee, und Biosicherheitsinspektor, Armed Forces Medical Research Institute (AFMRI), MND
+- Mitglied, Biosafety Inspection Committee, Arms Control and Verification Team, MND
 
 **Forschung in Präventivmedizin und Public Health**
 
-- Forschung zu Determinanten der psychischen Gesundheit von Militärangehörigen: Arbeitszeit, Schichtarbeit und soziale Unterstützung, Armed Forces Medical Command (AFMC), MND (2026–2027)
-- Veränderungen der Inanspruchnahme medizinischer Leistungen in Militärkrankenhäusern nach der Gesundheitskrise von 2024, Armed Forces Medical Command (AFMC), MND (2026)
-- Analyse der Inanspruchnahme von Gesundheitsleistungen durch Militärangehörige in Militär- und Zivilkrankenhäusern, Armed Forces Medical Command (AFMC), MND (2025–2026)
+- Unterstützung beim Malaria-Screening und klimabasierte prädiktive Modellierung bei entsandten südkoreanischen (ROK-)Streitkräften, Armed Forces Medical Research Institute (AFMRI), MND (2025)
+- Exposition gegenüber fieberhaften Infektionskrankheiten bei im Südsudan entsandten südkoreanischen (ROK-)Streitkräften, Armed Forces Medical Command (AFMC), MND (2025)
 
 </details>
-
-::: {.mk-entry .mk-static .mk-bullet}
-Betriebsarzt, Armed Forces Capital Hospital (AFCH) (Nov 2026–Apr 2027)
-:::
-
-::: {.mk-entry .mk-static .mk-bullet}
-Betriebsarzt, Gyeonggi-do Office of Education (Nov 2026–)
-:::
 
 ### Mar 2020–Feb 2024
-
-<details class="mk-entry mk-bullet">
-<summary>Arzt im Praktikum (Intern), Korea University Medical Center (Mar 2020–Feb 2021)</summary>
-
-**Hauptaufgaben**
-
-Erwerb klinischer Erfahrung in der Primärversorgung, der Notfallmedizin und der postoperativen Versorgung.
-
-</details>
 
 <details class="mk-entry mk-bullet">
 <summary>Assistenzarzt (Präventivmedizin), Korea University Medical Center (Mar 2021–Feb 2024)</summary>
@@ -123,6 +116,15 @@ Arzt, COVID-19 Community Treatment Center, Seoul Metropolitan Government (Teilze
 **4. Lehre und Ausbildung**
 
 Als wissenschaftlicher Assistent (Teaching Assistant) am Korea University College of Medicine Mitbetreuung von Lehrveranstaltungen in Präventivmedizin, Medizinrecht und gemeindebasierten klinischen Wahlfächern. Organisation der Preventive Medicine Grand Rounds zur Förderung interaktiven Lernens und zur Stärkung der Ausbildung auf Graduiertenebene.
+
+</details>
+
+<details class="mk-entry mk-bullet">
+<summary>Arzt im Praktikum (Intern), Korea University Medical Center (Mar 2020–Feb 2021)</summary>
+
+**Hauptaufgaben**
+
+Erwerb klinischer Erfahrung in der Primärversorgung, der Notfallmedizin und der postoperativen Versorgung.
 
 </details>
 
@@ -339,7 +341,7 @@ Als wissenschaftlicher Assistent (Teaching Assistant) am Korea University Colleg
 
 ### 4. Diskutant
 
-- **Nov 2026**. „Gesundheit für alle: Zeit und Raum verbinden“, 15th Future Health Strategy Forum, Ministry of Health and Welfare and Korea Health Promotion Institute (geplant).
+- **Nov 2026**. „Gesundheit für alle: Zeit und Raum verbinden“, 15th Future Health Strategy Forum, Ministry of Health and Welfare and Korea Health Promotion Institute.
 - **Oct 2026**. „Wissensproduktion und Wissensaustausch im digitalen Zeitalter“, 78th Fall Academic Conference, Korean Society for Preventive Medicine.
 - **Oct 2026**. „Einsatz von Adipositas-Medikamenten zur Krankheitsprävention und Gesundheitsförderung: Evidenz und politische Leitlinien für die Kostenerstattung von GLP-1-Therapien“, 78th Fall Academic Conference, Korean Society for Preventive Medicine.
 - **Jun 2026**. „Institutionalisierung von speziellem Physician-Assistant-Personal und Umstrukturierung des Gesundheitssystems: Schwerpunkt auf der Verbesserung des Weiterbildungsumfelds für Assistenzärzte und der Gewährleistung der Patientensicherheit“, Academic Conference, Korean Society for Quality in Health Care.

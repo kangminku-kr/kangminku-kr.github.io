@@ -68,19 +68,19 @@ lang: es
 <div class="mk-profile">
 <h3>Formación</h3>
 <ul>
-<li>Escuela Secundaria de Ciencias Hansung</li>
-<li>Licenciatura y grado: Medicina, Sociología, Economía (mención), Korea University</li>
-<li>Máster en Políticas Públicas (política social, política industrial), KDI School of Public Policy and Management</li>
 <li>Doctorado en Salud Pública (política sanitaria), Korea University Graduate School</li>
+<li>Máster en Políticas Públicas (política social, política industrial), KDI School of Public Policy and Management</li>
+<li>Licenciatura y grado: Medicina, Sociología, Economía (mención), Korea University</li>
+<li>Escuela Secundaria de Ciencias Hansung</li>
 </ul>
 <h3>Trayectoria</h3>
 <ul>
-<li>Interno y residente (medicina preventiva), Korea University Medical Center</li>
-<li>Epidemiólogo, Ministerio de Defensa Nacional (MND)</li>
-<li>Oficial militar, Departamento de Gestión Sanitaria, Armed Forces Medical Command (AFMC)</li>
-<li>Médico del trabajo, Armed Forces Capital Hospital (AFCH)</li>
-<li>Médico del trabajo, Gyeonggi-do Office of Education</li>
 <li>Subdirector, EHS Wellness Care Office, Electronics Industry Safety and Health Center (desde mayo de 2027)</li>
+<li>Médico del trabajo, Gyeonggi-do Office of Education</li>
+<li>Médico del trabajo, Armed Forces Capital Hospital (AFCH)</li>
+<li>Oficial militar, Departamento de Gestión Sanitaria, Armed Forces Medical Command (AFMC)</li>
+<li>Epidemiólogo, Ministerio de Defensa Nacional (MND)</li>
+<li>Interno y residente (medicina preventiva), Korea University Medical Center</li>
 </ul>
 <h3>Actividades institucionales</h3>
 <ul>

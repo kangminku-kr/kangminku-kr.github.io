@@ -68,19 +68,19 @@ lang: ru
 <div class="mk-profile">
 <h3>Образование</h3>
 <ul>
-<li>Научная средняя школа Хансон</li>
-<li>Диплом врача и бакалавр: медицина, социология, экономика (дополнительная специальность), Korea University</li>
-<li>Магистр государственной политики (социальная политика, промышленная политика), KDI School of Public Policy and Management</li>
 <li>PhD по общественному здравоохранению (политика здравоохранения), Korea University Graduate School</li>
+<li>Магистр государственной политики (социальная политика, промышленная политика), KDI School of Public Policy and Management</li>
+<li>Диплом врача и бакалавр: медицина, социология, экономика (дополнительная специальность), Korea University</li>
+<li>Научная средняя школа Хансон</li>
 </ul>
 <h3>Карьера</h3>
 <ul>
-<li>Интерн и ординатор (профилактическая медицина), Korea University Medical Center</li>
-<li>Эпидемиолог, Министерство национальной обороны (MND)</li>
-<li>Военный офицер отдела управления здравоохранением, Armed Forces Medical Command (AFMC)</li>
-<li>Врач по гигиене труда, Armed Forces Capital Hospital (AFCH)</li>
-<li>Врач по гигиене труда, Gyeonggi-do Office of Education</li>
 <li>Заместитель директора, EHS Wellness Care Office, Electronics Industry Safety and Health Center (с мая 2027)</li>
+<li>Врач по гигиене труда, Gyeonggi-do Office of Education</li>
+<li>Врач по гигиене труда, Armed Forces Capital Hospital (AFCH)</li>
+<li>Военный офицер отдела управления здравоохранением, Armed Forces Medical Command (AFMC)</li>
+<li>Эпидемиолог, Министерство национальной обороны (MND)</li>
+<li>Интерн и ординатор (профилактическая медицина), Korea University Medical Center</li>
 </ul>
 <h3>Общественная деятельность</h3>
 <ul>

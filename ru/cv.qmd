@@ -17,11 +17,11 @@ toc-depth: 3
 
 ## Образование
 
-- Научная средняя школа Хансон, Корея
-- **BA (бакалавр)**, социология, экономика (дополнительная специальность), Korea University, Корея
-- **MD (доктор медицины)**, медицина, Korea University, Корея
-- **MPP (магистр государственной политики)**, государственная политика (социальная политика, промышленная политика), KDI School of Public Policy and Management, Корея
 - **PhD (доктор философии)**, общественное здравоохранение (политика здравоохранения), Korea University Graduate School, Корея
+- **MPP (магистр государственной политики)**, государственная политика (социальная политика, промышленная политика), KDI School of Public Policy and Management, Корея
+- **MD (доктор медицины)**, медицина, Korea University, Корея
+- **BA (бакалавр)**, социология, экономика (дополнительная специальность), Korea University, Корея
+- Научная средняя школа Хансон, Корея
 
 ## Опыт работы
 
@@ -31,22 +31,31 @@ toc-depth: 3
 Заместитель директора, EHS Wellness Care Office, Electronics Industry Safety and Health Center (с мая 2027)
 :::
 
+### С ноября 2026
+
+::: {.mk-entry .mk-static .mk-bullet}
+Врач по гигиене труда, Gyeonggi-do Office of Education (Nov 2026–)
+:::
+
 ### Mar 2024–Apr 2027
 
+::: {.mk-entry .mk-static .mk-bullet}
+Врач по гигиене труда, Armed Forces Capital Hospital (AFCH) (Nov 2026–Apr 2027)
+:::
+
 <details class="mk-entry mk-bullet">
-<summary>Офицер по профилактической медицине, Armed Forces Medical Research Institute (AFMRI), MND (May 2024–Apr 2025)</summary>
+<summary>Военный офицер отдела управления здравоохранением, Armed Forces Medical Command (AFMC), MND (May 2025–Apr 2027)</summary>
 
 **Основные обязанности**
 
-- Эпидемиологический надзор за инфекционными заболеваниями и инспекция биобезопасности в вооружённых силах
-- Издание ежемесячного отчёта по инфекционным заболеваниям (Monthly Infectious Disease Report), Armed Forces Medical Research Institute (AFMRI), MND
-- Член институционального комитета по биобезопасности и инспектор по биобезопасности, Armed Forces Medical Research Institute (AFMRI), MND
-- Член комитета по инспекции биобезопасности, Arms Control and Verification Team, MND
+- Издание ежегодного отчёта по военной медицинской статистике (Military Health Statistics Annual Report), Armed Forces Medical Command (AFMC), MND
+- Ежеквартальный анализ использования военных госпиталей и показателей качества, а также разработка предложений по политике
 
 **Научная работа в области профилактической медицины и общественного здравоохранения**
 
-- Поддержка скрининга малярии и прогностическое моделирование на основе климатических факторов среди развёрнутых войск Республики Корея, Armed Forces Medical Research Institute (AFMRI), MND (2025)
-- Подверженность лихорадочным инфекционным заболеваниям среди военнослужащих Республики Корея, развёрнутых в Южном Судане, Armed Forces Medical Command (AFMC), MND (2025)
+- Детерминанты психического здоровья военнослужащих: рабочее время, сменная работа и социальная поддержка, Armed Forces Medical Command (AFMC), MND (2026–2027)
+- Изменения в использовании медицинских услуг в военных госпиталях после кризиса здравоохранения 2024 года, Armed Forces Medical Command (AFMC), MND (2026)
+- Анализ использования медицинских услуг военнослужащими в военных и гражданских госпиталях, Armed Forces Medical Command (AFMC), MND (2025–2026)
 
 </details>
 
@@ -65,39 +74,23 @@ toc-depth: 3
 </details>
 
 <details class="mk-entry mk-bullet">
-<summary>Военный офицер отдела управления здравоохранением, Armed Forces Medical Command (AFMC), MND (May 2025–Apr 2027)</summary>
+<summary>Офицер по профилактической медицине, Armed Forces Medical Research Institute (AFMRI), MND (May 2024–Apr 2025)</summary>
 
 **Основные обязанности**
 
-- Издание ежегодного отчёта по военной медицинской статистике (Military Health Statistics Annual Report), Armed Forces Medical Command (AFMC), MND
-- Ежеквартальный анализ использования военных госпиталей и показателей качества, а также разработка предложений по политике
+- Эпидемиологический надзор за инфекционными заболеваниями и инспекция биобезопасности в вооружённых силах
+- Издание ежемесячного отчёта по инфекционным заболеваниям (Monthly Infectious Disease Report), Armed Forces Medical Research Institute (AFMRI), MND
+- Член институционального комитета по биобезопасности и инспектор по биобезопасности, Armed Forces Medical Research Institute (AFMRI), MND
+- Член комитета по инспекции биобезопасности, Arms Control and Verification Team, MND
 
 **Научная работа в области профилактической медицины и общественного здравоохранения**
 
-- Детерминанты психического здоровья военнослужащих: рабочее время, сменная работа и социальная поддержка, Armed Forces Medical Command (AFMC), MND (2026–2027)
-- Изменения в использовании медицинских услуг в военных госпиталях после кризиса здравоохранения 2024 года, Armed Forces Medical Command (AFMC), MND (2026)
-- Анализ использования медицинских услуг военнослужащими в военных и гражданских госпиталях, Armed Forces Medical Command (AFMC), MND (2025–2026)
+- Поддержка скрининга малярии и прогностическое моделирование на основе климатических факторов среди развёрнутых войск Республики Корея, Armed Forces Medical Research Institute (AFMRI), MND (2025)
+- Подверженность лихорадочным инфекционным заболеваниям среди военнослужащих Республики Корея, развёрнутых в Южном Судане, Armed Forces Medical Command (AFMC), MND (2025)
 
 </details>
-
-::: {.mk-entry .mk-static .mk-bullet}
-Врач по гигиене труда, Armed Forces Capital Hospital (AFCH) (Nov 2026–Apr 2027)
-:::
-
-::: {.mk-entry .mk-static .mk-bullet}
-Врач по гигиене труда, Gyeonggi-do Office of Education (Nov 2026–)
-:::
 
 ### Mar 2020–Feb 2024
-
-<details class="mk-entry mk-bullet">
-<summary>Врач-интерн, Korea University Medical Center (Mar 2020–Feb 2021)</summary>
-
-**Основные обязанности**
-
-Приобрёл клинический опыт в первичной медико-санитарной помощи, неотложной медицине и послеоперационном уходе.
-
-</details>
 
 <details class="mk-entry mk-bullet">
 <summary>Врач-ординатор (профилактическая медицина), Korea University Medical Center (Mar 2021–Feb 2024)</summary>
@@ -123,6 +116,15 @@ toc-depth: 3
 **4. Образование и преподавание**
 
 В качестве ассистента преподавателя в Korea University College of Medicine помогал вести курсы профилактической медицины, медицинского права и клинических факультативов на базе местных сообществ. Организовывал Preventive Medicine Grand Rounds для развития интерактивных форм обучения и укрепления подготовки на уровне аспирантуры.
+
+</details>
+
+<details class="mk-entry mk-bullet">
+<summary>Врач-интерн, Korea University Medical Center (Mar 2020–Feb 2021)</summary>
+
+**Основные обязанности**
+
+Приобрёл клинический опыт в первичной медико-санитарной помощи, неотложной медицине и послеоперационном уходе.
 
 </details>
 
@@ -339,7 +341,7 @@ toc-depth: 3
 
 ### 4. Дискуссант
 
-- **Nov 2026**. «Здоровье для всех: соединяя время и пространство», 15th Future Health Strategy Forum, Ministry of Health and Welfare and Korea Health Promotion Institute (запланировано).
+- **Nov 2026**. «Здоровье для всех: соединяя время и пространство», 15th Future Health Strategy Forum, Ministry of Health and Welfare and Korea Health Promotion Institute.
 - **Oct 2026**. «Производство знаний и обмен ими в цифровую эпоху», 78th Fall Academic Conference, Korean Society for Preventive Medicine (KSPM).
 - **Oct 2026**. «Применение препаратов для лечения ожирения в профилактике заболеваний и укреплении здоровья: доказательная база и направления политики по включению терапии GLP-1 в страховое покрытие», 78th Fall Academic Conference, Korean Society for Preventive Medicine (KSPM).
 - **Jun 2026**. «Институционализация выделенного персонала Physician Assistant и перестройка системы здравоохранения: улучшение условий подготовки ординаторов и обеспечение безопасности пациентов», Academic Conference, Korean Society for Quality in Health Care.

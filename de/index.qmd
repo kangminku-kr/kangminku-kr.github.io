@@ -68,19 +68,19 @@ lang: de
 <div class="mk-profile">
 <h3>Ausbildung</h3>
 <ul>
-<li>Hansung Science High School</li>
-<li>Medizinstudium und Bachelor: Medizin, Soziologie, Volkswirtschaftslehre (Nebenfach), Korea University</li>
-<li>Master of Public Policy (Schwerpunkte Sozialpolitik, Industriepolitik), KDI School of Public Policy and Management</li>
 <li>PhD (Public Health, Schwerpunkt Gesundheitspolitik), Korea University Graduate School</li>
+<li>Master of Public Policy (Schwerpunkte Sozialpolitik, Industriepolitik), KDI School of Public Policy and Management</li>
+<li>Medizinstudium und Bachelor: Medizin, Soziologie, Volkswirtschaftslehre (Nebenfach), Korea University</li>
+<li>Hansung Science High School</li>
 </ul>
 <h3>Positionen</h3>
 <ul>
-<li>Arzt im Praktikum und Assistenzarzt (Präventivmedizin), Korea University Medical Center</li>
-<li>Epidemiologe, Verteidigungsministerium (MND)</li>
-<li>Militäroffizier, Abteilung Gesundheitsversorgungsmanagement, Armed Forces Medical Command (AFMC)</li>
-<li>Betriebsarzt, Armed Forces Capital Hospital (AFCH)</li>
-<li>Betriebsarzt, Gyeonggi-do Office of Education</li>
 <li>Stellvertretender Leiter, EHS Wellness Care Office, Electronics Industry Safety and Health Center (ab Mai 2027)</li>
+<li>Betriebsarzt, Gyeonggi-do Office of Education</li>
+<li>Betriebsarzt, Armed Forces Capital Hospital (AFCH)</li>
+<li>Militäroffizier, Abteilung Gesundheitsversorgungsmanagement, Armed Forces Medical Command (AFMC)</li>
+<li>Epidemiologe, Verteidigungsministerium (MND)</li>
+<li>Arzt im Praktikum und Assistenzarzt (Präventivmedizin), Korea University Medical Center</li>
 </ul>
 <h3>Berufspolitisches Engagement</h3>
 <ul>
