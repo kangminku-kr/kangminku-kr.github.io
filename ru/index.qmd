@@ -68,7 +68,7 @@ lang: ru
 <div class="mk-profile">
 <h3>Образование</h3>
 <ul>
-<li>PhD по общественному здравоохранению (политика здравоохранения), Korea University Graduate School</li>
+<li>PhD по общественному здравоохранению (политика и управление здравоохранением), Korea University Graduate School</li>
 <li>MPP (социальная политика, промышленная политика), KDI School of Public Policy and Management</li>
 <li>MD; BA по социологии, экономике (дополнительная специальность), Korea University</li>
 <li>Научная средняя школа Хансон</li>

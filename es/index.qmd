@@ -68,7 +68,7 @@ lang: es
 <div class="mk-profile">
 <h3>Formación</h3>
 <ul>
-<li>Doctorado (PhD) en Salud Pública (política sanitaria), Korea University Graduate School</li>
+<li>Doctorado (PhD) en Salud Pública (política y gestión sanitarias), Korea University Graduate School</li>
 <li>MPP (política social, política industrial), KDI School of Public Policy and Management</li>
 <li>MD; BA en Sociología, Economía (mención), Korea University</li>
 <li>Escuela Secundaria de Ciencias Hansung</li>

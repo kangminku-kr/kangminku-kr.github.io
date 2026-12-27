@@ -68,7 +68,7 @@ lang: de
 <div class="mk-profile">
 <h3>Ausbildung</h3>
 <ul>
-<li>PhD in Public Health (Gesundheitspolitik), Korea University Graduate School</li>
+<li>PhD in Public Health (Gesundheitspolitik und -management), Korea University Graduate School</li>
 <li>MPP (Sozialpolitik, Industriepolitik), KDI School of Public Policy and Management</li>
 <li>MD; BA in Soziologie, Volkswirtschaftslehre (Nebenfach), Korea University</li>
 <li>Hansung Science High School</li>
