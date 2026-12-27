@@ -22,7 +22,7 @@ toc-depth: 2
   - Research Grant, Korean Intern Resident Union (KIRU)
   - **2027** (KRW 22,500,000/year)
 - **Determinants of Mental Health among Military Personnel: Working Hours, Shift Work, and Social Support**
-  - Commissioned Research Grant, Armed Forces Medical Command (MND)
+  - Commissioned Research Grant, Armed Forces Medical Command (AFMC), MND
   - **2026.03–2027.03** (KRW 6,380,000)
 - **Survey on Perceptions of the Preventive Medicine Residency Training Curriculum among Residents and Specialists**
   - Research Grant, Future Generations Committee, Korean Society for Preventive Medicine
@@ -39,9 +39,9 @@ toc-depth: 2
 - **A Study on Restructuring the Residency Training Environment Evaluation System toward Program- and Outcome-Based Assessment in Korea**
   - Korean Hospital Association (KHA) — **2026–2027**
 - **Changes in Medical Utilization at Military Hospitals Following the 2024 Healthcare Crisis**
-  - Armed Forces Medical Command (MND) — **2026**
+  - Armed Forces Medical Command (AFMC), MND — **2026**
 - **Analysis of Healthcare Utilization of Military Personnel in Military and Civilian Hospitals**
-  - Armed Forces Medical Command (MND) — **2025–2026**
+  - Armed Forces Medical Command (AFMC), MND — **2025–2026**
 - **Improving Infectious Disease Response and Management Capabilities in the Korean Military**
   - Korea Disease Control and Prevention Agency (KDCA) — **2025**
 - **Development of a Roadmap for the Prevention and Management of Health Hazards**
@@ -49,9 +49,9 @@ toc-depth: 2
 - **Malaria Screening Support and Climate-Based Predictive Modeling among Deployed ROK Forces**
   - Armed Forces Medical Research Institute (MND) — **2025**
 - **Exposure to Febrile Infectious Diseases among ROK Forces Deployed in South Sudan**
-  - Armed Forces Medical Command (MND) — **2025**
+  - Armed Forces Medical Command (AFMC), MND — **2025**
 - **A Comprehensive Review for Military Vaccination Policy Decision**
-  - Armed Forces Medical Command (MND) — **2024**
+  - Armed Forces Medical Command (AFMC), MND — **2024**
 
 ## Research Assistant
 

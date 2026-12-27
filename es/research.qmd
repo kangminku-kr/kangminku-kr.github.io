@@ -21,7 +21,7 @@ toc-depth: 2
   - **2022.09–2027.02**
 - **Encuesta sobre las condiciones laborales de los residentes: cohorte abierta nacional de residentes**
   - Subvención de investigación, Korean Intern Resident Union (KIRU)
-  - **2027** (KRW 22,500,000/year)
+  - **2027** (KRW 22,500,000/año)
 - **Determinantes de la salud mental en el personal militar: horas de trabajo, trabajo por turnos y apoyo social**
   - Subvención de investigación por encargo, Armed Forces Medical Command (MND)
   - **2026.03–2027.03** (KRW 6,380,000)
@@ -71,7 +71,7 @@ toc-depth: 2
 - **Encuesta de seroprevalencia y elaboración de directrices preventivas para la fiebre Q en grupos de alto riesgo**
   - Korea Disease Control and Prevention Agency (KDCA) — **2021.11–2022.03**
   - (Administración de la investigación, encuesta seroepidemiológica de campo)
-- **Análisis espacio-temporal de las enfermedades y los factores relacionados con la salud**
+- **Análisis espaciotemporal de las enfermedades y los factores relacionados con la salud**
   - Korea University Medicine — **2021.09–2022.02**
 - **Proyecto de formación y refuerzo en prevención, diagnóstico y análisis de enfermedades infecciosas (KOICA–Tashkent Medical Academy)**
   - Korea International Cooperation Agency (KOICA) — **2021.11–2021.12**

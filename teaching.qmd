@@ -49,7 +49,7 @@ Slides and handouts from lectures I have given, in PDF. Most are in Korean.
 ::: {#lecture-list}
 :::
 
-## Courseworks
+## Proposed Courses
 
 ::: {.mk-courses}
 <details class="mk-cgroup">
@@ -71,7 +71,7 @@ Slides and handouts from lectures I have given, in PDF. Most are in Korean.
   - **Week 1** — Origins and contradictions of Korea's health system: is the National Health Insurance system, expected to face deficits faster than the national pension, sustainable?
   - **Week 2** — Introduction to comparative healthcare systems: international comparison of major systems and health indicators.
   - **Weeks 3–4** — National Health Insurance (financing, risk pooling, fee schedules, payment systems) & Long-Term Care Insurance.
-  - **Week 5** — Healthcare system ①: primary care, chronic-disease management, attending-physician system, integrated care.
+  - **Week 5** — Healthcare system ①: primary care, chronic-disease management, primary care physician (family doctor) system, integrated care.
   - **Week 6** — Healthcare system ②: emergency medicine, pediatrics, obstetrics, critical care ("essential medical services").
   - **Weeks 7–8** — Healthcare system ③: public healthcare, health inequalities, regional healthcare, social policy/environments & health, catastrophic health expenditure.
   - **Week 9** — Healthcare system ④: suicide prevention, public mental health, mental-healthcare system.

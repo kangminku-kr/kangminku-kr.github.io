@@ -10,7 +10,7 @@ toc-depth: 2
 ## Begutachtete Fachartikel
 
 - Park JW, **Kang M**, Kang E, Nam HK, Lee KH, Rhie YJ. Impact of COVID-19 on childhood obesity in South Korea: variations by age and sex. *Journal of Obesity & Metabolic Syndrome*. 2026 Oct 19 [Epub ahead of print, Online-Vorabveröffentlichung]. [doi:10.7570/jomes25054](https://doi.org/10.7570/jomes25054)
-- Lee H, **Kang M**, Lee S, Kim D, Moon J, Yoon C, et al. Improving infectious disease response and management capabilities in the Korean military. *Public Health Weekly Report*. 2026;19(28):1168–1183. (co-first author) [doi:10.56786/PHWR.2026.19.28.3](https://doi.org/10.56786/PHWR.2026.19.28.3)
+- Lee H, **Kang M**, Lee S, Kim D, Moon J, Yoon C, et al. Improving infectious disease response and management capabilities in the Korean military. *Public Health Weekly Report*. 2026;19(28):1168–1183. (geteilte Erstautorschaft) [doi:10.56786/PHWR.2026.19.28.3](https://doi.org/10.56786/PHWR.2026.19.28.3)
 - Cha J, **Kang M**. Impact of South Korea's national gastrointestinal cancer screening programme on incidence and mortality: a population-based difference-in-differences study. *BMJ Open*. 2026;16(4):e112558. [doi:10.1136/bmjopen-2025-112558](https://doi.org/10.1136/bmjopen-2025-112558)
 - Moon D, Kim C, **Kang M**. COVID-19 outcomes in Busan: impact of area-deprivation on infection risk by gender and age. *Journal of the Korean Data Analysis Society*. 2025;27(6):1949–1961. [doi:10.37727/jkdas.2025.27.6.1949](https://doi.org/10.37727/jkdas.2025.27.6.1949)
 - **Kang M**, Choe YJ, Min HS, Kim S, Choe SA. Timely access to secondary pediatric services in Korea: a key to reducing child and adolescent mortality. *Epidemiology and Health*. 2024;46:e2024059. [doi:10.4178/epih.e2024059](https://doi.org/10.4178/epih.e2024059)
@@ -22,13 +22,13 @@ toc-depth: 2
 
 ## Eingereichte Manuskripte
 
-- **Kang M**, Park JY, Seo K, Kim J, Yang JH, Oh Y, et al. Training needs in preventive medicine residency in Korea: two online surveys of physicians with a qualitative follow-up of residents. *Journal of Preventive Medicine and Public Health*. (in Überarbeitung) (co-first & corresponding author)
+- **Kang M**, Park JY, Seo K, Kim J, Yang JH, Oh Y, et al. Training needs in preventive medicine residency in Korea: two online surveys of physicians with a qualitative follow-up of residents. *Journal of Preventive Medicine and Public Health*. (in Überarbeitung) (geteilte Erstautorschaft und Korrespondenzautor)
 - **Kang M**, Moon D, Jeon J, Park J, Choi MH, Kim MH, et al. The unequal impact of the COVID-19 pandemic in Korea: case fatality in residents of long-term care facilities and community dwellers. *BMC Public Health*. (in Begutachtung)
-- **Kang M**, Ki M, Jeong D, Yoon Y, Choi JP, Gil YJ, et al. Working hours, shift work, and depressive symptoms among Republic of Korea Armed Forces personnel and civilian military personnel: an analysis of the Military Health Survey, 2023–2025. *Journal of Korean Medical Science*. (in Begutachtung) (co-corresponding author)
+- **Kang M**, Ki M, Jeong D, Yoon Y, Choi JP, Gil YJ, et al. Working hours, shift work, and depressive symptoms among Republic of Korea Armed Forces personnel and civilian military personnel: an analysis of the Military Health Survey, 2023–2025. *Journal of Korean Medical Science*. (in Begutachtung) (geteilte Korrespondenzautorschaft)
 - Lee C, Lee JH, Kim Y, Go S, Kim D, **Kang M**, et al. Malaria infection or exposure among Republic of Korea UN peacekeeping personnel deployed to South Sudan in 2022. *Travel Medicine and Infectious Disease*. (in Begutachtung)
 - **Kang M**, Kang MY, Lee HE, Cho SS, Ki M. Whose long working hours? Precarious employment as a modifier of the working hours–depression association in a Korean worker cohort. *Social Science & Medicine*. (in Vorbereitung zur Einreichung)
 - **Kang M**, Shin Y, Yang JH, Lee H, Lee H, Park J, et al. Very long working hours, extended-duration work shifts, on-call sleep, and mental health among junior doctors in South Korea: a nationwide cross-sectional study. *Safety and Health at Work*. (in Begutachtung)
-- Lim J, **Kang M**, Yoon Y, Kim H, Ki M. Alcohol use risk and prevalent versus incident suicidal ideation in Korean adults: a national panel study, 2012–2022. *Crisis*. (eingereicht) (co-first author)
+- Lim J, **Kang M**, Yoon Y, Kim H, Ki M. Alcohol use risk and prevalent versus incident suicidal ideation in Korean adults: a national panel study, 2012–2022. *Crisis*. (eingereicht) (geteilte Erstautorschaft)
 
 ## Politikberichte und Kommentare
 

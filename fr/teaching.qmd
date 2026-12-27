@@ -20,12 +20,12 @@ listing:
   filter-ui: false
 ---
 
-> **Introduction** — [What is preventive medicine?](../teaching-prevmed.qmd)\
+> **Introduction** — [Qu'est-ce que la médecine préventive ?](../teaching-prevmed.qmd)\
 > Plan des contenus essentiels de la spécialité, d'après l'American Board of Preventive Medicine (en anglais).
 
 ## Expérience d'enseignement
 
-**Assistant d'enseignement** — Korea University College of Medicine (Mar 2021–Feb 2024)
+**Assistant d'enseignement** — Korea University College of Medicine (mars 2021–févr. 2024)
 
 - Médecine préventive I et II
 - Stage de médecine communautaire
@@ -33,14 +33,14 @@ listing:
 
 **Appui aux travaux pratiques**
 
-- Communication lors d'incidents liés à la sécurité des patients (PBL) — Armed Forces Medical Command (Sep 2025)
-- Épidémiologie de terrain fondée sur des cas (PBL) — Air Force HQ & Navy HQ (Sep 2025)
-- Soins abordables — Seoul National University College of Medicine (Feb 2023)
+- Communication lors d'incidents liés à la sécurité des patients (PBL) — Armed Forces Medical Command (sept. 2025)
+- Épidémiologie de terrain fondée sur des cas (PBL) — Air Force HQ & Navy HQ (sept. 2025)
+- Soins abordables — Seoul National University College of Medicine (févr. 2023)
 
 **Mentorat**
 
-- Mentorat de cycle supérieur pour les étudiants internationaux — Korea University (Feb 2022–May 2022)
-- Mentorat de recherche pour les étudiants — Korea University College of Medicine (Mar 2021–Feb 2022)
+- Mentorat de cycle supérieur pour les étudiants internationaux — Korea University (févr. 2022–mai 2022)
+- Mentorat de recherche pour les étudiants — Korea University College of Medicine (mars 2021–févr. 2022)
 
 ## Supports de cours
 

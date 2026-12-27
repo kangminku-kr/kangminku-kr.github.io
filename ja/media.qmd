@@ -23,7 +23,7 @@ lang: ja
 ### 学術研究
 
 - [Doctors News (2026). 高麗大学校医科大学大学院生の Minku Kang、軍陣医学・予防医学の学術賞を受賞](https://www.doctorsnews.co.kr/news/articleView.html?idxno=200331) [受賞]{.mk-tag}
-- [Medigate News (2022). 高麗大学校医科大学の Minku Kang 専攻医、「コロナ学生論文公募展」で優秀論文賞を受賞](https://medigatenews.com/news/2156887299) [受賞]{.mk-tag}
+- [Medigate News (2022). 高麗大学校医科大学の Minku Kang 専攻医、「コロナ学生論文コンテスト」で優秀論文賞を受賞](https://medigatenews.com/news/2156887299) [受賞]{.mk-tag}
 
 ### 政策活動
 

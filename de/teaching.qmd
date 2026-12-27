@@ -25,7 +25,7 @@ listing:
 
 ## Lehrerfahrung
 
-**Lehrassistent** — Korea University College of Medicine (Mar 2021–Feb 2024)
+**Lehrassistent** — Korea University College of Medicine (März 2021–Feb. 2024)
 
 - Präventivmedizin I und II
 - Blockpraktikum Gemeindemedizin
@@ -33,14 +33,14 @@ listing:
 
 **Unterstützung bei praktischen Übungen**
 
-- Kommunikation bei Patientensicherheitsvorfällen (PBL) — Armed Forces Medical Command (Sep 2025)
-- Fallbasierte Feldepidemiologie (PBL) — Air Force HQ & Navy HQ (Sep 2025)
-- Bezahlbare Gesundheitsversorgung — Seoul National University College of Medicine (Feb 2023)
+- Kommunikation bei Patientensicherheitsvorfällen (PBL) — Armed Forces Medical Command (Sept. 2025)
+- Fallbasierte Feldepidemiologie (PBL) — Air Force HQ & Navy HQ (Sept. 2025)
+- Bezahlbare Gesundheitsversorgung — Seoul National University College of Medicine (Feb. 2023)
 
 **Mentoring**
 
-- Graduiertenmentoring für internationale Studierende — Korea University (Feb 2022–May 2022)
-- Mentoring studentischer Forschung — Korea University College of Medicine (Mar 2021–Feb 2022)
+- Graduiertenmentoring für internationale Studierende — Korea University (Feb. 2022–Mai 2022)
+- Mentoring studentischer Forschung — Korea University College of Medicine (März 2021–Feb. 2022)
 
 ## Vorlesungsmaterialien
 
@@ -64,7 +64,7 @@ Folien und Handouts meiner Vorlesungen als PDF. Die meisten sind auf Koreanisch.
   <details class="c-more">
   <summary>Zielgruppe, Schwerpunkte, Lehrplan (Wochen 1–16)</summary>
 
-  *Zielgruppe:* Graduierte und Fachkräfte im Gesundheitswesen.
+  *Zielgruppe:* Studierende im Graduiertenstudium und Fachkräfte im Gesundheitswesen.
 
   *Schwerpunkte:* Ursprünge des koreanischen Gesundheitssystems, nationale Krankenversicherung und Langzeitpflege, Primärversorgung und Management chronischer Erkrankungen, essenzielle medizinische Leistungen, Public Health und gesundheitliche Ungleichheiten, öffentliche psychische Gesundheit, Katastrophenschutz, Personalpolitik im Gesundheitswesen sowie der gesetzgeberische Politikprozess.
 

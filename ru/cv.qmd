@@ -13,7 +13,7 @@ toc-depth: 3
 
 ## Области научных интересов
 
-Психическое здоровье на рабочем месте, Социальные детерминанты здоровья, Медицина местных сообществ, Кадры здравоохранения, Системы здравоохранения
+Психическое здоровье на рабочем месте, социальные детерминанты здоровья, медицина местных сообществ, кадры здравоохранения, системы здравоохранения
 
 ## Образование
 
@@ -34,17 +34,17 @@ toc-depth: 3
 ### С ноября 2026
 
 ::: {.mk-entry .mk-static .mk-bullet}
-Врач по гигиене труда, Gyeonggi-do Office of Education (Nov 2026–)
+Врач по гигиене труда, Gyeonggi-do Office of Education (нояб. 2026–)
 :::
 
-### Mar 2024–Apr 2027
+### Март 2024–апр. 2027
 
 ::: {.mk-entry .mk-static .mk-bullet}
-Врач по гигиене труда, Armed Forces Capital Hospital (AFCH) (Nov 2026–Apr 2027)
+Врач по гигиене труда, Armed Forces Capital Hospital (AFCH) (нояб. 2026–апр. 2027)
 :::
 
 <details class="mk-entry mk-bullet">
-<summary>Военный офицер отдела управления здравоохранением, Armed Forces Medical Command (AFMC), MND (May 2025–Apr 2027)</summary>
+<summary>Офицер отдела управления здравоохранением, Armed Forces Medical Command (AFMC), MND (май 2025–апр. 2027)</summary>
 
 **Основные обязанности**
 
@@ -60,7 +60,7 @@ toc-depth: 3
 </details>
 
 <details class="mk-entry mk-bullet">
-<summary>Эпидемиолог, Министерство национальной обороны (MND) (May 2024–Apr 2027)</summary>
+<summary>Эпидемиолог, Министерство национальной обороны (MND) (май 2024–апр. 2027)</summary>
 
 **Обучение**
 
@@ -74,7 +74,7 @@ toc-depth: 3
 </details>
 
 <details class="mk-entry mk-bullet">
-<summary>Офицер по профилактической медицине, Armed Forces Medical Research Institute (AFMRI), MND (May 2024–Apr 2025)</summary>
+<summary>Офицер по профилактической медицине, Armed Forces Medical Research Institute (AFMRI), MND (май 2024–апр. 2025)</summary>
 
 **Основные обязанности**
 
@@ -90,10 +90,10 @@ toc-depth: 3
 
 </details>
 
-### Mar 2020–Feb 2024
+### Март 2020–февр. 2024
 
 <details class="mk-entry mk-bullet">
-<summary>Врач-ординатор (профилактическая медицина), Korea University Medical Center (Mar 2021–Feb 2024)</summary>
+<summary>Врач-ординатор (профилактическая медицина), Korea University Medical Center (март 2021–февр. 2024)</summary>
 
 **Основные обязанности**
 
@@ -101,17 +101,17 @@ toc-depth: 3
 
 Участвовал в национальных инициативах по укреплению здоровья и профилактике заболеваний, уделяя особое внимание программам охраны здоровья на рабочем месте и эпидемиологическому надзору. Обеспечивал проведение медицинских осмотров для Livestock Health Control Association (2022) и предложил реформу 36-часового режима непрерывного дежурства для врачей-ординаторов (2023). Во время прикомандирования к National Center for Mental Health (NCMH) (2023) приобрёл практический опыт в сфере национальной политики и программ помощи в области психического здоровья.
 
-Прикомандирование: Center for Mental Health Services, National Center for Mental Health (NCMH), Jan 2023–Feb 2023.
+Прикомандирование: Center for Mental Health Services, National Center for Mental Health (NCMH), янв. 2023–февр. 2023.
 
 **2. Научная работа в области профилактической медицины и общественного здравоохранения**
 
-Исследую социальные детерминанты здоровья, общественное психическое здоровье и благополучие на рабочем месте. Руководил исследованиями и участвовал в проектах, посвящённых рабочему времени врачей-ординаторов, COVID-19 и справедливости в отношении здоровья, а также пространственно-временному анализу заболеваний. Представлял работы на конференциях Korean Society for Preventive Medicine (KSPM), KAHPM и KAMS.
+Исследовал социальные детерминанты здоровья, общественное психическое здоровье и благополучие на рабочем месте. Руководил исследованиями и участвовал в проектах, посвящённых рабочему времени врачей-ординаторов, COVID-19 и справедливости в отношении здоровья, а также пространственно-временному анализу заболеваний. Представлял работы на конференциях Korean Society for Preventive Medicine (KSPM), KAHPM и KAMS.
 
 **3. Общая клиническая практика**
 
 Во время пандемии COVID-19 работал лечащим врачом в Community Treatment Center в Сеуле (2022).
 
-Врач (неполный рабочий день), COVID-19 Community Treatment Center, Seoul Metropolitan Government, Jan 2022–Jun 2022.
+Врач (неполный рабочий день), COVID-19 Community Treatment Center, Seoul Metropolitan Government, янв. 2022–июнь 2022.
 
 **4. Образование и преподавание**
 
@@ -120,7 +120,7 @@ toc-depth: 3
 </details>
 
 <details class="mk-entry mk-bullet">
-<summary>Врач-интерн, Korea University Medical Center (Mar 2020–Feb 2021)</summary>
+<summary>Врач-интерн, Korea University Medical Center (март 2020–февр. 2021)</summary>
 
 **Основные обязанности**
 
@@ -128,10 +128,10 @@ toc-depth: 3
 
 </details>
 
-### Feb 2018–Feb 2020
+### Февр. 2018–февр. 2020
 
 <details class="mk-entry mk-bullet">
-<summary><strong>Feb 2018–Feb 2020</strong> | Владелец и директор (индивидуальный предприниматель), Woosadan Studio, многофункциональное культурное пространство</summary>
+<summary><strong>февр. 2018–февр. 2020</strong> | Владелец и директор (индивидуальный предприниматель), Woosadan Studio, многофункциональное культурное пространство</summary>
 
 **Основные проекты**
 
@@ -143,14 +143,14 @@ toc-depth: 3
 
 ## Награды и почётные звания
 
-- Премия молодого исследователя, Korean Society for Preventive Medicine (KSPM) (Oct 2026)
-- Научная премия, Korean Military Medical Association, 57th Conference on Military Medicine (Sep 2026)
-- Удостоен благодарности командующего Armed Forces Medical Command (AFMC), Republic of Korea (Jun 2026)
-- Премия имени Kang Sang-ho (премия за лучший постер), Korean Society for Equity in Health (KSEH) (May 2026)
-- Премия за лучший устный доклад, Korean Society for Preventive Medicine (KSPM) (Oct 2025)
-- Премия имени Kim Il-ho, Korean Intern Resident Association (KIRA) (Dec 2023)
-- Удостоен благодарности Minister of Health and Welfare, Republic of Korea (Apr 2023)
-- Премия за выдающуюся статью, COVID-19 Student Paper Contest, Institute of Health and Environment, Seoul National University (Dec 2022)
+- Премия молодого исследователя, Korean Society for Preventive Medicine (KSPM) (окт. 2026)
+- Научная премия, Korean Military Medical Association, 57th Conference on Military Medicine (сент. 2026)
+- Удостоен благодарности командующего Armed Forces Medical Command (AFMC), Republic of Korea (июнь 2026)
+- Премия имени Kang Sang-ho (премия за лучший постер), Korean Society for Equity in Health (KSEH) (май 2026)
+- Премия за лучший устный доклад, Korean Society for Preventive Medicine (KSPM) (окт. 2025)
+- Премия имени Kim Il-ho, Korean Intern Resident Association (KIRA) (дек. 2023)
+- Удостоен благодарности Minister of Health and Welfare, Republic of Korea (апр. 2023)
+- Премия за выдающуюся статью, COVID-19 Student Paper Contest, Institute of Health and Environment, Seoul National University (дек. 2022)
 
 ## Исследования и публикации
 
@@ -238,46 +238,46 @@ toc-depth: 3
 ## Профессиональные организации
 
 <details class="mk-entry">
-<summary><span class="mk-e-name">Korean Association of Preventive Medicine Physicians (KAPMP)</span> <span class="mk-e-role">Вице-президент; член-учредитель</span> <span class="mk-e-when">(Oct 2025–настоящее время)</span></summary>
+<summary><span class="mk-e-name">Korean Association of Preventive Medicine Physicians (KAPMP)</span> <span class="mk-e-role">Вице-президент; член-учредитель</span> <span class="mk-e-when">(окт. 2025–настоящее время)</span></summary>
 
 **Основные обязанности**
 
 - Курирует внешние связи, организационное управление и вопросы политики здравоохранения ассоциации.
-- Представил доклад «Preparatory Survey for the Founding of the Korean Association of Preventive Medicine Physicians: Where Do Preventive Medicine Specialists Stand Today?» на 77th Fall Academic Conference of the Korean Society for Preventive Medicine (KSPM), Oct 2025.
+- Представил доклад «Preparatory Survey for the Founding of the Korean Association of Preventive Medicine Physicians: Where Do Preventive Medicine Specialists Stand Today?» на 77th Fall Academic Conference of the Korean Society for Preventive Medicine (KSPM), окт. 2025.
 
 </details>
 
 ::: {.mk-entry .mk-static}
-[Korean Intern Resident Union (KIRU)]{.mk-e-name} [Советник по политике]{.mk-e-role} [(Sep 2025–настоящее время)]{.mk-e-when}
+[Korean Intern Resident Union (KIRU)]{.mk-e-name} [Советник по политике]{.mk-e-role} [(сент. 2025–настоящее время)]{.mk-e-when}
 :::
 
 <details class="mk-entry">
-<summary><span class="mk-e-name">Korean Intern Resident Association (KIRA)</span> <span class="mk-e-role">Президент</span> <span class="mk-e-when">(Sep 2022–Aug 2023)</span></summary>
+<summary><span class="mk-e-name">Korean Intern Resident Association (KIRA)</span> <span class="mk-e-role">Президент</span> <span class="mk-e-when">(сент. 2022–авг. 2023)</span></summary>
 
 **Основные обязанности и должности**
 
 - Главный исследователь, «Исследование по реформированию системы 36-часовых непрерывных дежурств для врачей-интернов и ординаторов»
 - Главный исследователь, 2022 Korean Intern Resident Survey
-- Советник по политике (Sep 2023–Feb 2024)
-- Вице-президент (Sep 2021–Aug 2022)
+- Советник по политике (сент. 2023–февр. 2024)
+- Вице-президент (сент. 2021–авг. 2022)
 - Ведущий координатор буклета политических предложений KIRA к 20-м президентским выборам
 
 </details>
 
 <details class="mk-entry">
-<summary><span class="mk-e-name">Korean Medical Association (KMA)</span> <span class="mk-e-role">Директор по политике</span> <span class="mk-e-when">(Sep 2022–Aug 2023)</span></summary>
+<summary><span class="mk-e-name">Korean Medical Association (KMA)</span> <span class="mk-e-role">Директор по политике</span> <span class="mk-e-when">(сент. 2022–авг. 2023)</span></summary>
 
 **Основные должности и обучение**
 
-- Делегат, KMA National Assembly (Sep 2021–Aug 2022)
-- Делегат, Seoul Medical Association (Nov 2022–Oct 2023)
-- Член, Special Committee on Community Care (Sep 2023–Feb 2024)
-- Член, Steering Committee, Research Institute for Healthcare Policy (RIHP) (Sep 2021–Aug 2023)
-- Заместитель председателя, Special Committee on Eradicating Unlicensed Medical Practice (Sep 2022–Aug 2023)
-- Член, Member Rights Committee (Sep 2022–Aug 2023)
-- Член, Healthcare and Medical Policy Division, KMA Policy Committee (Sep 2021–Aug 2023)
-- Завершение продвинутого курса по политике здравоохранения, Korean Medical Association (KMA) (May 2023–Oct 2023)
-- Завершение Health Policy Academy for Junior Doctors (Jan 2024–Feb 2024)
+- Делегат, KMA National Assembly (сент. 2021–авг. 2022)
+- Делегат, Seoul Medical Association (нояб. 2022–окт. 2023)
+- Член, Special Committee on Community Care (сент. 2023–февр. 2024)
+- Член, Steering Committee, Research Institute for Healthcare Policy (RIHP) (сент. 2021–авг. 2023)
+- Заместитель председателя, Special Committee on Eradicating Unlicensed Medical Practice (сент. 2022–авг. 2023)
+- Член, Member Rights Committee (сент. 2022–авг. 2023)
+- Член, Healthcare and Medical Policy Division, KMA Policy Committee (сент. 2021–авг. 2023)
+- Завершение продвинутого курса по политике здравоохранения, Korean Medical Association (KMA) (май 2023–окт. 2023)
+- Завершение Health Policy Academy for Junior Doctors (янв. 2024–февр. 2024)
 
 </details>
 
@@ -295,77 +295,77 @@ toc-depth: 3
 
 ### 1. Доклады на конференциях и семинарах
 
-- **Jun 2027**. Докладчик (устный доклад), «Whose long hours? Precarious employment as a modifier of the working hours–depression association in a Korean worker cohort», 34th World Congress, International Association for Suicide Prevention (IASP) (запланировано).
-- **Jun 2027**. Докладчик (устный доклад), «Extreme work schedules and mental health among junior doctors in South Korea: a nationwide cross-sectional study of weekly hours, ≥24-hour consecutive shifts and on-call sleep duration», 34th World Congress, International Association for Suicide Prevention (IASP) (запланировано).
-- **Jun 2027**. Докладчик (постер), «Working hours, shift work, and depressive symptoms among Republic of Korea Armed Forces personnel and civilian military personnel: an analysis of the Military Health Survey, 2023–2025», 34th World Congress, International Association for Suicide Prevention (IASP) (запланировано).
-- **Jun 2027**. Докладчик (постер), «Alcohol drinking and suicidal ideation among the general population: cross-sectional and longitudinal analyses of a national panel, 2011–2022», 34th World Congress, International Association for Suicide Prevention (IASP) (запланировано).
-- **Jun 2027**. Докладчик (постер), «Why is precarious employment less strongly associated with depressive symptoms among women? Household earner position and measurement in a 13-wave Korean panel», 34th World Congress, International Association for Suicide Prevention (IASP) (запланировано).
-- **May 2027**. Докладчик (устный доклад), «Whose long working hours? Precarious employment as a modifier of the working hours–depression association in a Korean worker cohort», EPICOH 2027 Early Career Conference, International Commission on Occupational Health (ICOH) (запланировано).
-- **May 2027**. Докладчик (устный доклад), «Very long weekly working hours combined with frequent >24-hour shifts and mental health among junior doctors in South Korea: a nationwide cross-sectional study», EPICOH 2027 Early Career Conference, International Commission on Occupational Health (ICOH) (запланировано).
-- **Nov 2026**. Докладчик (постер), «Экстремальные режимы работы и психическое здоровье молодых врачей в Южной Корее: общенациональное поперечное исследование недельной продолжительности работы, дежурств продолжительностью более 24 часов и сна во время дежурств», 76th Fall Academic Conference, Korean Society of Occupational and Environmental Medicine (KSOEM).
-- **Nov 2026**. Докладчик (постер), «Рабочее время, сменная работа и депрессия среди военнослужащих Вооружённых сил Республики Корея: повторный поперечный анализ Military Health Survey, 2023–2025», 76th Fall Academic Conference, Korean Society of Occupational and Environmental Medicine (KSOEM).
-- **Oct 2026**. Докладчик (устный доклад), «Рабочее время, сменная работа и депрессия среди военнослужащих Вооружённых сил Республики Корея: повторный поперечный анализ Military Health Survey, 2023–2025», 78th Fall Academic Conference, Korean Society for Preventive Medicine (KSPM).
-- **Oct 2026**. Докладчик (устный доклад), «Первые результаты опроса ординаторов и специалистов о восприятии программы подготовки», 78th Fall Academic Conference, Korean Society for Preventive Medicine (KSPM).
-- **Oct 2026**. Докладчик (устный доклад), «Чьи долгие часы? Неустойчивая занятость как модификатор связи между продолжительностью рабочего времени и депрессией в когорте корейских работников», 78th Fall Academic Conference, Korean Society for Preventive Medicine (KSPM).
-- **Oct 2026**. Докладчик (устный доклад), «Экстремальные режимы работы и психическое здоровье молодых врачей в Южной Корее: общенациональное поперечное исследование недельной продолжительности работы, дежурств продолжительностью более 24 часов и сна во время дежурств», 78th Fall Academic Conference, Korean Society for Preventive Medicine (KSPM).
-- **Sep 2026**. Докладчик (устный доклад), «Введение в исследования по усилению потенциала реагирования на инфекционные заболевания и управления ими в вооружённых силах», 57th Conference on Military Medicine.
-- **Sep 2026**. Докладчик (устный доклад), «Детерминанты психического здоровья военнослужащих», 57th Conference on Military Medicine.
-- **May 2026**. Докладчик (постер), «Связь между рабочим временем и депрессией среди корейских военнослужащих: повторный поперечный анализ Military Health Survey (2023–2025)», 2026 Spring Conference of the Korean Society for Equity in Health (KSEH).
-- **Apr 2026**. Докладчик (устный доклад), «Экстремальный труд, депрессивные симптомы и суицидальные мысли среди корейских ординаторов: рабочее время, последовательные смены и депривация сна во время дежурств по вызову», 2026 Spring Conference of the Academy of Critical Health Policy.
-- **Oct 2025**. Докладчик (устный доклад), «Подготовительный опрос к созданию Korean Association of Preventive Medicine Physicians: где сегодня находятся специалисты по профилактической медицине?», 77th Fall Academic Conference, Korean Society for Preventive Medicine (KSPM).
-- **Oct 2025**. Докладчик (устный доклад), «Сложные связи между употреблением алкоголя и суицидальными мыслями в Южной Корее: поперечный и продольный анализ национальной панели, 2011–2022», 77th Fall Academic Conference, Korean Society for Preventive Medicine (KSPM).
-- **Nov 2023**. Докладчик (постер), «Неравное воздействие пандемии COVID-19: летальность среди проживающих в учреждениях длительного ухода и жителей местных сообществ, Корея», APHA 2023 Annual Meeting and Expo.
-- **Oct 2023**. Докладчик (устный доклад), «Гендерное неравенство в психическом здоровье во время пандемии COVID-19: различия между городскими и негородскими районами», 3rd Joint Academic Conference of Five Academic Societies on Identifying and Reducing Regional Health Inequalities.
-- **Jul 2023**. Докладчик (устный доклад), «COVID-19 и неравенство в здоровье», Preventive Medicine Grand Rounds, Department of Preventive Medicine, Korea University College of Medicine.
-- **Oct 2022**. Докладчик (постер), «Неравенство в заболеваемости и смертности от сердечно-сосудистых заболеваний: 10-летнее национальное репрезентативное когортное наблюдение», 74th Fall Academic Conference, Korean Society for Preventive Medicine (KSPM).
-- **Dec 2021**. Докладчик (устный доклад), «Государство всеобщего благосостояния, социальная политика и здоровье», Preventive Medicine Grand Rounds, Department of Preventive Medicine, Korea University College of Medicine.
-- **Oct 2021**. Докладчик (устный доклад), «COVID-19 и психическое здоровье: неравенство по возрасту, полу и региону на основе общенациональных данных за 2015–2020», 73rd Fall Academic Conference, Korean Society for Preventive Medicine (KSPM).
+- **Июнь 2027**. Докладчик (устный доклад), «Whose long hours? Precarious employment as a modifier of the working hours–depression association in a Korean worker cohort», 34th World Congress, International Association for Suicide Prevention (IASP) (запланировано).
+- **Июнь 2027**. Докладчик (устный доклад), «Extreme work schedules and mental health among junior doctors in South Korea: a nationwide cross-sectional study of weekly hours, ≥24-hour consecutive shifts and on-call sleep duration», 34th World Congress, International Association for Suicide Prevention (IASP) (запланировано).
+- **Июнь 2027**. Докладчик (постер), «Working hours, shift work, and depressive symptoms among Republic of Korea Armed Forces personnel and civilian military personnel: an analysis of the Military Health Survey, 2023–2025», 34th World Congress, International Association for Suicide Prevention (IASP) (запланировано).
+- **Июнь 2027**. Докладчик (постер), «Alcohol drinking and suicidal ideation among the general population: cross-sectional and longitudinal analyses of a national panel, 2011–2022», 34th World Congress, International Association for Suicide Prevention (IASP) (запланировано).
+- **Июнь 2027**. Докладчик (постер), «Why is precarious employment less strongly associated with depressive symptoms among women? Household earner position and measurement in a 13-wave Korean panel», 34th World Congress, International Association for Suicide Prevention (IASP) (запланировано).
+- **Май 2027**. Докладчик (устный доклад), «Whose long working hours? Precarious employment as a modifier of the working hours–depression association in a Korean worker cohort», EPICOH 2027 Early Career Conference, International Commission on Occupational Health (ICOH) (запланировано).
+- **Май 2027**. Докладчик (устный доклад), «Very long weekly working hours combined with frequent >24-hour shifts and mental health among junior doctors in South Korea: a nationwide cross-sectional study», EPICOH 2027 Early Career Conference, International Commission on Occupational Health (ICOH) (запланировано).
+- **Нояб. 2026**. Докладчик (постер), «Экстремальные режимы работы и психическое здоровье молодых врачей в Южной Корее: общенациональное поперечное исследование недельной продолжительности работы, дежурств продолжительностью более 24 часов и сна во время дежурств», 76th Fall Academic Conference, Korean Society of Occupational and Environmental Medicine (KSOEM).
+- **Нояб. 2026**. Докладчик (постер), «Рабочее время, сменная работа и депрессия среди военнослужащих Вооружённых сил Республики Корея: повторный поперечный анализ Military Health Survey, 2023–2025», 76th Fall Academic Conference, Korean Society of Occupational and Environmental Medicine (KSOEM).
+- **Окт. 2026**. Докладчик (устный доклад), «Рабочее время, сменная работа и депрессия среди военнослужащих Вооружённых сил Республики Корея: повторный поперечный анализ Military Health Survey, 2023–2025», 78th Fall Academic Conference, Korean Society for Preventive Medicine (KSPM).
+- **Окт. 2026**. Докладчик (устный доклад), «Первые результаты опроса ординаторов и специалистов о восприятии программы подготовки», 78th Fall Academic Conference, Korean Society for Preventive Medicine (KSPM).
+- **Окт. 2026**. Докладчик (устный доклад), «Чьи долгие часы? Неустойчивая занятость как модификатор связи между продолжительностью рабочего времени и депрессией в когорте корейских работников», 78th Fall Academic Conference, Korean Society for Preventive Medicine (KSPM).
+- **Окт. 2026**. Докладчик (устный доклад), «Экстремальные режимы работы и психическое здоровье молодых врачей в Южной Корее: общенациональное поперечное исследование недельной продолжительности работы, дежурств продолжительностью более 24 часов и сна во время дежурств», 78th Fall Academic Conference, Korean Society for Preventive Medicine (KSPM).
+- **Сент. 2026**. Докладчик (устный доклад), «Введение в исследования по усилению потенциала реагирования на инфекционные заболевания и управления ими в вооружённых силах», 57th Conference on Military Medicine.
+- **Сент. 2026**. Докладчик (устный доклад), «Детерминанты психического здоровья военнослужащих», 57th Conference on Military Medicine.
+- **Май 2026**. Докладчик (постер), «Связь между рабочим временем и депрессией среди корейских военнослужащих: повторный поперечный анализ Military Health Survey (2023–2025)», 2026 Spring Conference of the Korean Society for Equity in Health (KSEH).
+- **Апр. 2026**. Докладчик (устный доклад), «Экстремальный труд, депрессивные симптомы и суицидальные мысли среди корейских ординаторов: рабочее время, последовательные смены и депривация сна во время дежурств по вызову», 2026 Spring Conference of the Academy of Critical Health Policy.
+- **Окт. 2025**. Докладчик (устный доклад), «Подготовительный опрос к созданию Korean Association of Preventive Medicine Physicians: где сегодня находятся специалисты по профилактической медицине?», 77th Fall Academic Conference, Korean Society for Preventive Medicine (KSPM).
+- **Окт. 2025**. Докладчик (устный доклад), «Сложные связи между употреблением алкоголя и суицидальными мыслями в Южной Корее: поперечный и продольный анализ национальной панели, 2011–2022», 77th Fall Academic Conference, Korean Society for Preventive Medicine (KSPM).
+- **Нояб. 2023**. Докладчик (постер), «Неравное воздействие пандемии COVID-19: летальность среди проживающих в учреждениях длительного ухода и жителей местных сообществ, Корея», APHA 2023 Annual Meeting and Expo.
+- **Окт. 2023**. Докладчик (устный доклад), «Гендерное неравенство в психическом здоровье во время пандемии COVID-19: различия между городскими и негородскими районами», 3rd Joint Academic Conference of Five Academic Societies on Identifying and Reducing Regional Health Inequalities.
+- **Июль 2023**. Докладчик (устный доклад), «COVID-19 и неравенство в здоровье», Preventive Medicine Grand Rounds, Department of Preventive Medicine, Korea University College of Medicine.
+- **Окт. 2022**. Докладчик (постер), «Неравенство в заболеваемости и смертности от сердечно-сосудистых заболеваний: 10-летнее национальное репрезентативное когортное наблюдение», 74th Fall Academic Conference, Korean Society for Preventive Medicine (KSPM).
+- **Дек. 2021**. Докладчик (устный доклад), «Государство всеобщего благосостояния, социальная политика и здоровье», Preventive Medicine Grand Rounds, Department of Preventive Medicine, Korea University College of Medicine.
+- **Окт. 2021**. Докладчик (устный доклад), «COVID-19 и психическое здоровье: неравенство по возрасту, полу и региону на основе общенациональных данных за 2015–2020», 73rd Fall Academic Conference, Korean Society for Preventive Medicine (KSPM).
 
 ### 2. Приглашённые лекции
 
-- **Aug 2026**. Приглашённый докладчик, «Рабочее время, сменная работа в разных профессиях и психическое здоровье: эпидемиологическое исследование (обобщение трёх исследований)», Seminar on Expanding the National Bio Big Data: Environmental Exposure and Occupational Health Research (Department of Preventive Medicine, Yonsei University College of Medicine).
-- **Apr 2026**. Лектор, «Проблемы и направления реформирования действующей системы интернатуры», Korean Healthcare Policy School.
-- **Nov 2025**. Лектор, «После возвращения ординаторов: куда должна двигаться политика улучшения условий труда ординаторов?», 42nd Online Comprehensive Academic Conference, Korean Medical Association (KMA).
-- **Feb 2025**. Лектор, «Обзор вакцинации против оспы», Korea Armed Forces Nursing Academy.
-- **Oct 2024**. Лектор, «Обзор вакцинации против оспы», Armed Forces Medical Research Institute (AFMRI).
-- **Feb 2023**. Лектор, «Выбор карьеры для начинающих врачей», Korean Medical Association (KMA).
+- **Авг. 2026**. Приглашённый докладчик, «Рабочее время, сменная работа в разных профессиях и психическое здоровье: эпидемиологическое исследование (обобщение трёх исследований)», Seminar on Expanding the National Bio Big Data: Environmental Exposure and Occupational Health Research (Department of Preventive Medicine, Yonsei University College of Medicine).
+- **Апр. 2026**. Лектор, «Проблемы и направления реформирования действующей системы интернатуры», Korean Healthcare Policy School.
+- **Нояб. 2025**. Лектор, «После возвращения ординаторов: куда должна двигаться политика улучшения условий труда ординаторов?», 42nd Online Comprehensive Academic Conference, Korean Medical Association (KMA).
+- **Февр. 2025**. Лектор, «Обзор вакцинации против оспы», Korea Armed Forces Nursing Academy.
+- **Окт. 2024**. Лектор, «Обзор вакцинации против оспы», Armed Forces Medical Research Institute (AFMRI).
+- **Февр. 2023**. Лектор, «Выбор карьеры для начинающих врачей», Korean Medical Association (KMA).
 
 ### 3. Политические форумы и выступления перед государственными органами
 
-- **Nov 2023**. Докладчик, «Направления реформирования норм рабочего времени ординаторов», Subcommittee on Physician Workforce, Healthcare Policy Deliberation Committee, Ministry of Health and Welfare.
-- **Sep 2023**. Докладчик, «Направления реформирования системы ординатуры», Taskforce on Residency Training System Reform, Ministry of Health and Welfare.
-- **Jul 2023**. Докладчик, «Ключевые вопросы политики, связанные с системой Physician Assistant», Consultative Body for Improving the Physician Assistant System, Ministry of Health and Welfare.
-- **Apr 2023**. Докладчик, «Сокращение рабочего времени ординаторов и ограничение непрерывного дежурства до 24 часов», Парламентский форум, организованный депутатом Shin Hyun-young.
-- **Jan 2023**. Докладчик, «Интеграция врачебной профессии», KMA Policy Workshop, Korean Medical Association (KMA).
-- **Oct 2022**. Докладчик, «Сокращение рабочего времени ординаторов и ограничение непрерывного дежурства до 24 часов», World Medical Association – Junior Doctors Network (WMA-JDN).
+- **Нояб. 2023**. Докладчик, «Направления реформирования норм рабочего времени ординаторов», Subcommittee on Physician Workforce, Healthcare Policy Deliberation Committee, Ministry of Health and Welfare.
+- **Сент. 2023**. Докладчик, «Направления реформирования системы ординатуры», Taskforce on Residency Training System Reform, Ministry of Health and Welfare.
+- **Июль 2023**. Докладчик, «Ключевые вопросы политики, связанные с системой Physician Assistant», Consultative Body for Improving the Physician Assistant System, Ministry of Health and Welfare.
+- **Апр. 2023**. Докладчик, «Сокращение рабочего времени ординаторов и ограничение непрерывного дежурства до 24 часов», Парламентский форум, организованный депутатом Shin Hyun-young.
+- **Янв. 2023**. Докладчик, «Интеграция врачебной профессии», KMA Policy Workshop, Korean Medical Association (KMA).
+- **Окт. 2022**. Докладчик, «Сокращение рабочего времени ординаторов и ограничение непрерывного дежурства до 24 часов», World Medical Association – Junior Doctors Network (WMA-JDN).
 
 ### 4. Дискуссант
 
-- **Nov 2026**. «Здоровье для всех: соединяя время и пространство», 15th Future Health Strategy Forum, Ministry of Health and Welfare and Korea Health Promotion Institute.
-- **Oct 2026**. «Производство знаний и обмен ими в цифровую эпоху», 78th Fall Academic Conference, Korean Society for Preventive Medicine (KSPM).
-- **Oct 2026**. «Применение препаратов для лечения ожирения в профилактике заболеваний и укреплении здоровья: доказательная база и направления политики по включению терапии GLP-1 в страховое покрытие», 78th Fall Academic Conference, Korean Society for Preventive Medicine (KSPM).
-- **Jun 2026**. «Институционализация выделенного персонала Physician Assistant и перестройка системы здравоохранения: улучшение условий подготовки ординаторов и обеспечение безопасности пациентов», Academic Conference, Korean Society for Quality in Health Care.
-- **Feb 2026**. «Парламентский форум по обеспечению прав ординаторов на здоровье и улучшению условий обучения», Парламентский форум, организованный депутатом Lee Soo-jin.
-- **Dec 2025**. «Нехватка кадров в здравоохранении», ETHOS (Ethics in a World of Emerging Technologies) 7.0.
-- **Nov 2025**. «Баланс между подготовкой ординаторов и сестринской практикой Physician Assistant с точки зрения повышения качества», Fall Academic Conference, Korean Society for Quality in Health Care.
-- **Dec 2023**. «Постоянный форум по квотам приёма в медицинские вузы: расширение набора в медицинские вузы, ускоренный отток из STEM-областей, дисбаланс в предложении кадров и альтернативы для подготовки врачей-учёных», Парламентский форум, организованный депутатом Shin Hyun-young.
-- **Nov 2023**. Сессия по Physician Assistant, Fall Academic Conference, Korean Academy of Health Policy and Management.
-- **Nov 2023**. Сессия «После COVID-19», Fall Academic Conference, Korean Academy of Health Policy and Management.
-- **Aug 2023**. «Форум по надлежащему управлению коечным фондом и реагированию на создание филиалов столичных больниц третичного уровня», Парламентский форум, организованный депутатом Lee Jong-sung.
-- **Jul 2023**. «Постоянный форум по актуальным вопросам здравоохранения: к улучшению здоровья граждан через сотрудничество медицинских работников», Парламентский форум, организованный депутатом Shin Hyun-young.
-- **Jul 2023**. «Корейское здравоохранение глазами молодых врачей и пути решения его проблем», Young Doctors Roundtable Special.
-- **Jun 2023**. «Проблемы политики поддержки основной медицинской помощи и поиск корейских альтернатив», Academic Conference, Korean Academy of Medical Sciences.
-- **Jun 2023**. «Постоянный форум по актуальным вопросам здравоохранения: обеспечение врачами в районах с недостаточным медицинским обслуживанием», Парламентский форум, организованный депутатом Shin Hyun-young.
-- **May 2023**. «Куда должна двигаться политика Кореи в отношении врачебных кадров?», Spring Academic Conference, Korean Academy of Health Policy and Management.
-- **Mar 2023**. «Необходимость укрепления системы базовой педиатрической помощи для преодоления низкой рождаемости», Парламентский форум, организованный депутатом Baek Jong-heon.
-- **Dec 2022**. «Реформа учебных программ медицинских вузов для подготовки врачей-учёных», Парламентский форум, организованный депутатами Shin Hyun-young и Cho Myung-hee.
-- **Dec 2022**. «Новогодний круглый стол: неотложный диагноз основной медицинской помощи и меры для устойчивого финансирования медицинского страхования», Medical Times.
-- **Sep 2022**. «Куда должна двигаться политика укрепления основной медицинской помощи правительства Yoon Suk Yeol?», K-HOSPITAL FAIR.
-- **May 2015**. «Форум по решению жилищных проблем двадцатилетних», Euljiro Committee, Democratic Party of Korea.
+- **Нояб. 2026**. «Здоровье для всех: соединяя время и пространство», 15th Future Health Strategy Forum, Ministry of Health and Welfare and Korea Health Promotion Institute.
+- **Окт. 2026**. «Производство знаний и обмен ими в цифровую эпоху», 78th Fall Academic Conference, Korean Society for Preventive Medicine (KSPM).
+- **Окт. 2026**. «Применение препаратов для лечения ожирения в профилактике заболеваний и укреплении здоровья: доказательная база и направления политики по включению терапии GLP-1 в страховое покрытие», 78th Fall Academic Conference, Korean Society for Preventive Medicine (KSPM).
+- **Июнь 2026**. «Институционализация выделенного персонала Physician Assistant и перестройка системы здравоохранения: улучшение условий подготовки ординаторов и обеспечение безопасности пациентов», Academic Conference, Korean Society for Quality in Health Care.
+- **Февр. 2026**. «Парламентский форум по обеспечению прав ординаторов на здоровье и улучшению условий обучения», Парламентский форум, организованный депутатом Lee Soo-jin.
+- **Дек. 2025**. «Нехватка кадров в здравоохранении», ETHOS (Ethics in a World of Emerging Technologies) 7.0.
+- **Нояб. 2025**. «Баланс между подготовкой ординаторов и сестринской практикой Physician Assistant с точки зрения повышения качества», Fall Academic Conference, Korean Society for Quality in Health Care.
+- **Дек. 2023**. «Постоянный форум по квотам приёма в медицинские вузы: расширение набора в медицинские вузы, ускоренный отток из STEM-областей, дисбаланс в предложении кадров и альтернативы для подготовки врачей-учёных», Парламентский форум, организованный депутатом Shin Hyun-young.
+- **Нояб. 2023**. Сессия по Physician Assistant, Fall Academic Conference, Korean Academy of Health Policy and Management.
+- **Нояб. 2023**. Сессия «После COVID-19», Fall Academic Conference, Korean Academy of Health Policy and Management.
+- **Авг. 2023**. «Форум по надлежащему управлению коечным фондом и реагированию на создание филиалов столичных больниц третичного уровня», Парламентский форум, организованный депутатом Lee Jong-sung.
+- **Июль 2023**. «Постоянный форум по актуальным вопросам здравоохранения: к улучшению здоровья граждан через сотрудничество медицинских работников», Парламентский форум, организованный депутатом Shin Hyun-young.
+- **Июль 2023**. «Корейское здравоохранение глазами молодых врачей и пути решения его проблем», Young Doctors Roundtable Special.
+- **Июнь 2023**. «Проблемы политики поддержки основной медицинской помощи и поиск корейских альтернатив», Academic Conference, Korean Academy of Medical Sciences.
+- **Июнь 2023**. «Постоянный форум по актуальным вопросам здравоохранения: обеспечение врачами в районах с недостаточным медицинским обслуживанием», Парламентский форум, организованный депутатом Shin Hyun-young.
+- **Май 2023**. «Куда должна двигаться политика Кореи в отношении врачебных кадров?», Spring Academic Conference, Korean Academy of Health Policy and Management.
+- **Март 2023**. «Необходимость укрепления системы базовой педиатрической помощи для преодоления низкой рождаемости», Парламентский форум, организованный депутатом Baek Jong-heon.
+- **Дек. 2022**. «Реформа учебных программ медицинских вузов для подготовки врачей-учёных», Парламентский форум, организованный депутатами Shin Hyun-young и Cho Myung-hee.
+- **Дек. 2022**. «Новогодний круглый стол: неотложный диагноз основной медицинской помощи и меры для устойчивого финансирования медицинского страхования», Medical Times.
+- **Сент. 2022**. «Куда должна двигаться политика укрепления основной медицинской помощи правительства Yoon Suk Yeol?», K-HOSPITAL FAIR.
+- **Май 2015**. «Форум по решению жилищных проблем двадцатилетних», Euljiro Committee, Democratic Party of Korea.
 
 ### 5. Председатель
 
-- **Jun 2023**. «Настоящее и будущее ординатуры: 36-часовое непрерывное дежурство», Academic Conference, Korean Academy of Medical Sciences.
+- **Июнь 2023**. «Настоящее и будущее ординатуры: 36-часовое непрерывное дежурство», Academic Conference, Korean Academy of Medical Sciences.
 
 </details>
 
@@ -376,12 +376,12 @@ toc-depth: 3
 
 **Ministry of Health and Welfare, Republic of Korea**
 
-- Член-эксперт, Subcommittee on Physician Workforce, Healthcare Policy Deliberation Committee (Sep 2023–Feb 2024)
-- Член, Consultative Body for Improving the Physician Assistant System (Jun 2023–Feb 2024)
-- Член, Medical Residency Training Environment Evaluation Committee (Sep 2022–Feb 2024)
-- Член, Policy Committee (Mar 2023–Feb 2024)
-- Член, Investigation Committee (Sep 2021–Aug 2022)
-- Член, Taskforce on Residency Training System Reform (Jul 2023–Oct 2023)
+- Член-эксперт, Subcommittee on Physician Workforce, Healthcare Policy Deliberation Committee (сент. 2023–февр. 2024)
+- Член, Consultative Body for Improving the Physician Assistant System (июнь 2023–февр. 2024)
+- Член, Medical Residency Training Environment Evaluation Committee (сент. 2022–февр. 2024)
+- Член, Policy Committee (март 2023–февр. 2024)
+- Член, Investigation Committee (сент. 2021–авг. 2022)
+- Член, Taskforce on Residency Training System Reform (июль 2023–окт. 2023)
 - «Национальное обследование условий труда ординаторов» (совместно с Health Insurance Review & Assessment Service, 2023)
 
 **National Medical Center**
@@ -414,8 +414,8 @@ toc-depth: 3
 ## Стипендии и гранты
 
 - Стипендия National Service Fellowship, KDI School of Public Policy and Management (2024–2026)
-- Грант на поездку для участия в международной конференции, Korean Academy of Medical Sciences (Oct 2023)
-- Грант на краткосрочное обучение по приоритетным специальностям, Ministry of Health and Welfare (Oct 2023)
+- Грант на поездку для участия в международной конференции, Korean Academy of Medical Sciences (окт. 2023)
+- Грант на краткосрочное обучение по приоритетным специальностям, Ministry of Health and Welfare (окт. 2023)
 - Стипендия для врачей-учёных (Physician-Scientist Scholarship), Korea University College of Medicine (2021–2026)
 - Стипендия по общественному здравоохранению, Korea University College of Medicine (2021–2026)
 - Стипендия наставника для иностранных аспирантов, Korea University (2022)
@@ -438,7 +438,7 @@ toc-depth: 3
 :::
 
 ::: {.mk-entry .mk-static}
-Действующий член, Amnesty International Korea (Oct 2012–настоящее время)
+Действующий член, Amnesty International Korea (окт. 2012–настоящее время)
 :::
 
 </details>
@@ -447,7 +447,7 @@ toc-depth: 3
 <summary>Культура, искусство и локальные пространства</summary>
 
 <details class="mk-entry">
-<summary><strong>Предложение по реформе регулирования танцев в живых музыкальных клубах</strong> · Сопредседатель, Rockjangnol, Объединение зрителей лайв-клубов (2026–настоящее время)</summary>
+<summary><strong>Предложение по реформе регулирования танцев в клубах живой музыки</strong> · Сопредседатель, Rockjangnol, Объединение зрителей лайв-клубов (2026–настоящее время)</summary>
 
 **Роль**
 
@@ -461,11 +461,11 @@ toc-depth: 3
 <summary>Молодёжное и студенческое самоуправление</summary>
 
 ::: {.mk-entry .mk-static}
-Член, Youth Policy Council, Seongbuk-gu, Seoul (Oct 2015–Apr 2016)
+Член, Youth Policy Council, Seongbuk-gu, Seoul (окт. 2015–апр. 2016)
 :::
 
 <details class="mk-entry">
-<summary><strong>Вице-президент</strong>, Korea University Undergraduate Student Union (Dec 2014–Nov 2015)</summary>
+<summary><strong>Вице-президент</strong>, Korea University Undergraduate Student Union (дек. 2014–нояб. 2015)</summary>
 
 **Основная деятельность**
 
@@ -476,11 +476,11 @@ toc-depth: 3
 </details>
 
 ::: {.mk-entry .mk-static}
-Член, Tuition Review Committee, Korea University (Jan 2013–Feb 2013)
+Член, Tuition Review Committee, Korea University (янв. 2013–февр. 2013)
 :::
 
 ::: {.mk-entry .mk-static}
-Президент, Pre-med Student Union, Korea University College of Medicine (Dec 2012–Nov 2013)
+Президент, Pre-med Student Union, Korea University College of Medicine (дек. 2012–нояб. 2013)
 :::
 
 </details>
@@ -488,7 +488,7 @@ toc-depth: 3
 ## Международная деятельность
 
 <details class="mk-entry">
-<summary><span class="mk-e-name">World Medical Association – Junior Doctors Network (WMA-JDN)</span> <span class="mk-e-role">Член корейской делегации</span> <span class="mk-e-when">(Apr 2022–Feb 2024)</span></summary>
+<summary><span class="mk-e-name">World Medical Association – Junior Doctors Network (WMA-JDN)</span> <span class="mk-e-role">Член корейской делегации</span> <span class="mk-e-when">(апр. 2022–февр. 2024)</span></summary>
 
 **Участие во встречах**
 
@@ -504,8 +504,8 @@ toc-depth: 3
 
 **Основная деятельность**
 
-- Делегат от Кореи, IFMSA Asia-Pacific Regional Meeting (APRM), Дакка, Бангладеш (Sep 2014)
-- Член (Mar 2012–Feb 2013)
+- Делегат от Кореи, IFMSA Asia-Pacific Regional Meeting (APRM), Дакка, Бангладеш (сент. 2014)
+- Член (март 2012–февр. 2013)
 
 </details>
 
