@@ -17,9 +17,17 @@ toc-depth: 3
 
 ## Образование
 
-- **PhD (доктор философии)**, общественное здравоохранение (политика и управление здравоохранением), Korea University Graduate School, Корея
-- **MPP (магистр государственной политики)**, государственная политика (социальная политика, промышленная политика), KDI School of Public Policy and Management, Корея
-- **MD (доктор медицины)**, медицина, Korea University, Корея
+::: {.mk-entry .mk-static .mk-bullet}
+**PhD (доктор философии)**, общественное здравоохранение (политика и управление здравоохранением), Korea University Graduate School, Корея
+:::
+
+::: {.mk-entry .mk-static .mk-bullet}
+**MPP (магистр государственной политики)**, государственная политика (социальная политика, промышленная политика), KDI School of Public Policy and Management, Корея
+:::
+
+::: {.mk-entry .mk-static .mk-bullet}
+**MD (доктор медицины)**, медицина, Korea University, Корея
+:::
 
 <details class="mk-entry mk-bullet">
 <summary><strong>BA (бакалавр)</strong>, социология, экономика (дополнительная специальность), Korea University, Корея</summary>

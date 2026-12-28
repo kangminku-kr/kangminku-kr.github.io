@@ -17,9 +17,17 @@ Santé mentale au travail, déterminants sociaux de la santé, médecine communa
 
 ## Formation
 
-- **PhD**, Santé publique (politiques et gestion de la santé), Korea University Graduate School, Corée
-- **MPP**, Politiques publiques (politiques sociales, politiques industrielles), KDI School of Public Policy and Management, Corée
-- **MD**, Médecine, Korea University, Corée
+::: {.mk-entry .mk-static .mk-bullet}
+**PhD**, Santé publique (politiques et gestion de la santé), Korea University Graduate School, Corée
+:::
+
+::: {.mk-entry .mk-static .mk-bullet}
+**MPP**, Politiques publiques (politiques sociales, politiques industrielles), KDI School of Public Policy and Management, Corée
+:::
+
+::: {.mk-entry .mk-static .mk-bullet}
+**MD**, Médecine, Korea University, Corée
+:::
 
 <details class="mk-entry mk-bullet">
 <summary><strong>BA</strong>, Sociologie, Économie (mineure), Korea University, Corée</summary>

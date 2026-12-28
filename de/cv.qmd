@@ -17,9 +17,17 @@ Psychische Gesundheit am Arbeitsplatz, Soziale Determinanten der Gesundheit, Gem
 
 ## Ausbildung
 
-- **PhD**, Public Health (Gesundheitspolitik und -management), Korea University Graduate School, Korea
-- **MPP**, Public Policy (Sozialpolitik, Industriepolitik), KDI School of Public Policy and Management, Korea
-- **MD**, Medizin, Korea University, Korea
+::: {.mk-entry .mk-static .mk-bullet}
+**PhD**, Public Health (Gesundheitspolitik und -management), Korea University Graduate School, Korea
+:::
+
+::: {.mk-entry .mk-static .mk-bullet}
+**MPP**, Public Policy (Sozialpolitik, Industriepolitik), KDI School of Public Policy and Management, Korea
+:::
+
+::: {.mk-entry .mk-static .mk-bullet}
+**MD**, Medizin, Korea University, Korea
+:::
 
 <details class="mk-entry mk-bullet">
 <summary><strong>BA</strong>, Soziologie, Volkswirtschaftslehre (Nebenfach), Korea University, Korea</summary>
