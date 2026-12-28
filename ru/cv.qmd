@@ -20,8 +20,20 @@ toc-depth: 3
 - **PhD (доктор философии)**, общественное здравоохранение (политика и управление здравоохранением), Korea University Graduate School, Корея
 - **MPP (магистр государственной политики)**, государственная политика (социальная политика, промышленная политика), KDI School of Public Policy and Management, Корея
 - **MD (доктор медицины)**, медицина, Korea University, Корея
-- **BA (бакалавр)**, социология, экономика (дополнительная специальность), Korea University, Корея
-- Научная средняя школа Хансон, Корея
+
+<details class="mk-entry mk-bullet">
+<summary><strong>BA (бакалавр)</strong>, социология, экономика (дополнительная специальность), Korea University, Корея</summary>
+
+- Вице-президент, Korea University Undergraduate Student Union (дек. 2014–нояб. 2015)
+
+</details>
+
+<details class="mk-entry mk-bullet">
+<summary>Научная средняя школа Хансон, Корея</summary>
+
+- Отобран в зимнюю школу Корейской химической олимпиады (подготовка к отбору в национальную сборную), Korean Chemical Society (KCS) (янв. 2010)
+
+</details>
 
 ## Опыт работы
 
@@ -151,7 +163,6 @@ toc-depth: 3
 - Премия имени Kim Il-ho, Korean Intern Resident Association (KIRA) (дек. 2023)
 - Удостоен благодарности Minister of Health and Welfare, Republic of Korea (апр. 2023)
 - Премия за выдающуюся статью, COVID-19 Student Paper Contest, Institute of Health and Environment, Seoul National University (дек. 2022)
-- Отобран в зимнюю школу Корейской химической олимпиады (подготовка к отбору в национальную сборную), Korean Chemical Society (KCS) (янв. 2010)
 
 ## Исследования и публикации
 

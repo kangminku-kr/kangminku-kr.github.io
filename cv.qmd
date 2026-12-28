@@ -18,8 +18,20 @@ Workplace Mental Health, Social Determinants of Health, Community Medicine, Heal
 - **PhD**, Public Health (Health Policy and Management), Korea University Graduate School, Korea
 - **MPP**, Public Policy (Social Policy, Industrial Policy), KDI School of Public Policy and Management, Korea
 - **MD**, Medicine, Korea University, Korea
-- **BA**, Sociology, Economics (Minor), Korea University, Korea
-- Hansung Science High School, Korea
+
+<details class="mk-entry mk-bullet">
+<summary><strong>BA</strong>, Sociology, Economics (Minor), Korea University, Korea</summary>
+
+- Vice President, Korea University Undergraduate Student Union (Dec 2014–Nov 2015)
+
+</details>
+
+<details class="mk-entry mk-bullet">
+<summary>Hansung Science High School, Korea</summary>
+
+- Selected for the Korean Chemistry Olympiad Winter School (national team training), Korean Chemical Society (KCS) (Jan 2010)
+
+</details>
 
 ## Work Experience
 
@@ -149,7 +161,6 @@ Gained clinical experience across primary care, emergency medicine, and post-ope
 - Kim Il-ho Award, Korean Intern Resident Association (KIRA) (Dec 2023)
 - Commendation from the Minister of Health and Welfare, Republic of Korea (Apr 2023)
 - Outstanding Paper Award, COVID-19 Student Paper Contest, Institute of Health and Environment, Seoul National University (Dec 2022)
-- Selected for the Korean Chemistry Olympiad Winter School (national team training), Korean Chemical Society (KCS) (Jan 2010)
 
 ## Research & Publications
 
