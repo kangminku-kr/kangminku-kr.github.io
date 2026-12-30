@@ -217,7 +217,7 @@ Acquisition d'une expérience clinique en soins primaires, en médecine d'urgenc
 </details>
 
 ::: {.mk-entry .mk-static}
-[Korean Society of Occupational Stress (KSOS)]{.mk-e-name} [Membre du conseil d'administration]{.mk-e-role}
+[Korean Society of Occupational Stress (KSOS)]{.mk-e-name} [Membre du comité exécutif]{.mk-e-role}
 :::
 
 <details class="mk-entry">

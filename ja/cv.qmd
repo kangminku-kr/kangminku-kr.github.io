@@ -217,7 +217,7 @@ Korea University College of Medicine のティーチングアシスタントと�
 </details>
 
 ::: {.mk-entry .mk-static}
-[Korean Society of Occupational Stress（KSOS）]{.mk-e-name} [理事]{.mk-e-role}
+[Korean Society of Occupational Stress（KSOS）]{.mk-e-name} [執行部]{.mk-e-role}
 :::
 
 <details class="mk-entry">

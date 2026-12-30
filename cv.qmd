@@ -215,7 +215,7 @@ Gained clinical experience across primary care, emergency medicine, and post-ope
 </details>
 
 ::: {.mk-entry .mk-static}
-[Korean Society of Occupational Stress (KSOS)]{.mk-e-name} [Board Member]{.mk-e-role}
+[Korean Society of Occupational Stress (KSOS)]{.mk-e-name} [Executive Committee Member]{.mk-e-role}
 :::
 
 <details class="mk-entry">

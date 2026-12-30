@@ -215,7 +215,7 @@ toc-depth: 2
 </details>
 
 ::: {.mk-entry .mk-static}
-[한국직무스트레스학회]{.mk-e-name} [이사]{.mk-e-role}
+[한국직무스트레스학회]{.mk-e-name} [집행부]{.mk-e-role}
 :::
 
 <details class="mk-entry">

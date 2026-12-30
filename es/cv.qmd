@@ -217,7 +217,7 @@ Adquirí experiencia clínica en atención primaria, medicina de urgencias y cui
 </details>
 
 ::: {.mk-entry .mk-static}
-[Korean Society of Occupational Stress (KSOS)]{.mk-e-name} [Miembro de la junta directiva]{.mk-e-role}
+[Korean Society of Occupational Stress (KSOS)]{.mk-e-name} [Miembro del comité ejecutivo]{.mk-e-role}
 :::
 
 <details class="mk-entry">

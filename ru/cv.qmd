@@ -217,7 +217,7 @@ toc-depth: 3
 </details>
 
 ::: {.mk-entry .mk-static}
-[Korean Society of Occupational Stress (KSOS)]{.mk-e-name} [Член правления]{.mk-e-role}
+[Korean Society of Occupational Stress (KSOS)]{.mk-e-name} [Член исполнительного комитета]{.mk-e-role}
 :::
 
 <details class="mk-entry">

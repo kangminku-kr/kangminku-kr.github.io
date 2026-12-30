@@ -86,7 +86,7 @@ toc: false
 <li>Vice President, Korean Association of Preventive Medicine Physicians (KAPMP)</li>
 <li>Future Generations Commissioner, Korean Society for Preventive Medicine (KSPM)</li>
 <li>Policy Advisor, Korean Intern Resident Union (KIRU)</li>
-<li>Board Member, Korean Society of Occupational Stress (KSOS)</li>
+<li>Executive Committee Member, Korean Society of Occupational Stress (KSOS)</li>
 <li>Former Member, Medical Residency Training Environment Evaluation Committee, Ministry of Health and Welfare</li>
 <li>Former Expert Member, Subcommittee on Physician Workforce, Healthcare Policy Deliberation Committee, Ministry of Health and Welfare</li>
 <li>Former Member, Consultative Body for Improving the Physician Assistant System, Ministry of Health and Welfare</li>
