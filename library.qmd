@@ -21,7 +21,7 @@ listing:
 
 {{< include _library-tabs.html >}}
 
-<p id="mk-lit-intro">보건의료정책, 보건의료인력, 산업보건 분야의 문헌을 주제별로 모았습니다. 요약은 원문과 대조해 작성했으며, 제목을 누르면 출판사 페이지로 이동합니다. 요약에는 세부 내용이 빠져 있으니 인용할 때는 원문을 확인하시기 바랍니다. 최근 갱신: 2026년 12월 31일.</p>
+<p id="mk-lit-intro">보건의료정책, 보건의료인력, 산업보건 분야의 문헌을 주제별로 모았습니다. 최근 갱신: 2026년 12월 31일.</p>
 
 ::: {#literature}
 :::
@@ -50,7 +50,7 @@ listing:
             "Precarious employment",
             "Occupational health"
         ],
-        "i": "A reading list on health policy, the health workforce and occupational health. The summaries are in Korean and were checked against the original papers; each title links to the publisher's page. Summaries leave out much of the detail, so please read the original before citing. Last updated: 31 December 2026."
+        "i": "A reading list on health policy, the health workforce and occupational health. Summaries are in Korean. Last updated: 31 December 2026."
     },
     "ja": {
         "h": "資料室",
@@ -69,7 +69,7 @@ listing:
             "不安定雇用",
             "産業保健"
         ],
-        "i": "保健医療政策、保健医療人材、産業保健の文献をテーマ別にまとめました。要約は韓国語で、原文と照合して作成しています。タイトルから出版社のページに移動できます。要約では細部を省いているため、引用の際は必ず原文をご確認ください。最終更新：2026年12月31日。"
+        "i": "保健医療政策、保健医療人材、産業保健の文献をテーマ別にまとめました。要約は韓国語です。最終更新：2026年12月31日。"
     },
     "de": {
         "h": "Bibliothek",
@@ -88,7 +88,7 @@ listing:
             "Prekäre Beschäftigung",
             "Arbeitsmedizin"
         ],
-        "i": "Eine Literaturliste zu Gesundheitspolitik, Gesundheitspersonal und Arbeitsmedizin. Die Zusammenfassungen sind auf Koreanisch verfasst und mit den Originalarbeiten abgeglichen; die Titel führen zur Seite des Verlags. Viele Einzelheiten fehlen, bitte lesen Sie vor dem Zitieren das Original. Stand: 31. Dezember 2026."
+        "i": "Eine Literaturliste zu Gesundheitspolitik, Gesundheitspersonal und Arbeitsmedizin. Die Zusammenfassungen sind auf Koreanisch. Stand: 31. Dezember 2026."
     },
     "es": {
         "h": "Biblioteca",
@@ -107,7 +107,7 @@ listing:
             "Empleo precario",
             "Salud laboral"
         ],
-        "i": "Lista de lecturas sobre política sanitaria, personal sanitario y salud laboral. Los resúmenes están en coreano y se han cotejado con los artículos originales; cada título enlaza con la página de la editorial. Los resúmenes omiten muchos detalles, por lo que conviene leer el original antes de citarlo. Última actualización: 31 de diciembre de 2026."
+        "i": "Lista de lecturas sobre política sanitaria, personal sanitario y salud laboral. Los resúmenes están en coreano. Última actualización: 31 de diciembre de 2026."
     },
     "fr": {
         "h": "Bibliothèque",
@@ -126,7 +126,7 @@ listing:
             "Emploi précaire",
             "Santé au travail"
         ],
-        "i": "Une liste de lectures sur la politique de santé, le personnel de santé et la santé au travail. Les résumés sont en coréen et ont été vérifiés à partir des articles originaux ; chaque titre renvoie à la page de l'éditeur. Les résumés omettent de nombreux détails : merci de lire l'original avant de le citer. Dernière mise à jour : 31 décembre 2026."
+        "i": "Une liste de lectures sur la politique de santé, le personnel de santé et la santé au travail. Les résumés sont en coréen. Dernière mise à jour : 31 décembre 2026."
     },
     "ru": {
         "h": "Библиотека",
@@ -145,7 +145,7 @@ listing:
             "Нестабильная занятость",
             "Медицина труда"
         ],
-        "i": "Список литературы о политике здравоохранения, кадрах здравоохранения и медицине труда. Краткие изложения написаны на корейском языке и сверены с оригиналами; названия ведут на страницу издателя. Многие подробности опущены, поэтому перед цитированием обращайтесь к оригиналу. Обновлено: 31 декабря 2026 г."
+        "i": "Список литературы о политике здравоохранения, кадрах здравоохранения и медицине труда. Краткие изложения даны на корейском языке. Обновлено: 31 декабря 2026 г."
     }
 };
   function pick(){
