@@ -7,6 +7,7 @@
     'cv.html':          {en:'CV',           ko:'약력',   fr:'CV',           ja:'略歴',   de:'CV',           es:'CV',            ru:'CV'},
     'media.html':       {en:'Media',        ko:'미디어', fr:'Médias',       ja:'メディア', de:'Medien',      es:'Medios',        ru:'Медиа'},
     'blog.html':        {en:'Blog',         ko:'블로그', fr:'Blog',         ja:'ブログ', de:'Blog',         es:'Blog',          ru:'Блог'},
+    'library.html':     {en:'Library', ko:'자료실', fr:'Bibliothèque', ja:'資料室', de:'Bibliothek', es:'Biblioteca', ru:'Библиотека'},
     'contact.html':     {en:'Contact',      ko:'연락처', fr:'Contact',      ja:'連絡先', de:'Kontakt',      es:'Contacto',      ru:'Контакты'}
   };
   var LANGNAME = {en:'English', ko:'한국어', fr:'Français', ja:'日本語', de:'Deutsch', es:'Español', ru:'Русский'};
@@ -26,7 +27,7 @@
   };
   var KO_ONLY  = {'interview.html':1,'life.html':1};   // exist only in Korean
   var EN_ONLY  = {'teaching-prevmed.html':1};           // exist only in English (linked from teaching.html)
-  var SHARED   = {'blog.html':1,'reading-notes.html':1,'lectures.html':1,'org.html':1,'talks.html':1,'infectious.html':1};                       // one board at site root, shared across languages
+  var SHARED   = {'blog.html':1,'reading-notes.html':1,'lectures.html':1,'org.html':1,'talks.html':1,'infectious.html':1,'library.html':1};                       // one board at site root, shared across languages
   // 한 언어에만 있는 페이지에서 다른 언어를 고르면 그 언어의 대응 페이지로 보낸다(없는 주소로 보내면 404).
   function altTarget(lg, file, onShared){
     if(onShared) return link(lg,'index.html');

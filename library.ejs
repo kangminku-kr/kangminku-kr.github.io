@@ -1,0 +1,14 @@
+```{=html}
+<table class="quarto-listing-table table mk-lit">
+<thead><tr><th>연도</th><th>문헌</th><th>요약</th></tr></thead>
+<tbody class="list">
+<% for (const item of items) { %>
+<tr <%= metadataAttrs(item) %>>
+<td class="listing-year"><%= item.year %></td>
+<td><a class="listing-title" href="https://doi.org/<%= item.doi %>" target="_blank" rel="noopener"><%= item.title %></a><span class="listing-source"><%= item.source %></span></td>
+<td class="listing-description"><%= item.description %></td>
+</tr>
+<% } %>
+</tbody>
+</table>
+```

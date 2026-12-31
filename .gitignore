@@ -17,5 +17,6 @@ _quarto_internal_scss_error.scss
 _preview/
 !/admin/index.html
 !/_blog-tabs.html
+!/_library-tabs.html
 !/owner-bar.html
 !/analytics.html

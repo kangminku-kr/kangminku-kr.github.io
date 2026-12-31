@@ -1,0 +1,26 @@
+<nav class="mk-blog-tabs" aria-label="자료실 구역">
+  <a href="library.html" title="Papers">문헌</a>
+  <a href="infectious.html" title="Infectious Diseases">감염병 정보</a>
+</nav>
+<script>
+(function () {
+  var f = location.pathname.split("/").pop() || "library.html";
+  // 탭 이름의 7개 언어 표기. 언어 고르는 기준은 library.qmd, infectious.qmd의 pick()과 같다.
+  var N = {en:["Papers","Infectious Diseases"], ja:["文献","感染症情報"], de:["Literatur","Infektionskrankheiten"], es:["Bibliografía","Enfermedades infecciosas"], fr:["Publications","Maladies infectieuses"], ru:["Литература","Инфекционные заболевания"]};
+  var lg = null;
+  try { lg = localStorage.getItem("mk-lang-last") || localStorage.getItem("mk-lang"); } catch (e) {}
+  if (!lg) { lg = String((navigator.languages && navigator.languages[0]) || navigator.language || "").toLowerCase().split("-")[0]; if (lg === "en") lg = "ko"; }
+  if (N[lg]) document.querySelectorAll(".mk-blog-tabs a").forEach(function (a, i) { a.textContent = N[lg][i]; });
+  document.querySelectorAll(".mk-blog-tabs a").forEach(function (a) { if (a.getAttribute("href") === f) { a.setAttribute("aria-current", "page");
+    // 지금 탭이 화면 밖에 걸리면 그 탭이 왼쪽 끝에 오도록 민다(가운데 맞추면 앞 탭 글자가 반쯤 잘려 보였다)
+    var n = a.parentNode, ar = a.getBoundingClientRect(), nr = n.getBoundingClientRect();
+    if (ar.right > nr.right - 22 || ar.left < nr.left) n.scrollLeft += ar.left - nr.left; } });
+  // 휴대폰과 좁은 화면에서는 오른쪽 분류 칸이 숨으므로, 분류 목록을 탭 아래 가로 줄로 옮긴다(옮기면 클릭 동작도 그대로 따라온다).
+  function moveCats() {
+    var c = document.querySelector(".quarto-listing-category"), nav = document.querySelector(".mk-blog-tabs");
+    if (!c || !nav || !window.matchMedia("(max-width: 991.98px)").matches) return;
+    c.classList.add("mk-cat-row"); nav.insertAdjacentElement("afterend", c);
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", moveCats); else moveCats();
+})();
+</script>

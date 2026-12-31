@@ -43,6 +43,8 @@ website:
         href: contact.qmd
       - text: "Blog"
         href: blog.qmd
+      - text: "Library"
+        href: library.qmd
       - text: "🌐 Language"
         menu:
           - text: "English"
