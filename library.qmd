@@ -11,7 +11,7 @@ listing:
   fields: [year, title, source, description, categories]
   field-display-names:
     year: "연도"
-    title: "문헌"
+    title: "학술문헌"
     source: "저자와 학술지"
     description: "요약"
   page-size: 10000
@@ -21,7 +21,7 @@ listing:
 
 {{< include _library-tabs.html >}}
 
-<p id="mk-lit-intro">보건의료정책, 보건의료인력, 산업보건 분야의 문헌을 주제별로 모았습니다. 최근 갱신: 2027년 1월 1일.</p>
+<p id="mk-lit-intro">보건의료정책, 보건의료인력, 산업보건 분야의 학술문헌을 주제별로 모았습니다. 최근 갱신: 2027년 1월 1일.</p>
 
 ::: {#literature}
 :::
